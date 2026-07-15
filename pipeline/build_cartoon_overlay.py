@@ -53,6 +53,9 @@ def main() -> None:
     args = ap.parse_args()
 
     script = json.loads(Path(args.script).read_text(encoding="utf-8"))
+    # Ağız hizalama offsetleri (mux sırasında ölçülür) — altyazı da aynı kadar kayar
+    off_file = config.OUT / "cartoon" / "audio_offsets.json"
+    offsets = json.loads(off_file.read_text()) if off_file.exists() else {}
     beats_out = []
     moods = []
     cursor = 0
@@ -63,7 +66,7 @@ def main() -> None:
             continue
         frames = probe_frames(clip)
         words = json.loads((config.OUT / f"beat_{i}.words.json").read_text(encoding="utf-8"))
-        t0 = cursor / FPS
+        t0 = cursor / FPS + float(offsets.get(str(i), 0.0))
         char = config.CHARACTERS[beat["character"]]
         beats_out.append({
             "startFrame": cursor,

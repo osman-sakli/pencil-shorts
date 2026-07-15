@@ -229,26 +229,93 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
     return out_path, video_url
 
 
+def _speech_offset_s(clip: Path, tts: Path) -> float:
+    """Seedance klibinin kendi ses izinde konuşmanın başladığı anı bul.
+
+    Klip sesi, referans TTS'in dudak-senkronlu hâlini içerir ama karakter
+    genelde 1-2 sn giriş hareketinden SONRA konuşur. TTS'i 0'a yapıştırmak
+    'ses ağızdan önce geliyor' hatası yaratır (Osman, 2026-07-15). Zarf
+    korelasyonuyla gecikmeyi bulup TTS'i tam ağza oturturuz.
+    """
+    import numpy as np
+
+    def envelope(path: Path) -> "np.ndarray":
+        raw = subprocess.run(
+            [config.FFMPEG, "-v", "error", "-i", str(path),
+             "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+            capture_output=True).stdout
+        x = np.frombuffer(raw, np.int16).astype(np.float32)
+        n = (len(x) // 80) * 80
+        if n == 0:
+            return np.zeros(0, np.float32)
+        return np.abs(x[:n]).reshape(-1, 80).mean(axis=1)  # 100 Hz zarf
+
+    a, b = envelope(clip), envelope(tts)
+    if len(a) < 30 or len(b) < 30:
+        return 0.0
+    a = a - a.mean()
+    b = b - b.mean()
+    max_lag = min(len(a) - len(b) // 2, 400)  # en fazla 4 sn kaydırma
+    if max_lag <= 0:
+        return 0.0
+    best_c, best_lag = -1e18, 0
+    for lag in range(0, max_lag):
+        seg = a[lag:lag + len(b)]
+        c = float(np.dot(seg, b[:len(seg)]))
+        if c > best_c:
+            best_c, best_lag = c, lag
+    return best_lag / 100.0
+
+
 def mux_and_concat(items: list[tuple[int, Path]], out_file: Path,
                    aspect: str = "9:16") -> None:
-    """Her klibe kendi EdgeTTS sesini bindir (garanti ses + senkron), birleştir."""
+    """Her klibe kendi TTS sesini AĞIZ HAREKETİNE HİZALAYARAK bindir, birleştir."""
     w, h = ("1080", "1920") if aspect == "9:16" else ("1920", "1080")
     norm: list[Path] = []
+    offsets: dict[str, float] = {}
     for beat_idx, clip in items:
         audio = config.OUT / f"beat_{beat_idx}.mp3"
         n = clip.with_suffix(".norm.mp4")
+
+        # Konuşma başlangıcını tespit et; sesi tam oraya yerleştir
+        probe = subprocess.run(
+            [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
+             "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
+            capture_output=True, text=True)
+        clip_s = float(probe.stdout.strip() or 0)
+        probe = subprocess.run(
+            [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
+             "-show_entries", "format=duration", "-of", "csv=p=0", str(audio)],
+            capture_output=True, text=True)
+        tts_s = float(probe.stdout.strip() or 0)
+        try:
+            off = _speech_offset_s(clip, audio)
+        except Exception:
+            off = 0.0
+        # Konuşma sonunu klipten taşırma
+        off = max(0.0, min(off, max(0.0, clip_s - tts_s - 0.05)))
+        offsets[str(beat_idx)] = round(off, 3)
+        delay_ms = int(off * 1000)
+
         subprocess.run(
             [config.FFMPEG, "-y", "-i", str(clip), "-i", str(audio),
              "-map", "0:v", "-map", "1:a",
              "-vf", f"scale={w}:{h}:force_original_aspect_ratio=decrease,"
                     f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,fps=30",
-             "-af", "apad",  # ses klipten kısaysa sessizlikle doldur
+             "-af", f"adelay={delay_ms}:all=1,apad",  # sesi ağza hizala + doldur
              "-shortest",
              "-c:v", "libx264", "-preset", "fast", "-crf", "18",
              "-c:a", "aac", "-ar", "44100", "-ac", "2",
              str(n)],
             check=True, capture_output=True)
         norm.append(n)
+    # Altyazı zamanlaması için offsetleri kaydet (build_cartoon_overlay okur)
+    off_file = CARTOON_OUT / "audio_offsets.json"
+    existing = {}
+    if off_file.exists():
+        existing = json.loads(off_file.read_text())
+    existing.update(offsets)
+    off_file.write_text(json.dumps(existing, indent=1))
     list_file = CARTOON_OUT / "concat.txt"
     list_file.write_text("\n".join(f"file '{n.name}'" for n in norm))
     subprocess.run(
