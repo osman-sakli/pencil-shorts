@@ -1,0 +1,413 @@
+{
+  "title": "The Color Thief! 🎨",
+  "background": "kitchen_morning",
+  "music": "happy",
+  "description": "Someone is stealing ALL the colors in the world... and the thief is NOT who you think! 🎨🦎 Can the Pen Family bring the colors back? A story about kindness! #kids #cartoon #colors #penfamily\n\nMusic licensed via Pixabay.",
+  "hashtags": [
+    "kids",
+    "cartoon",
+    "colors",
+    "kindness",
+    "family",
+    "chameleon",
+    "rainbow"
+  ],
+  "environments": {
+    "kitchen_morning": "a cozy 3D cartoon kitchen at golden morning: warm sunlight streaming through the window, wooden cabinets, a plate of colorful pancakes with red strawberry jam on the counter, cheerful morning palette of warm yellows and soft blues",
+    "home": "the Pen Family's cozy 3D cartoon living room: big soft orange couch, round colorful rug, framed drawings of pencil characters on warm yellow walls, morning light pooling on the wooden floor",
+    "garden_day": "the Pen Family's bright 3D cartoon backyard garden: blue sky with puffy clouds, a big rose bush with red roses, white picket fence, dewy green grass sparkling in sunlight, butterflies drifting",
+    "gray_garden": "the same 3D cartoon backyard garden but ALL color drained away: the entire world is soft gray-scale like an unpainted coloring book — gray roses, gray grass, gray sky, gray fence. ONLY the pencil family characters keep their vivid colors, glowing against the gray world. Melancholic soft light",
+    "gray_street": "a quiet 3D cartoon street where ALL color is drained to soft gray-scale like a pencil sketch: gray houses, gray trees, a gray wooden bench, faint sparkly dust motes floating. ONLY the pencil family characters keep their vivid colors. Overcast dreamy light, completely empty street",
+    "garden_sunset": "the Pen Family's 3D cartoon backyard garden with colors FULLY restored and richer than ever, under a breathtaking golden-pink sunset sky with a huge vivid rainbow arcing overhead, roses glowing red, warm golden hour light, drifting sparkles"
+  },
+  "beats": [
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "kitchen_morning",
+      "music": "happy",
+      "text": "Pancake day, little pencils! Breakfast is ready!",
+      "action": "Close-up: the pink mom pen Mas happily flips a golden pancake in a pan, morning sunlight glowing behind her, a jar of bright red strawberry jam on the counter beside her. She catches the pancake perfectly and smiles proudly. Camera: warm slow push-in through drifting steam."
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "kitchen_morning",
+      "music": "happy",
+      "text": "Mom! My green has a HOLE in it!",
+      "action": "The green toddler pen Sem rushes in on his pencil tip and holds up his little arm: a patch of his green hoodie has faded to pale gray, like paint rubbed away. He pokes the gray patch with one finger, baffled. Camera: quick zoom to the gray patch, then up to Sem's huge worried eyes."
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "kitchen_morning",
+      "music": "mystery",
+      "text": "Um... apples are NOT supposed to do that.",
+      "action": "The purple pen girl Saf holds a shiny red apple — and the red visibly DRAINS out of it from top to bottom like water emptying, leaving it fully gray. She holds it at arm's length, eyebrow raised. Camera: locked close-up on the apple as its color drains, Saf's face behind it."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "kitchen_morning",
+      "music": "mystery",
+      "text": "Nobody panic. Breakfast first... mystery second.",
+      "action": "The blue dad pen Oz calmly adjusts his glasses and inspects the gray apple like a detective, turning it slowly in his hands, one eyebrow up. Behind him the window curtains quietly lose their color. Camera: over-the-shoulder on the apple, then rack focus to the curtains going gray."
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "kitchen_morning",
+      "music": "mystery",
+      "text": "My strawberry jam! It's... GRAY?!",
+      "action": "Hero shot: the stack of pancakes and the jar of strawberry jam drain to gray-scale in a smooth wave while the pink mom pen Mas stares frozen, spatula in the air. Little sparkly gray dust motes drift off the food like fireflies. Camera: dramatic slow dolly-in on the graying pancakes, Mas gasping in soft focus behind.",
+      "model": "full"
+    },
+    {
+      "character": "mira",
+      "emotion": "surprised",
+      "background": "kitchen_morning",
+      "music": "mystery",
+      "text": "Ba? Baaa... buh!",
+      "action": "The yellow baby pen Mira sits in her high chair and pokes her banana — which is now completely gray — with one tiny finger, then holds it up and inspects it upside down with a puzzled baby frown. Camera: adorable close-up at Mira's eye level, pacifier bobbing."
+    },
+    {
+      "character": "sem",
+      "emotion": "sad",
+      "background": "kitchen_morning",
+      "music": "mystery",
+      "text": "Not the boom-boom drum! Give it BACK!",
+      "action": "The green toddler pen Sem hugs his little toy drum as its bright colors slide off like wet paint dripping to the floor, leaving it gray. He stomps his pencil tip and puffs his cheeks at the unfairness. Camera: low angle from the dripping paint up to Sem's pouting face."
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "home",
+      "music": "mystery",
+      "text": "Footprints! Tiny sparkly ones... and they're stealing our colors!",
+      "action": "The purple pen girl Saf kneels on the living room rug holding a magnifying glass over a trail of tiny glittering gray footprints that shimmer like stardust across the wooden floor. She looks up with a detective's gleam. Camera: through-the-magnifier shot of the sparkling prints, then snap to Saf's excited face."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "home",
+      "music": "mystery",
+      "text": "Family meeting! Detective Dad is on the case.",
+      "action": "The blue dad pen Oz clicks on a flashlight and follows the sparkly footprint trail along the living room wall with exaggerated sneaky tiptoe steps on his pencil tip, glasses gleaming. The couch behind him quietly fades to gray. Camera: tracking shot beside Oz, flashlight beam sweeping."
+    },
+    {
+      "character": "biscuit",
+      "emotion": "happy",
+      "background": "home",
+      "music": "adventure",
+      "text": "Woof! Sparkly smell! That way, that way!",
+      "action": "The golden puppy Biscuit presses his nose to the sparkly footprints, tail spinning like a helicopter, then points one paw dramatically toward the garden window like a hunting dog. Camera: ground-level behind the sniffing puppy, prints glittering ahead."
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "home",
+      "music": "mystery",
+      "cast": [
+        "mas",
+        "mira"
+      ],
+      "text": "Our family photo! Quick — to the garden!",
+      "action": "Hero cliffhanger: the framed family drawing on the wall drains to gray before the pink mom pen Mas's eyes as she holds baby Mira. Mira reaches toward the gray frame with a tiny worried 'da?'. Mas's eyes narrow with determination. Camera: slow push-in on the graying photo, then whip to Mas's resolute face.",
+      "model": "full"
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "garden_day",
+      "music": "mystery",
+      "text": "The trail is fresh. Stay sharp, team.",
+      "action": "The blue dad pen Oz tiptoes across dewy grass following the glittering footprints, flashlight in hand even in daylight. Half the roses on the bush ahead are already gray, half still red. Camera: low tracking shot through grass blades, dew sparkling, tension building."
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "garden_day",
+      "music": "mystery",
+      "text": "Something's IN there! It's small... and sniffling?",
+      "action": "The green toddler pen Sem points at the big rose bush, which trembles slightly. A tiny sad sniffle sound comes from inside. Sem leans in on his pencil tip, ear first, eyes going soft. Camera: close on the trembling bush, one gray rose shaking loose a petal."
+    },
+    {
+      "character": "biscuit",
+      "emotion": "happy",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "Woof... little friend? Come out, little friend!",
+      "action": "The golden puppy Biscuit very gently noses the rose branches apart, ears soft, tail low and friendly — his gentlest hunting-dog manner. Camera: intimate close-up of Biscuit's careful nose parting the leaves, soft light through petals."
+    },
+    {
+      "character": "pip",
+      "emotion": "sad",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "I'm sorry... I just wanted to be pretty like you.",
+      "action": "HERO REVEAL: the branches part to show a tiny colorless chameleon — Pip, matte gray like unpainted clay — curled up hugging a glowing swirl of stolen red rose-color like a blanket, huge teary eyes looking up. A single tear rolls and sparkles. Camera: intimate slow push-in, shallow depth of field, heartbreaking soft light.",
+      "model": "full"
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "A chameleon with no color of his own... that's why!",
+      "action": "The purple pen girl Saf crouches with her magnifying glass lowered, putting it away out of respect, eyes wide with realization and sympathy. Behind her the gray roses sway gently. Camera: medium close-up, Saf's expression softening from detective to friend."
+    },
+    {
+      "character": "pip",
+      "emotion": "sad",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "Chameleons change color. But I was born... blank.",
+      "action": "The tiny gray chameleon Pip stands up on his little paws and shows his colorless body, turning slowly, tail drooping. The stolen color-swirl hovers beside him like a guilty secret. He can't meet anyone's eyes. Camera: gentle orbit around Pip, emphasizing the blank gray against the colorful garden remains."
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "Pip! Pip pip pip!",
+      "action": "The yellow baby pen Mira toddles forward fearlessly on her tiny pencil tip and pats the gray chameleon's head with her little hand, giggling, naming him. The chameleon blinks in shock at the kindness. Camera: heart-melting two-shot at baby height, soft sparkles drifting."
+    },
+    {
+      "character": "mas",
+      "emotion": "neutral",
+      "background": "garden_day",
+      "music": "calm",
+      "text": "Sweetheart... stolen colors never shine. Come here.",
+      "action": "The pink mom pen Mas kneels down to the tiny chameleon's level and opens her arms warmly, pearl necklace catching the light, the gentlest mom smile. Camera: low warm two-shot, golden light rimming Mas."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "garden_day",
+      "music": "happy",
+      "text": "You can have SOME green! Sharing makes it bigger!",
+      "action": "The green toddler pen Sem proudly holds out his half-gray toy drum toward the chameleon, offering it with both arms, bouncing on his pencil tip. Camera: eye-level on the offered drum, Sem's beaming face above it."
+    },
+    {
+      "character": "pip",
+      "emotion": "surprised",
+      "background": "garden_day",
+      "music": "mystery",
+      "text": "N-no, wait — when I feel too much, I can't hold them—!",
+      "action": "The gray chameleon Pip trembles, overwhelmed by kindness — the stolen color-swirls around him start spinning faster and faster, wobbling out of control like a storm forming, his eyes going wide with panic. Camera: tightening close-up as the swirl accelerates, wind ruffling grass.",
+      "model": "full"
+    },
+    {
+      "character": "pip",
+      "emotion": "surprised",
+      "background": "garden_day",
+      "music": "adventure",
+      "text": "I'm sorryyyyy!",
+      "action": "HERO CLIFFHANGER: with a great WHOOSH the panicking chameleon accidentally inhales ALL the color from the entire garden in a spiraling rainbow vortex — roses, grass, sky draining into him in streaks — then he rockets away over the fence in fright, leaving a completely gray world behind. Camera: epic wide shot of the color vortex, then silence and gray.",
+      "model": "full"
+    },
+    {
+      "character": "oz",
+      "emotion": "sad",
+      "background": "gray_garden",
+      "music": "calm",
+      "text": "The whole world... turned off.",
+      "action": "Hero shot: the blue dad pen Oz stands alone in the now completely gray garden, the only color in frame, looking around slowly at the drained world. A single gray petal falls. He takes off his glasses and wipes them, quietly stunned. Camera: slow wide pan across the gray world ending on colorful Oz.",
+      "model": "full"
+    },
+    {
+      "character": "saf",
+      "emotion": "sad",
+      "background": "gray_garden",
+      "music": "calm",
+      "text": "Colors aren't gone, Dad. They're locked inside him... and he's scared.",
+      "action": "The purple pen girl Saf gently touches a gray rose — it's still soft and alive, just colorless. She looks up thoughtfully, being the smart one, a plan forming behind her eyes. Camera: macro on her hand touching the gray petal, then rising to her determined face."
+    },
+    {
+      "character": "bas",
+      "emotion": "neutral",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "Okay, saddest vlog ever. We HAVE to find him.",
+      "action": "The teal teenager pen Bas walks slowly down the gray street filming with her pink phone — the phone the only splash of pink in a pencil-sketch world. She lowers the phone, genuinely moved. Camera: over-shoulder phone screen showing the gray street, then her sincere face."
+    },
+    {
+      "character": "biscuit",
+      "emotion": "happy",
+      "background": "gray_street",
+      "music": "adventure",
+      "text": "Woof! Sparkle trail! This way!",
+      "action": "The golden puppy Biscuit — vivid gold against the gray street — runs nose-down along a faint glittering trail of color-dust, tail high, absolutely certain. Camera: energetic ground-level tracking beside the puppy, sparkles kicking up."
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "Pip! Ooooh! Pip-pip!",
+      "action": "The yellow baby pen Mira, carried snug in the crook of one pink arm, points her whole tiny arm at a faint rainbow shimmer leaking from under a gray wooden bench ahead. Camera: follow the point to the bench, shimmer pulsing softly like a hiding heartbeat."
+    },
+    {
+      "character": "pip",
+      "emotion": "sad",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "Stay back... I break everything pretty.",
+      "action": "Under the gray bench, the tiny chameleon Pip is curled in a ball while stolen colors swirl around him like an angry little storm he can't calm — reds and blues orbiting stormily. He hides his face behind his tail. Camera: low intimate shot under the bench, colors casting moving glows on his gray skin.",
+      "model": "full"
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "You know... when Sem was born, I was scared to hold him too.",
+      "action": "The blue dad pen Oz calmly sits down on the gray ground next to the bench — not reaching in, just sitting companionably, hands resting, looking at the sky. The color-storm under the bench slows a little. Camera: side profile two-shot, big calm dad and tiny hiding chameleon."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "Scared just means your heart is doing a big jump!",
+      "action": "The green toddler pen Sem plops down cross-armed beside Oz, nodding with four-year-old confidence at his own wisdom. The color-storm under the bench slows more, one blue swirl peeking out curiously. Camera: warm three-quarter shot, the peeking swirl glowing at frame edge."
+    },
+    {
+      "character": "mas",
+      "emotion": "neutral",
+      "background": "gray_street",
+      "music": "calm",
+      "text": "Colors come from love, little one. Not from taking — from giving.",
+      "action": "SIGNATURE LINE: the pink mom pen Mas kneels gracefully by the bench and speaks the words gently, hand on her heart. The swirling color-storm under the bench goes almost still, listening. A tiny gray nose peeks out. Camera: slow push-in on Mas, then rack focus to the peeking nose.",
+      "model": "full"
+    },
+    {
+      "character": "saf",
+      "emotion": "happy",
+      "background": "gray_street",
+      "music": "adventure",
+      "text": "Then let's GIVE him one — a rainbow party!",
+      "action": "The purple pen girl Saf jumps up with the idea, star on her chest catching light, finger raised in eureka. Camera: snap zoom to her lit-up face, gray street behind her suddenly feeling less heavy."
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "gray_street",
+      "music": "adventure",
+      "text": "Operation Rainbow Party. This is going to be EPIC.",
+      "action": "The teal teenager pen Bas spins her pink phone in her hand and strikes a mission pose, sunglasses down. Behind her the family's colors glow warmly against the gray street. Camera: hero low angle on Bas, wind in imaginary hair, chapter-ending energy."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "adventure",
+      "cast": [
+        "oz",
+        "sem"
+      ],
+      "text": "Lanterns up, little buddy! Party for a friend!",
+      "action": "Party prep: the blue dad pen Oz lifts the green toddler pen Sem on his shoulders so Sem can hang gray paper lanterns shaped like hearts along the fence — the world gray, the two of them vivid. Camera: sweeping crane move along the lantern line."
+    },
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "adventure",
+      "cast": [
+        "mas",
+        "saf"
+      ],
+      "text": "A little to the left... perfect. He will LOVE it.",
+      "action": "The pink mom pen Mas and the purple pen girl Saf paint a big heart on a banner together — and where their brushes touch, faint pink and purple glow through the gray, the first color the world has seen. They share a proud look. Camera: close on the glowing brushstrokes, then the shared smile."
+    },
+    {
+      "character": "biscuit",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "happy",
+      "text": "Woof woof! Brushes! Coming through!",
+      "action": "The golden puppy Biscuit trots proudly across the gray garden carrying a basket of paintbrushes in his mouth, tail metronome-steady, very important delivery energy. Camera: jaunty tracking shot, one brush bouncing out and Biscuit catching it mid-air."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "happy",
+      "text": "Boom boom... PARTY!",
+      "action": "The green toddler pen Sem drums a happy beat on his gray toy drum, marching in place on his pencil tip, leading the party mood all by himself. Gray confetti he throws sparkles faintly. Camera: fun low angle, drumsticks blurring, pure joy."
+    },
+    {
+      "character": "pip",
+      "emotion": "surprised",
+      "background": "gray_garden",
+      "music": "calm",
+      "text": "For... me? All of this... for me?",
+      "action": "The tiny gray chameleon Pip peeks over the fence with just his eyes and hat-shaped head visible, seeing the heart lanterns and the banner — a party FOR HIM. His huge eyes shimmer, lip trembling between fear and hope. Camera: intimate close-up over the fence line, party bokeh behind.",
+      "model": "full"
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "calm",
+      "text": "Pip! Ta-daaa!",
+      "action": "HEART-MELT: the yellow baby pen Mira waddles up to the fence and offers the gray chameleon her own tiny yellow bow, holding it up with both hands, beaming — giving away her favorite thing. Camera: baby-height two-shot, the bow glowing faint yellow between them.",
+      "model": "full"
+    },
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "calm",
+      "cast": [
+        "mas",
+        "pip"
+      ],
+      "text": "From all of us, sweetheart... YOUR color.",
+      "action": "The pink mom pen Mas gently paints a small heart on the gray chameleon's chest, her brushstroke glowing warm. The chameleon holds very still, eyes enormous, hardly breathing. Heart lanterns sway softly behind them. Camera: tender close-up on the brush painting the tiny glowing heart.",
+      "model": "full"
+    },
+    {
+      "character": "pip",
+      "emotion": "happy",
+      "background": "gray_garden",
+      "music": "calm",
+      "text": "It's warm... it's SO warm!",
+      "action": "The tiny chameleon Pip looks down at the glowing painted heart on his chest as his happy tears fall onto it — each tear making the heart glow brighter and brighter, light spreading through his gray body like dawn. Camera: macro on the heart charging with light, reflections in his teary eyes.",
+      "model": "full"
+    },
+    {
+      "character": "pip",
+      "emotion": "happy",
+      "background": "garden_sunset",
+      "music": "happy",
+      "text": "COLORS! Colors for EVERYONE!",
+      "action": "THE MONEY SHOT: a magnificent rainbow shockwave ERUPTS from the little chameleon — waves of red, blue, yellow, green racing outward across the world, roses flushing red, grass rolling green, sky flooding blue, a giant rainbow arcing overhead as sparkles rain down. The chameleon spins in the air, now shimmering with his OWN rainbow color. Camera: epic pull-back wide as the color wave washes over everything.",
+      "model": "full"
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "garden_sunset",
+      "music": "happy",
+      "text": "BOOM BOOM RAINBOW!",
+      "action": "The green toddler pen Sem spins with arms out in the falling color-sparkle rain, his drum bright green again, splashes of color popping around his stomping pencil tip like paint puddles. Pure four-year-old ecstasy. Camera: spinning shot matching Sem's twirl, rainbow bokeh everywhere."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "garden_sunset",
+      "music": "happy",
+      "cast": [
+        "oz",
+        "mas",
+        "pip",
+        "mira"
+      ],
+      "text": "Welcome to the family, Pip. Colors come from love!",
+      "action": "FINALE: under the giant sunset rainbow, the blue dad pen Oz and the pink mom pen Mas kneel in a warm group hug around the now rainbow-shimmering chameleon Pip, baby Mira clapping her tiny hands in Mas's arm. The painted heart on Pip's chest glows. Golden hour light, drifting sparkles, pure warmth. Camera: slow rising crane shot from the hug up to the rainbow sky.",
+      "model": "full"
+    }
+  ]
+}

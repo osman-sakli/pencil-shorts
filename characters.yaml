@@ -173,6 +173,18 @@ characters:
     color: "#FFD75E"
     scale: 0.6
 
+  pip:
+    name: "Pip"
+    role: "Guest - colorless chameleon"
+    persona: "A tiny chameleon born without color. Shy, gentle, aches to be pretty. Speaks in short trembling sentences, brightens when shown kindness. Animal - normal paws (NO pencil tip)."
+    voice: "af_sky"
+    voice_provider: "edge"
+    voice_edge: "en-US-AnaNeural"
+    voice_rate: "+2%"
+    voice_pitch: "+22Hz"
+    color: "#B8B8C0"
+    scale: 0.55
+
 backgrounds:
   - home
   - kitchen

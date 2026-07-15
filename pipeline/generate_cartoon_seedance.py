@@ -161,14 +161,24 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
         sf_path = config.ROOT / start_frame
         image_urls = [fal_client.upload_file(str(sf_path))] + image_urls[:3]
         img_offset = 1
-    audio_url = fal_client.upload_file(str(audio))
-
     # Süreyi sese bağla: ses + 1.5 sn oyunculuk payı, 4-8 sn arası (tempo + maliyet)
     probe = subprocess.run(
         [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
          "-show_entries", "format=duration", "-of", "csv=p=0", str(audio)],
         capture_output=True, text=True)
     audio_s = float(probe.stdout.strip() or 5)
+
+    # fal minimumu 2.0 sn — kısa ünlemleri sessizlikle 2.2 sn'ye tamamla
+    upload_audio = audio
+    if audio_s < 2.1:
+        padded = audio.with_suffix(".padded.mp3")
+        subprocess.run(
+            [config.FFMPEG, "-y", "-i", str(audio),
+             "-af", "apad=whole_dur=2.2", "-c:a", "libmp3lame", "-q:a", "4",
+             str(padded)], check=True, capture_output=True)
+        upload_audio = padded
+        audio_s = 2.2
+    audio_url = fal_client.upload_file(str(upload_audio))
     duration = str(min(8, max(4, round(audio_s + 1.5))))
 
     args = {
