@@ -78,7 +78,21 @@ export const CartoonOverlay: React.FC<{ data: OverlayData }> = ({ data }) => {
 
   const active = data.beats.find((b) => frame >= b.startFrame && frame < b.endFrame);
 
-  const MUSIC_VOL = 0.13; // diyaloğun altında kalacak seviye
+  const MUSIC_SPEECH = 0.13; // konuşma altında
+  const MUSIC_GAP = 0.34;    // diyalog aralarında CANLI (Osman: cılız kalmasın)
+  const RAMP = 10;           // kenar yumuşatma (kare)
+
+  // Frame konuşma penceresinde mi → kıs; boşlukta → yükselt (yumuşak rampalı)
+  const musicVolAt = (absFrame: number): number => {
+    let minDist = Infinity;
+    for (const b of data.beats) {
+      if (absFrame >= b.startFrame && absFrame < b.endFrame) return MUSIC_SPEECH;
+      minDist = Math.min(minDist,
+        Math.abs(absFrame - b.startFrame), Math.abs(absFrame - b.endFrame));
+    }
+    const ramp = Math.min(1, minDist / RAMP);
+    return MUSIC_SPEECH + (MUSIC_GAP - MUSIC_SPEECH) * ramp;
+  };
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
@@ -97,11 +111,12 @@ export const CartoonOverlay: React.FC<{ data: OverlayData }> = ({ data }) => {
             <Audio
               src={staticFile(m.src)}
               loop
-              volume={(f) =>
-                interpolate(f, [0, 20, segDur - 20, segDur],
-                  [0, MUSIC_VOL, MUSIC_VOL, 0],
-                  { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
-              }
+              volume={(f) => {
+                const edgeFade = interpolate(f, [0, 20, segDur - 20, segDur],
+                  [0, 1, 1, 0],
+                  { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+                return musicVolAt(m.startFrame + f) * edgeFade;
+              }}
             />
           </Sequence>
         );
