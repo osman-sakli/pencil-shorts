@@ -57,13 +57,13 @@ STYLE = ("High-quality 3D animated children's cartoon, preschool TV series "
 
 # Kanonik karakter tarifleri — her prompt'a giren kimlik + boy + kalem ucu ayak
 CHAR_DESC = {
-    "oz":      "Oz the dad pen (TALLEST of all, dark blue body, black glasses, blue striped tie, pointed silver pencil-tip feet)",
-    "mas":     "Mas the mom pen (second tallest, slightly shorter than Oz, pink body, white pearl necklace, pink heart charm, pointed silver pencil-tip feet)",
-    "bas":     "Bas the teenage big sister pen (medium height, teal body, purple sunglasses, pink phone, small purse, pointed silver pencil-tip feet)",
-    "saf":     "Saf the 9-year-old little sister pen (short, purple body, big purple bow on her cap, yellow star on chest, pointed silver pencil-tip feet)",
-    "sem":     "Sem the 4-year-old little brother pen (very short and chubby, green body, green hoodie, pointed silver pencil-tip feet)",
-    "mira":    "Mira the 1-year-old baby girl pen (TINIEST pen, yellow body, pink pacifier, tiny pearl necklace, little bow, pointed silver pencil-tip feet)",
-    "biscuit": "Biscuit the puppy pen (golden-orange body, red collar with a bone tag, floppy ears, pointed silver pencil-tip feet)",
+    "oz":      "Oz the dad pen (TALLEST of all, dark blue body, black glasses, blue striped tie, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "mas":     "Mas the mom pen (second tallest, slightly shorter than Oz, pink body, white pearl necklace, pink heart charm, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "bas":     "Bas the teenage big sister pen (medium height, teal body, purple sunglasses, pink phone, small purse, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "saf":     "Saf the 9-year-old little sister pen (short, purple body, big purple bow on her cap, yellow star on chest, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "sem":     "Sem the 4-year-old little brother pen (very short and chubby, green body, green hoodie, small round green nose perfectly centered on his face, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "mira":    "Mira the 1-year-old baby girl pen (TINIEST pen, yellow body, pink pacifier, tiny pearl necklace, little bow, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
+    "biscuit": "Biscuit the puppy (golden-orange body, red collar with a bone tag, floppy ears, four normal puppy paws - he is an animal, NO pen tip)",
     "twinkle": "Twinkle the magical star child (small glowing golden five-pointed star, big sparkly eyes, rosy cheeks, tiny stubby arms, soft golden glow with sparkles, smaller than baby Mira, floats — no feet)",
 }
 
@@ -76,7 +76,7 @@ HARD_CONSTRAINTS = (
     "1) The ONLY characters allowed in the frame are the specific pencil "
     "characters listed above, matching their reference images pixel-for-pixel: "
     "same body color, same accessories, same face, same proportions, same "
-    "pencil-tip feet. No redesign, no restyle, no color shift between shots.\n"
+    "silver metal ballpoint-pen tips. No redesign, no restyle, no color shift between shots.\n"
     "2) Do NOT add any extra characters, extra pencils, background pencils, "
     "duplicates, crowds, or generic plain wooden pencils.\n"
     "3) Absolutely NO humans, no human people, no children, no human hands, "
@@ -85,7 +85,7 @@ HARD_CONSTRAINTS = (
     "characters only.\n"
     "4) Keep each character's size correct relative to the others: Oz tallest, "
     "then Mas, then Bas, then Saf, then Sem, then baby Mira the smallest.\n"
-    "5) Every pencil character stands and walks on pointed silver pencil-tip "
+    "5) Every pen character stands and walks on a single polished silver metal ballpoint-pen "
     "feet — never flat feet, never shoes, never human legs.\n"
     "6) Consistent preschool 3D cartoon style, bright and clean, no scary or "
     "realistic elements."
@@ -94,7 +94,7 @@ SIZE_RULE = ("Character heights follow the family order: dad Oz is the "
              "tallest, mom Mas slightly shorter, teen Bas shorter than mom, "
              "Saf child-sized, Sem toddler-sized, baby Mira the tiniest. "
              "EVERY character, including Sem and baby Mira, stands and walks "
-             "balanced on a single sharpened pencil-tip point instead of "
+             "balanced on a single polished silver metal ballpoint-pen tip instead of "
              "feet — no human feet or shoes.")
 
 
