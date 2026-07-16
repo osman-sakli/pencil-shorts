@@ -29,6 +29,8 @@ export interface OverlayData {
   beats: OverlayBeat[];
   /** Bölüm parçaları (Part 1/2…): kaynak videonun bu karesinden başla */
   startFrom?: number;
+  /** Dikey yerleşim: "cover" (ortadan kırp) | "blurfill" (tam kare + bulanık dolgu) */
+  fitMode?: "cover" | "blurfill";
   /** Sahne ruh haline göre arka plan müziği segmentleri */
   music?: MusicSegment[];
 }
@@ -96,12 +98,35 @@ export const CartoonOverlay: React.FC<{ data: OverlayData }> = ({ data }) => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
-      {/* objectFit cover: 16:9 master 9:16 tuvale ortadan kırpılarak oturur */}
-      <OffthreadVideo
-        src={staticFile(data.videoSrc)}
-        startFrom={data.startFrom ?? 0}
-        style={{ width: "100%", height: "100%", objectFit: "cover" }}
-      />
+      {data.fitMode === "blurfill" ? (
+        <>
+          {/* Bulanık dolgu: tam 16:9 kare ortada GÖRÜNÜR, üst/alt bulanık dolgu
+              (Osman: "dikeyde görüntünün tamamı çıksın") */}
+          <AbsoluteFill>
+            <OffthreadVideo
+              src={staticFile(data.videoSrc)}
+              startFrom={data.startFrom ?? 0}
+              muted
+              style={{ width: "100%", height: "100%", objectFit: "cover",
+                       filter: "blur(36px) brightness(0.7)", transform: "scale(1.12)" }}
+            />
+          </AbsoluteFill>
+          <AbsoluteFill style={{ justifyContent: "center" }}>
+            <OffthreadVideo
+              src={staticFile(data.videoSrc)}
+              startFrom={data.startFrom ?? 0}
+              style={{ width: "100%", height: "auto" }}
+            />
+          </AbsoluteFill>
+        </>
+      ) : (
+        /* cover: 16:9 master 9:16 tuvale ortadan kırpılarak oturur */
+        <OffthreadVideo
+          src={staticFile(data.videoSrc)}
+          startFrom={data.startFrom ?? 0}
+          style={{ width: "100%", height: "100%", objectFit: "cover" }}
+        />
+      )}
 
       {/* Sahne ruh haline göre müzik — fade in/out'lu segmentler */}
       {(data.music ?? []).map((m, i) => {

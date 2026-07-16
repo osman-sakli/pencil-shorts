@@ -55,7 +55,8 @@ def main() -> None:
                  "startFrom": start,
                  "beats": shifted,
                  "music": music,
-                 "width": 1080, "height": 1920}
+                 "width": 1080, "height": 1920,
+                 "fitMode": "blurfill"}
         props = config.OUT / f"highlight_{hi}_props.json"
         props.write_text(json.dumps({"data": pdata}, ensure_ascii=False), encoding="utf-8")
 

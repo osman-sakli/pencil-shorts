@@ -73,6 +73,7 @@ def main() -> None:
                  "music": music}
         if args.portrait:
             pdata["width"], pdata["height"] = 1080, 1920
+            pdata["fitMode"] = "blurfill"  # tam görüntü + bulanık dolgu (kırpma yok)
         props = config.OUT / f"cartoon_part_{pi}_props.json"
         props.write_text(json.dumps({"data": pdata}, ensure_ascii=False), encoding="utf-8")
 
