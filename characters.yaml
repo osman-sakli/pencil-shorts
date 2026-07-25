@@ -185,6 +185,18 @@ characters:
     color: "#B8B8C0"
     scale: 0.55
 
+  rolo:
+    name: "Rolo"
+    role: "Guest - wise ladybug guide"
+    persona: "A small wise old ladybug who lives under the couch. Speaks slowly and kindly, like a gentle grandfather. Knows all the secrets of the tiny world. Never panics, always has a calm word of wisdom."
+    voice: "af_sky"
+    voice_provider: "edge"
+    voice_edge: "en-US-GuyNeural"
+    voice_rate: "-15%"
+    voice_pitch: "-25Hz"
+    color: "#E53935"
+    scale: 0.35
+
 backgrounds:
   - home
   - kitchen

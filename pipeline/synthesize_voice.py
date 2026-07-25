@@ -15,6 +15,7 @@ TTS_PROVIDER options:
 from __future__ import annotations
 import json
 import asyncio
+import re
 import subprocess
 import numpy as np
 from pathlib import Path
@@ -90,17 +91,32 @@ def _edge_mod(base: str, delta: int, unit: str) -> str:
     total = val + delta
     return f"{'+' if total >= 0 else ''}{total}{unit}"
 
+def _syllable_weight(word: str) -> float:
+    """Gerçek konuşma süresine karakter sayısından daha yakın kaba hece tahmini.
+
+    Kısa kelimeler ("a", "is", "to") harf sayısına göre dağıtımda gereğinden
+    uzun süre alıyordu — bu da altyazıda yanlış kelimenin vurgulanmasına yol
+    açıyordu (Osman, 2026-07-17). Sesli harf grupları + sabit taban süre.
+    """
+    w = word.strip(".,!?'\"()-").lower()
+    if not w:
+        return 1.0
+    groups = re.findall(r"[aeiouy]+", w)
+    syllables = max(1, len(groups))
+    return syllables + 0.6  # sabit taban: en kısa kelime bile bir miktar süre alır
+
+
 def _words_from_sentence(sent_text: str, sent_start: float, sent_dur: float) -> list[dict]:
-    """Distribute word timing within a sentence proportionally by character count."""
+    """Distribute word timing within a sentence by approximate syllable weight."""
     raw_words = sent_text.split()
     if not raw_words:
         return []
-    char_counts = [max(1, len(w.strip(".,!?'\"()-"))) for w in raw_words]
-    total_chars = sum(char_counts)
+    weights = [_syllable_weight(w) for w in raw_words]
+    total = sum(weights)
     words: list[dict] = []
     t = sent_start
-    for w, cc in zip(raw_words, char_counts):
-        word_dur = sent_dur * cc / total_chars
+    for w, wt in zip(raw_words, weights):
+        word_dur = sent_dur * wt / total
         words.append({"word": w, "start": t, "end": t + word_dur})
         t += word_dur
     return words

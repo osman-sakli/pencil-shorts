@@ -65,6 +65,8 @@ CHAR_DESC = {
     "mira":    "Mira the 1-year-old baby girl pen (TINIEST pen, yellow body, pink pacifier, tiny pearl necklace, little bow, a single polished SILVER METAL BALLPOINT-PEN tip instead of feet)",
     "biscuit": "Biscuit the puppy (golden-orange body, red collar with a bone tag, floppy ears, four normal puppy paws - he is an animal, NO pen tip)",
     "twinkle": "Twinkle the magical star child (small glowing golden five-pointed star, big sparkly eyes, rosy cheeks, tiny stubby arms, soft golden glow with sparkles, smaller than baby Mira, floats — no feet)",
+    "pip":     "Pip the chameleon (small matte gray-white clay-colored body, huge sad-then-happy eyes with long lashes, curled tail, tiny paws — an animal, NO pen tip)",
+    "rolo":    "Rolo the wise ladybug (glossy red shell with black spots, tiny round gold-wire glasses, warm kind eyes, thin antennae with round tips, six tiny legs — an animal, NO pen tip, very small)",
 }
 
 # Her karaktere sabit seed → aynı karakter aynı çekirdekten üretilir (kayma azalır)
