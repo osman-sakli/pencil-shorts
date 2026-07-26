@@ -3,175 +3,509 @@
   "background": "wall_door",
   "music": "adventure",
   "description": "A tiny glowing door appears on the wall... and it shrinks the WHOLE family! Now their living room is a GIANT jungle, and they have until sunset to find their way home! 🐞🚪 A story about teamwork and being tiny but mighty! #kids #cartoon #adventure #penfamily\n\nMusic licensed via Pixabay.",
-  "hashtags": ["kids", "cartoon", "adventure", "tiny", "family", "ladybug", "teamwork"],
+  "hashtags": [
+    "kids",
+    "cartoon",
+    "adventure",
+    "tiny",
+    "family",
+    "ladybug",
+    "teamwork"
+  ],
   "environments": {
     "living_room_normal": "the Pen Family's cozy 3D cartoon living room at normal size: big soft orange couch, round colorful rug, framed drawings of pencil characters on warm yellow walls, a wooden coffee table, afternoon sunlight through the window",
     "wall_door": "a close view of the living room wall where a TINY ornate glowing door has appeared, no bigger than a coin: a miniature carved wooden door with a keyhole shining warm golden light, tiny carved vine patterns around the frame, faint golden sparkle dust drifting from the keyhole",
     "tiny_rug_meadow": "an ant's-eye view of the living room turned GIANT: towering rug fibers rising like golden wheat stalks all around, glowing dust motes drifting like fireflies through thick sunbeams, a massive coffee-table leg looming like a tree trunk in the distance, tiny scale wonder",
     "tiny_shoe_cave": "an ant's-eye view beside a giant sneaker lying on its side like a cave entrance, a dangling shoelace hanging down like a thick rope, a beam of window light cutting through like a spotlight, dust particles sparkling in the beam",
     "tiny_canyon": "an ant's-eye view of a dramatic gap between the giant rug's edge and the wood floor below, like a deep canyon, tiny wood-grain cliffs, floating dust motes drifting in the gap like clouds, a long shoelace stretched across like a rope bridge",
-    "tiny_bookshelf": "an ant's-eye view from a low bookshelf ledge, giant books towering like colorful skyscrapers on either side, warm golden afternoon light, a dizzying view down to the canyon and rug meadow far below",
-    "tiny_room_sunset": "the same GIANT living room now bathed in deep orange sunset light pouring through the window, long dramatic shadows stretching across the rug meadow, the light fading fast, urgent golden-red atmosphere",
+    "tiny_bookshelf": "an ant's-eye view from a low bookshelf ledge, giant books towering on either side like tall cliffs, warm golden afternoon light, a dizzying view down to the canyon and rug meadow far below. COMPLETELY EMPTY of any city, buildings, streets, or distant figures — only the towering books and warm light.",
+    "tiny_room_sunset": "the same GIANT living room now bathed in deep orange sunset light pouring through the window, long dramatic shadows stretching across the rug meadow, the light fading fast, urgent golden-red atmosphere. The room is EMPTY of any other figures in the background — only the characters in this shot.",
     "wall_door_sunset": "the close view of the wall with the tiny glowing door, now lit by deep orange sunset light, the door's golden glow flickering and dimming like a candle running low, sparkle dust falling slower and slower"
   },
   "beats": [
-    {"character": "saf", "emotion": "surprised", "background": "wall_door", "music": "mystery",
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "wall_door",
+      "music": "mystery",
       "text": "Wait... is that a TINY door on the wall?",
-      "action": "Close-up: the purple pen girl Saf leans in close to the living room wall, eyes huge, pointing at a coin-sized ornate wooden door glowing softly with golden light from its keyhole. Camera: slow push-in on the tiny glowing door, Saf's amazed face reflected faintly in the light."},
-    {"character": "sem", "emotion": "surprised", "background": "wall_door", "music": "mystery",
+      "action": "Close-up: the purple pen girl Saf leans in close to the living room wall, eyes huge, pointing at a coin-sized ornate wooden door glowing softly with golden light from its keyhole. Camera: slow push-in on the tiny glowing door, Saf's amazed face reflected faintly in the light."
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "wall_door",
+      "music": "mystery",
       "text": "A door for ANTS? I want an ant door too!",
-      "action": "The green toddler pen Sem presses his whole face close to the tiny door, one eye squinting through the glowing keyhole, breath fogging the tiny wood. Camera: extreme close-up through the keyhole perspective, golden light washing over Sem's eye."},
-    {"character": "oz", "emotion": "neutral", "background": "wall_door", "music": "mystery",
+      "action": "The green toddler pen Sem presses his whole face close to the tiny door, one eye squinting through the glowing keyhole, breath fogging the tiny wood. Camera: extreme close-up through the keyhole perspective, golden light washing over Sem's eye."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "wall_door",
+      "music": "mystery",
       "text": "Nobody touch the mysterious glowing door. Family meeting first.",
-      "action": "The blue dad pen Oz adjusts his glasses and holds up one hand in a calm 'stop' gesture, studying the tiny door like a detective, chin tilted thoughtfully. Camera: medium shot, Oz's cautious silhouette beside the glowing keyhole."},
-    {"character": "sem", "emotion": "happy", "background": "wall_door", "music": "mystery",
+      "action": "The blue dad pen Oz adjusts his glasses and holds up one hand in a calm 'stop' gesture, studying the tiny door like a detective, chin tilted thoughtfully. Camera: medium shot, Oz's cautious silhouette beside the glowing keyhole."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "wall_door",
+      "music": "mystery",
       "text": "Too late, I already knocked!",
       "action": "The green toddler pen Sem grins mischievously and taps the tiny door twice with one finger — the golden light flares bright, sparkle dust bursts outward like a firework in slow motion. Camera: dramatic slow-motion burst of golden sparkles filling the frame.",
-      "model": "full"},
-    {"character": "mas", "emotion": "surprised", "background": "living_room_normal", "cast": ["mas", "oz"], "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "living_room_normal",
+      "cast": [
+        "mas",
+        "oz"
+      ],
+      "music": "mystery",
       "text": "Everyone hold hands — that light is getting BIG!",
-      "action": "The pink mom pen Mas grabs the blue dad pen Oz's hand as a wave of glowing golden dust rolls across the living room like fog, swallowing the couch and rug in sparkling light. Camera: wide shot, the golden wave rushing toward camera."},
-    {"character": "mira", "emotion": "surprised", "background": "living_room_normal", "music": "mystery",
+      "action": "The pink mom pen Mas grabs the blue dad pen Oz's hand as a wave of glowing golden dust rolls across the living room like fog, swallowing the couch and rug in sparkling light. Camera: wide shot, the golden wave rushing toward camera."
+    },
+    {
+      "character": "mira",
+      "emotion": "surprised",
+      "background": "living_room_normal",
+      "music": "mystery",
       "text": "Ooooh! Shiny shiny!",
-      "action": "The yellow baby pen Mira reaches both tiny arms up into the rolling golden dust cloud, giggling with wonder as sparkles swirl around her. Camera: low warm close-up, golden light reflecting in Mira's huge eyes."},
-    {"character": "oz", "emotion": "surprised", "background": "tiny_rug_meadow", "cast": ["oz", "mas", "saf"], "music": "mystery",
+      "action": "The yellow baby pen Mira reaches both tiny arms up into the rolling golden dust cloud, giggling with wonder as sparkles swirl around her. Camera: low warm close-up, golden light reflecting in Mira's huge eyes."
+    },
+    {
+      "character": "oz",
+      "emotion": "surprised",
+      "background": "tiny_rug_meadow",
+      "cast": [
+        "oz",
+        "mas",
+        "saf"
+      ],
+      "music": "mystery",
       "text": "Why is our rug suddenly the size of a JUNGLE?!",
       "action": "HERO REVEAL: the golden dust clears to show the blue dad pen Oz, pink mom pen Mas, and purple pen girl Saf standing ant-sized in a towering meadow of giant rug fibers, sunbeams like searchlights above, a massive coffee-table leg looming like a tree trunk far away. Camera: epic slow pull-back revealing the tiny-scale wonder.",
-      "model": "full"},
-    {"character": "sem", "emotion": "happy", "background": "tiny_rug_meadow", "music": "adventure",
+      "model": "full"
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "music": "adventure",
       "text": "WE'RE TINY! This is the BEST DAY EVER!",
-      "action": "The green toddler pen Sem spins in a circle among the giant rug fibers, arms out, completely delighted, dust motes swirling around his stomping ballpoint tip. Camera: spinning shot matching Sem's twirl, golden dust bokeh everywhere."},
-    {"character": "bas", "emotion": "surprised", "background": "tiny_rug_meadow", "music": "mystery",
+      "action": "The green toddler pen Sem spins in a circle among the giant rug fibers, arms out, completely delighted, dust motes swirling around his stomping ballpoint tip. Camera: spinning shot matching Sem's twirl, golden dust bokeh everywhere."
+    },
+    {
+      "character": "bas",
+      "emotion": "surprised",
+      "background": "tiny_rug_meadow",
+      "music": "mystery",
       "text": "My phone is bigger than ME now. Not okay.",
-      "action": "The teal teenager pen Bas stares up in disbelief at her own pink phone lying nearby, now the size of a building compared to her, screen glowing faintly. Camera: low angle emphasizing the towering phone against tiny Bas."},
-    {"character": "saf", "emotion": "neutral", "background": "tiny_rug_meadow", "music": "mystery",
+      "action": "The teal teenager pen Bas stares up in disbelief at her own pink phone lying nearby, now the size of a building compared to her, screen glowing faintly. Camera: low angle emphasizing the towering phone against tiny Bas."
+    },
+    {
+      "character": "saf",
+      "emotion": "neutral",
+      "background": "tiny_rug_meadow",
+      "music": "mystery",
       "text": "The tiny door is our only way back. We must find it.",
-      "action": "The purple pen girl Saf points toward the distant coffee-table-leg tree trunk, tracing an invisible path with her finger, thinking like a strategist. Camera: over-the-shoulder shot along her pointing arm toward the giant landscape."},
-    {"character": "oz", "emotion": "neutral", "background": "tiny_rug_meadow", "cast": ["oz", "mas", "mira"], "music": "adventure",
+      "action": "The purple pen girl Saf points toward the distant coffee-table-leg tree trunk, tracing an invisible path with her finger, thinking like a strategist. Camera: over-the-shoulder shot along her pointing arm toward the giant landscape."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "tiny_rug_meadow",
+      "cast": [
+        "oz",
+        "mas",
+        "mira"
+      ],
+      "music": "adventure",
       "text": "Then let's go home, little pencils. Stay close.",
-      "action": "Chapter cliffhanger: the blue dad pen Oz takes point, pink mom pen Mas carrying baby Mira close behind, all three beginning to walk through the towering golden rug-fiber meadow into the unknown. Camera: wide tracking shot from behind as they walk into the glowing wilderness."},
-    {"character": "sem", "emotion": "surprised", "background": "tiny_shoe_cave", "music": "mystery",
+      "action": "Chapter cliffhanger: the blue dad pen Oz takes point, pink mom pen Mas carrying baby Mira close behind, all three beginning to walk through the towering golden rug-fiber meadow into the unknown. Camera: wide tracking shot from behind as they walk into the glowing wilderness."
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "tiny_shoe_cave",
+      "music": "mystery",
       "text": "There's a CAVE! With a rope hanging down!",
-      "action": "The green toddler pen Sem points excitedly at a giant sneaker lying on its side like a cave mouth, a dangling shoelace hanging like a thick rope inside. Camera: low dramatic angle up at the shoe-cave entrance."},
-    {"character": "rolo", "emotion": "neutral", "background": "tiny_shoe_cave", "music": "mystery",
+      "action": "The green toddler pen Sem points excitedly at a giant sneaker lying on its side like a cave mouth, a dangling shoelace hanging like a thick rope inside. Camera: low dramatic angle up at the shoe-cave entrance."
+    },
+    {
+      "character": "rolo",
+      "emotion": "neutral",
+      "background": "tiny_shoe_cave",
+      "music": "mystery",
       "text": "Well now. Visitors. Haven't had those in a while.",
       "action": "HERO REVEAL: from deep inside the shoe-cave shadow, a pair of warm eyes blink open behind tiny round glasses — Rolo the wise ladybug steps forward into the light beam, red shell gleaming, antennae twitching curiously. Camera: slow reveal from silhouette to full light, Rolo's kind smile emerging.",
-      "model": "full"},
-    {"character": "saf", "emotion": "surprised", "background": "tiny_shoe_cave", "cast": ["saf", "rolo"], "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "tiny_shoe_cave",
+      "cast": [
+        "saf",
+        "rolo"
+      ],
+      "music": "mystery",
       "text": "You can talk?! Wait — do you know the way home?",
-      "action": "The purple pen girl Saf kneels down to Rolo's tiny height, eyes wide with hope, hands clasped. Rolo nods slowly, ancient and calm. Camera: intimate two-shot at bug-height, warm cave light behind them."},
-    {"character": "rolo", "emotion": "neutral", "background": "tiny_shoe_cave", "music": "calm",
+      "action": "The purple pen girl Saf kneels down to Rolo's tiny height, eyes wide with hope, hands clasped. Rolo nods slowly, ancient and calm. Camera: intimate two-shot at bug-height, warm cave light behind them."
+    },
+    {
+      "character": "rolo",
+      "emotion": "neutral",
+      "background": "tiny_shoe_cave",
+      "music": "calm",
       "text": "The little door only stays open until sunset, little ones.",
-      "action": "Rolo the ladybug gestures upward with one small leg toward the light beam, his round glasses catching a glint of gold. Camera: close on Rolo's wise face, dust motes drifting past like a clock ticking."},
-    {"character": "mas", "emotion": "surprised", "background": "tiny_shoe_cave", "music": "mystery",
+      "action": "Rolo the ladybug gestures upward with one small leg toward the light beam, his round glasses catching a glint of gold. Camera: close on Rolo's wise face, dust motes drifting past like a clock ticking."
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "tiny_shoe_cave",
+      "music": "mystery",
       "text": "And if we don't make it back by then...?",
-      "action": "The pink mom pen Mas holds baby Mira a little tighter, worry crossing her face as she waits for the answer. Camera: close on Mas's anxious expression, golden light dimming slightly around the edges of frame."},
-    {"character": "rolo", "emotion": "sad", "background": "tiny_shoe_cave", "music": "calm",
+      "action": "The pink mom pen Mas holds baby Mira a little tighter, worry crossing her face as she waits for the answer. Camera: close on Mas's anxious expression, golden light dimming slightly around the edges of frame."
+    },
+    {
+      "character": "rolo",
+      "emotion": "sad",
+      "background": "tiny_shoe_cave",
+      "music": "calm",
       "text": "Then this tiny world becomes your home... forever.",
-      "action": "Rolo the ladybug lowers his head gently, not to scare them but with honest gravity, his antennae drooping slightly. Camera: slow push-in on Rolo, the weight of the words landing in silence."},
-    {"character": "oz", "emotion": "neutral", "background": "tiny_shoe_cave", "music": "adventure",
+      "action": "Rolo the ladybug lowers his head gently, not to scare them but with honest gravity, his antennae drooping slightly. Camera: slow push-in on Rolo, the weight of the words landing in silence."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "tiny_shoe_cave",
+      "music": "adventure",
       "text": "Then we move fast. Rolo — lead the way.",
-      "action": "The blue dad pen Oz straightens his tie with determination, nodding to Rolo, ready to march. Camera: heroic low angle on Oz against the cave-mouth light."},
-    {"character": "biscuit", "emotion": "happy", "background": "tiny_rug_meadow", "music": "adventure",
+      "action": "The blue dad pen Oz straightens his tie with determination, nodding to Rolo, ready to march. Camera: heroic low angle on Oz against the cave-mouth light."
+    },
+    {
+      "character": "biscuit",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "music": "adventure",
       "text": "WOOF!!",
       "action": "GIANT REVEAL: an enormous golden shape fills the sky above the tiny group — Biscuit the puppy, now towering like a golden mountain of fur from their ant-sized view, his single giant paw landing nearby with a soft thud, tail wagging like a windstorm. Camera: dramatic low-angle wide shot, tiny family dwarfed beneath the colossal friendly dog.",
-      "model": "full"},
-    {"character": "sem", "emotion": "surprised", "background": "tiny_rug_meadow", "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "tiny_rug_meadow",
+      "music": "mystery",
       "text": "Biscuit got HUGE! Or did we get tiny? Both?!",
-      "action": "The green toddler pen Sem cranes his neck all the way back, mouth open, staring up at the now-mountain-sized Biscuit looming overhead. Camera: extreme low angle emphasizing the scale difference."},
-    {"character": "rolo", "emotion": "happy", "background": "tiny_rug_meadow", "cast": ["rolo", "biscuit"], "music": "adventure",
+      "action": "The green toddler pen Sem cranes his neck all the way back, mouth open, staring up at the now-mountain-sized Biscuit looming overhead. Camera: extreme low angle emphasizing the scale difference."
+    },
+    {
+      "character": "rolo",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "cast": [
+        "rolo",
+        "biscuit"
+      ],
+      "music": "adventure",
       "text": "He didn't shrink. Lucky for you — he's the fastest ride in this jungle.",
-      "action": "Rolo the ladybug pats the ground affectionately near Biscuit's colossal paw, clearly old friends, while the giant dog's tail thumps happily in the background. Camera: medium shot balancing tiny Rolo against the enormous friendly paw."},
-    {"character": "mas", "emotion": "happy", "background": "tiny_rug_meadow", "cast": ["mas", "biscuit"], "music": "adventure",
+      "action": "Rolo the ladybug pats the ground affectionately near Biscuit's colossal paw, clearly old friends, while the giant dog's tail thumps happily in the background. Camera: medium shot balancing tiny Rolo against the enormous friendly paw."
+    },
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "cast": [
+        "mas",
+        "biscuit"
+      ],
+      "music": "adventure",
       "text": "Climb aboard, little pencils! Chapter cliffhanger — hold ON!",
-      "action": "Chapter cliffhanger: the pink mom pen Mas helps baby Mira climb onto giant Biscuit's soft golden fur like scaling a hill, the whole family scrambling up his enormous back as he prepares to bound forward. Camera: sweeping crane shot rising with the family up onto Biscuit's back, golden meadow spread below."},
-    {"character": "sem", "emotion": "happy", "background": "tiny_rug_meadow", "cast": ["sem", "biscuit"], "music": "adventure",
+      "action": "Chapter cliffhanger: the pink mom pen Mas helps baby Mira climb onto giant Biscuit's soft golden fur like scaling a hill, the whole family scrambling up his enormous back as he prepares to bound forward. Camera: sweeping crane shot rising with the family up onto Biscuit's back, golden meadow spread below."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "cast": [
+        "sem",
+        "biscuit"
+      ],
+      "music": "adventure",
       "text": "GIDDY UP, MOUNTAIN DOG!",
-      "action": "The green toddler pen Sem pumps both fists in the air, riding high on Biscuit's giant back as the massive dog bounds forward through the towering rug-fiber meadow, wind rushing past. Camera: dynamic tracking shot alongside the galloping giant dog, golden dust flying."},
-    {"character": "bas", "emotion": "happy", "background": "tiny_rug_meadow", "music": "adventure",
+      "action": "The green toddler pen Sem pumps both fists in the air, riding high on Biscuit's giant back as the massive dog bounds forward through the towering rug-fiber meadow, wind rushing past. Camera: dynamic tracking shot alongside the galloping giant dog, golden dust flying."
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "tiny_rug_meadow",
+      "music": "adventure",
       "text": "Okay THIS is the best content I've ever filmed.",
-      "action": "The teal teenager pen Bas holds her tiny phone up, filming the epic ride from atop Biscuit's fur, hair blown back, grinning wildly. Camera: handheld-style POV shot from Bas's phone perspective, meadow blurring past."},
-    {"character": "saf", "emotion": "surprised", "background": "tiny_canyon", "cast": ["saf", "biscuit"], "music": "mystery",
+      "action": "The teal teenager pen Bas holds her tiny phone up, filming the epic ride from atop Biscuit's fur, hair blown back, grinning wildly. Camera: handheld-style POV shot from Bas's phone perspective, meadow blurring past."
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "tiny_canyon",
+      "cast": [
+        "saf",
+        "biscuit"
+      ],
+      "music": "mystery",
       "text": "Whoa — Biscuit, STOP! Canyon ahead!",
       "action": "HERO SHOT: giant Biscuit skids to a halt at the edge of a dramatic canyon — the deep gap between the rug's edge and the wood floor below, a single long shoelace stretched precariously across like a rope bridge. Camera: vertiginous wide shot looking down into the canyon, the shoelace bridge swaying.",
-      "model": "full"},
-    {"character": "rolo", "emotion": "neutral", "background": "tiny_canyon", "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "rolo",
+      "emotion": "neutral",
+      "background": "tiny_canyon",
+      "music": "mystery",
       "text": "He's too big to cross here. The bridge is for small feet only.",
-      "action": "Rolo the ladybug gestures at the thin shoelace bridge, then at giant Biscuit's enormous paws, shaking his head gently. Camera: close on Rolo, canyon wind ruffling his antennae."},
-    {"character": "oz", "emotion": "neutral", "background": "tiny_canyon", "music": "mystery",
+      "action": "Rolo the ladybug gestures at the thin shoelace bridge, then at giant Biscuit's enormous paws, shaking his head gently. Camera: close on Rolo, canyon wind ruffling his antennae."
+    },
+    {
+      "character": "oz",
+      "emotion": "neutral",
+      "background": "tiny_canyon",
+      "music": "mystery",
       "text": "Then we cross on foot. One at a time. I'll go first.",
-      "action": "The blue dad pen Oz steps onto the swaying shoelace bridge, arms out for balance, testing each step carefully, canyon depths visible far below. Camera: tense side-angle tracking Oz's careful steps across the bridge."},
-    {"character": "sem", "emotion": "surprised", "background": "tiny_canyon", "music": "mystery",
+      "action": "The blue dad pen Oz steps onto the swaying shoelace bridge, arms out for balance, testing each step carefully, canyon depths visible far below. Camera: tense side-angle tracking Oz's careful steps across the bridge."
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "tiny_canyon",
+      "music": "mystery",
       "text": "Don't look down, don't look down, don't look—",
-      "action": "The green toddler pen Sem crosses the shoelace bridge with eyes squeezed shut, wobbling with each step, arms windmilling for balance. Camera: close on Sem's scrunched-up scared face, bridge swaying beneath him."},
-    {"character": "mira", "emotion": "happy", "background": "tiny_canyon", "cast": ["mira", "mas"], "music": "mystery",
+      "action": "The green toddler pen Sem crosses the shoelace bridge with eyes squeezed shut, wobbling with each step, arms windmilling for balance. Camera: close on Sem's scrunched-up scared face, bridge swaying beneath him."
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "tiny_canyon",
+      "cast": [
+        "mira",
+        "mas"
+      ],
+      "music": "mystery",
       "text": "Wheee! Bouncy bouncy!",
-      "action": "The yellow baby pen Mira giggles delightedly at the bouncing bridge motion, safely wrapped in the pink mom pen Mas's arms as they cross together, completely fearless. Camera: warm close two-shot, contrasting Mira's joy with the dizzying drop below."},
-    {"character": "saf", "emotion": "happy", "background": "tiny_canyon", "music": "adventure",
+      "action": "The yellow baby pen Mira giggles delightedly at the bouncing bridge motion, safely wrapped in the pink mom pen Mas's arms as they cross together, completely fearless. Camera: warm close two-shot, contrasting Mira's joy with the dizzying drop below."
+    },
+    {
+      "character": "saf",
+      "emotion": "happy",
+      "background": "tiny_canyon",
+      "music": "adventure",
       "text": "We made it! Tiny but mighty, just like Rolo said!",
-      "action": "The purple pen girl Saf leaps off the bridge onto solid ground on the far side, punching the air triumphantly as the rest of the family follows behind her. Camera: low hero angle as Saf lands, golden light behind her."},
-    {"character": "rolo", "emotion": "happy", "background": "tiny_bookshelf", "music": "calm",
+      "action": "The purple pen girl Saf leaps off the bridge onto solid ground on the far side, punching the air triumphantly as the rest of the family follows behind her. Camera: low hero angle as Saf lands, golden light behind her."
+    },
+    {
+      "character": "rolo",
+      "emotion": "happy",
+      "background": "tiny_bookshelf",
+      "music": "calm",
       "text": "Big or small, love makes us tall. Remember that, little ones.",
       "action": "SIGNATURE LINE: Rolo the ladybug leads the group up onto a low bookshelf ledge with a view of the whole giant room, speaking the words warmly, wings catching the afternoon light like stained glass. Camera: slow push-in on Rolo against the vast bookshelf skyline.",
-      "model": "full"},
-    {"character": "bas", "emotion": "surprised", "background": "tiny_bookshelf", "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "bas",
+      "emotion": "surprised",
+      "background": "tiny_bookshelf",
+      "music": "mystery",
       "text": "Um, guys? The sun is doing a whole DRAMA thing.",
-      "action": "The teal teenager pen Bas points out at the window, where the light has shifted to deep orange, shadows stretching long and dramatic across the giant landscape below. Camera: wide shot from the bookshelf ledge showing the darkening sunset spreading."},
-    {"character": "oz", "emotion": "surprised", "background": "tiny_room_sunset", "cast": ["oz", "biscuit"], "music": "adventure",
+      "action": "The teal teenager pen Bas points out at the window, where the light has shifted to deep orange, shadows stretching long and dramatic across the giant landscape below. Camera: wide shot from the bookshelf ledge showing the darkening sunset spreading."
+    },
+    {
+      "character": "oz",
+      "emotion": "surprised",
+      "background": "tiny_room_sunset",
+      "cast": [
+        "oz",
+        "biscuit"
+      ],
+      "music": "adventure",
       "text": "Sunset! Biscuit, fastest legs, GO GO GO!",
       "action": "HERO SHOT: giant Biscuit, now reunited with the family after the canyon, breaks into a full sprint across the meadow bathed in urgent orange sunset light, the tiny family holding tight to his fur, long shadows racing alongside. Camera: epic low tracking shot alongside the sprinting giant dog, golden-red light streaking past.",
-      "model": "full"},
-    {"character": "sem", "emotion": "surprised", "background": "tiny_room_sunset", "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "tiny_room_sunset",
+      "music": "mystery",
       "text": "It's getting dark! Are we gonna be stuck tiny forever?!",
-      "action": "The green toddler pen Sem clings to Biscuit's fur, looking back fearfully at the fading orange light, voice trembling with real worry. Camera: close on Sem's scared face, sunset light dimming behind him."},
-    {"character": "mas", "emotion": "neutral", "background": "tiny_room_sunset", "cast": ["mas", "sem"], "music": "calm",
+      "action": "The green toddler pen Sem clings to Biscuit's fur, looking back fearfully at the fading orange light, voice trembling with real worry. Camera: close on Sem's scared face, sunset light dimming behind him."
+    },
+    {
+      "character": "mas",
+      "emotion": "neutral",
+      "background": "tiny_room_sunset",
+      "cast": [
+        "mas",
+        "sem"
+      ],
+      "music": "calm",
       "text": "Hey. Whatever happens, we're together. That's never small.",
-      "action": "The pink mom pen Mas pulls Sem into a steadying one-armed hug even as they race along on Biscuit's back, calm and warm despite the urgency. Camera: intimate close two-shot amid the racing motion blur."},
-    {"character": "rolo", "emotion": "happy", "background": "tiny_room_sunset", "music": "happy",
+      "action": "The pink mom pen Mas pulls Sem into a steadying one-armed hug even as they race along on Biscuit's back, calm and warm despite the urgency. Camera: intimate close two-shot amid the racing motion blur."
+    },
+    {
+      "character": "rolo",
+      "emotion": "happy",
+      "background": "tiny_room_sunset",
+      "music": "happy",
       "text": "Then let's sing them home! It always helps the heart move faster!",
-      "action": "Rolo the ladybug throws his tiny arms open, starting to hum a warm tune despite the rushing wind, encouraging the family to join in. Camera: medium shot on Rolo singing atop Biscuit's racing back, family beginning to smile through their fear."},
-    {"character": "saf", "emotion": "happy", "background": "tiny_room_sunset", "music": "happy",
+      "action": "Rolo the ladybug, riding on giant Biscuit's back next to the green toddler pen Sem, throws his tiny arms open and starts humming a warm tune despite the rushing wind. Camera: medium shot on Rolo singing atop Biscuit's racing back, Sem beginning to smile through his fear beside him.",
+      "cast": [
+        "rolo",
+        "biscuit",
+        "sem"
+      ]
+    },
+    {
+      "character": "saf",
+      "emotion": "happy",
+      "background": "tiny_room_sunset",
+      "music": "happy",
       "text": "Tiny but mighty, that's who we are! Small little pencil, shining like a star!",
-      "action": "SONG MOMENT: the purple pen girl Saf sings out bravely into the sunset wind, fist raised, leading the family chorus as they race atop Biscuit. Camera: joyful low angle, Saf silhouetted against the orange sky."},
-    {"character": "oz", "emotion": "happy", "background": "tiny_room_sunset", "cast": ["oz", "mas", "bas"], "music": "happy",
+      "action": "SONG MOMENT: the purple pen girl Saf sings out bravely into the sunset wind, fist raised, leading the family chorus as they race atop Biscuit. Camera: joyful low angle, Saf silhouetted against the orange sky."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "tiny_room_sunset",
+      "cast": [
+        "oz",
+        "mas",
+        "bas"
+      ],
+      "music": "happy",
       "text": "Big or small, love makes us tall — together we can do it all!",
       "action": "SONG MOMENT continues: the whole family joins the chorus together, Oz, Mas, and Bas singing in harmony as Biscuit races toward the wall where the tiny door waits, golden light glinting ahead in the distance. Camera: wide triumphant tracking shot, the door's glow visible far ahead.",
-      "model": "full"},
-    {"character": "mira", "emotion": "happy", "background": "tiny_room_sunset", "music": "happy",
+      "model": "full"
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "tiny_room_sunset",
+      "music": "happy",
       "text": "La la la! Mighty mighty!",
-      "action": "The yellow baby pen Mira claps along to the song in Mas's arms, babbling her own joyful version of the melody, completely happy despite the chaos. Camera: warm close-up, sunset light golden on her face."},
-    {"character": "bas", "emotion": "surprised", "background": "wall_door_sunset", "music": "mystery",
+      "action": "The yellow baby pen Mira claps along to the song in Mas's arms, babbling her own joyful version of the melody, completely happy despite the chaos. Camera: warm close-up, sunset light golden on her face."
+    },
+    {
+      "character": "bas",
+      "emotion": "surprised",
+      "background": "wall_door_sunset",
+      "music": "mystery",
       "text": "There's the door! But the light — it's fading FAST!",
       "action": "HERO SHOT: Biscuit skids to a stop right beside the wall where the tiny door glows weakly now, its golden light flickering like a dying candle in the deep sunset shadows. Camera: dramatic close-up on the fading, flickering keyhole light.",
-      "model": "full"},
-    {"character": "sem", "emotion": "surprised", "background": "wall_door_sunset", "music": "mystery",
+      "model": "full"
+    },
+    {
+      "character": "sem",
+      "emotion": "surprised",
+      "background": "wall_door_sunset",
+      "music": "mystery",
       "text": "I'll hold it open! GO GO GO!",
-      "action": "The green toddler pen Sem leaps off Biscuit's back and dashes to the tiny door, bracing both small arms against the frame to keep the flickering light from closing, face determined. Camera: low urgent angle on brave little Sem holding the door."},
-    {"character": "mas", "emotion": "happy", "background": "wall_door_sunset", "cast": ["mas", "mira"], "music": "adventure",
+      "action": "The green toddler pen Sem leaps off Biscuit's back and dashes to the tiny door, bracing both small arms against the frame to keep the flickering light from closing, face determined. Camera: low urgent angle on brave little Sem holding the door."
+    },
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "wall_door_sunset",
+      "cast": [
+        "mas",
+        "mira"
+      ],
+      "music": "adventure",
       "text": "That's my brave boy! Everyone, THROUGH THE DOOR!",
-      "action": "The pink mom pen Mas rushes past Sem through the glowing keyhole with baby Mira, golden light wrapping around them as they vanish through the tiny doorway. Camera: dynamic shot following them through the swirling golden threshold."},
-    {"character": "oz", "emotion": "happy", "background": "wall_door_sunset", "cast": ["oz", "saf", "bas"], "music": "adventure",
+      "action": "The pink mom pen Mas rushes past Sem through the glowing keyhole with baby Mira, golden light wrapping around them as they vanish through the tiny doorway. Camera: dynamic shot following them through the swirling golden threshold."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "wall_door_sunset",
+      "cast": [
+        "oz",
+        "saf",
+        "bas"
+      ],
+      "music": "adventure",
       "text": "Go, go, go — Dad's got the rear guard!",
-      "action": "The blue dad pen Oz ushers the purple pen girl Saf and teal teenager pen Bas through the fading golden doorway ahead of him, glancing back once at Biscuit and Rolo with grateful eyes. Camera: tracking shot as the last family members dive through the shrinking light."},
-    {"character": "rolo", "emotion": "happy", "background": "wall_door_sunset", "music": "calm",
+      "action": "The blue dad pen Oz ushers the purple pen girl Saf and teal teenager pen Bas through the fading golden doorway ahead of him, glancing back once at Biscuit and Rolo with grateful eyes. Camera: tracking shot as the last family members dive through the shrinking light."
+    },
+    {
+      "character": "rolo",
+      "emotion": "happy",
+      "background": "wall_door_sunset",
+      "music": "calm",
       "text": "Go on now, little one. Your family needs their hero.",
-      "action": "Rolo the ladybug gently nudges Sem toward the door with one small leg, nodding with pride, the light nearly gone. Camera: tender close-up on Rolo's encouraging smile."},
-    {"character": "sem", "emotion": "happy", "background": "wall_door_sunset", "music": "adventure",
+      "action": "Rolo the ladybug gently nudges Sem toward the door with one small leg, nodding with pride, the light nearly gone. Camera: tender close-up on Rolo's encouraging smile."
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "wall_door_sunset",
+      "music": "adventure",
       "text": "Bye Rolo! Bye Biscuit — I mean, see you Biscuit!",
-      "action": "The green toddler pen Sem dives through the tiny door just as the golden light flares one last time in a burst of sparkles, his small ballpoint tip disappearing into the glow. Camera: dramatic slow-motion final leap through the closing light."},
-    {"character": "oz", "emotion": "happy", "background": "living_room_normal", "cast": ["oz", "mas", "saf", "sem"], "music": "happy",
+      "action": "The green toddler pen Sem dives through the tiny door just as the golden light flares one last time in a burst of sparkles, his small ballpoint tip disappearing into the glow. Camera: dramatic slow-motion final leap through the closing light."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "living_room_normal",
+      "cast": [
+        "oz",
+        "mas",
+        "saf",
+        "sem"
+      ],
+      "music": "happy",
       "text": "We're home! And we're... US-sized again!",
       "action": "FINALE: golden sparkles burst across the normal-sized living room as the whole family tumbles back onto the rug at their regular height, laughing in a pile, sunset light glowing warmly through the window. Camera: joyful high-angle shot of the family sprawled together, sparkles fading around them.",
-      "model": "full"},
-    {"character": "mira", "emotion": "happy", "background": "living_room_normal", "cast": ["mira", "bas"], "music": "happy",
+      "model": "full"
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "living_room_normal",
+      "cast": [
+        "mira",
+        "bas"
+      ],
+      "music": "happy",
       "text": "Mighty mighty! Hehehe!",
-      "action": "The yellow baby pen Mira claps happily in the teal teenager pen Bas's arms, both giggling with relief and joy at being home and normal-sized again. Camera: warm close two-shot, golden evening light."},
-    {"character": "saf", "emotion": "happy", "background": "wall_door", "music": "calm",
+      "action": "The yellow baby pen Mira claps happily in the teal teenager pen Bas's arms, both giggling with relief and joy at being home and normal-sized again. Camera: warm close two-shot, golden evening light."
+    },
+    {
+      "character": "saf",
+      "emotion": "happy",
+      "background": "wall_door",
+      "music": "calm",
       "text": "Look — the tiny door's still there. Just... quiet now.",
-      "action": "The purple pen girl Saf kneels by the wall where the tiny door now sits dark and still, no longer glowing, peaceful and ordinary-looking. Camera: gentle close-up on the small closed door in soft evening light."},
-    {"character": "oz", "emotion": "happy", "background": "wall_door", "cast": ["oz", "mas", "sem", "saf"], "music": "calm",
+      "action": "The purple pen girl Saf kneels by the wall where the tiny door now sits dark and still, no longer glowing, peaceful and ordinary-looking. Camera: gentle close-up on the small closed door in soft evening light."
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "wall_door",
+      "cast": [
+        "oz",
+        "mas",
+        "sem",
+        "saf"
+      ],
+      "music": "calm",
       "text": "Big or small, love makes us tall. Best family meeting ever.",
       "action": "FINALE HUG: the blue dad pen Oz gathers the whole family into a warm group hug beside the quiet tiny door, repeating Rolo's words with a soft smile, golden evening light bathing them all. Camera: slow rising crane shot up and away from the warm family hug, ending on the peaceful little door.",
-      "model": "full"}
+      "model": "full"
+    }
   ]
 }
