@@ -12,7 +12,7 @@
 
 ## 1. YAYIN MODELİ — "5 günde bir sinematik film"
 
-Her **5 günde bir** benzersiz, muhteşem, ~**4:30–5 dakikalık sinematik kısa
+Her **5 günde bir** benzersiz, muhteşem, ~**4:00–4:20 dakikalık sinematik kısa
 film** üretilir. Bu film, ayrı ayrı da izlenebilen ama **birleşince tam bir
 film oluşturan** bölümlerden (chapter) kurulur.
 
@@ -21,7 +21,7 @@ film oluşturan** bölümlerden (chapter) kurulur.
 - Her chapter **kendi içinde konu bütünlüğü** olan bir sahne dizisidir
   (kendi mini-kancası, gelişimi, mini-cliffhanger'ı var) — tek başına
   izlenince bile tatmin eder AMA sıradakini merak ettirir.
-- 4–5 chapter × 65 sn ≈ 4:20–5:25 → hedef **4:30–5:00**.
+- 4 chapter × 60-65 sn ≈ 4:00–4:20 → hedef **4:00–4:20** (Osman 2026-07-25: kısaltıldı, eskisi 4:30-5:00'dı).
 
 ### İki ayrı short akışı
 | Akış | Platform | Süre | Sıklık | İçerik |
@@ -112,7 +112,7 @@ her konu şu 4 kancadan **en az 2'sini** taşımalı:
 
 ## 4. YARATICI KONU BANKASI (sıradaki bölümler — görsel güçlü, kancalı)
 
-Her biri 4:30-5 dk, 4-5 chapter'a bölünür. ✅ = yapıldı.
+Her biri 4:00-4:20 dk, 4 chapter'a bölünür. ✅ = yapıldı.
 
 | # | Başlık | Kanca | Neden görsel bomba |
 |---|---|---|---|
@@ -210,7 +210,7 @@ sinematik** açılış ve kapanış jingle'ı.
   out/jingle_outro_15s.mp4, out/jingle_outro_5s.mp4 (üretilince).
 
 ## 5. ÖZET — DEĞİŞMEZ KURALLAR
-1. 5 günde bir 4:30-5 dk sinematik film (4-5 × 65s chapter).
+1. 5 günde bir 4:00-4:20 dk sinematik film (4 × 60-65s chapter).
 2. TikTok: günde 1, sabah 06:00, 65s chapter (konu bütünlüğü).
 3. FB/YT Shorts/IG: günde 2 (06:00 + 18:00), 20-25s sinematik highlight.
 4. Uzun film YouTube'a (Osman onayıyla).
