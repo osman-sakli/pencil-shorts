@@ -117,9 +117,9 @@ Her biri 4:00-4:20 dk, 4 chapter'a bölünür. ✅ = yapıldı.
 | # | Başlık | Kanca | Neden görsel bomba |
 |---|---|---|---|
 | ✅ | The Little Star Who Fell | Düşen yıldızı eve götürme | gece+glitter, duygu |
-| 🔨 | The Pencil Family Band | Yağmurlu gün → bando | şarkı, renkli notalar |
-| 1 | **The Color Thief** | Biri dünyanın renklerini çalıyor! | gri dünya → renk patlaması (görsel şok) |
-| 2 | **The Tiny Glowing Door** | Duvarda minik parlayan kapı belirir | dev/mini ölçek, büyülü dünya |
+| ✅ | The Pencil Family Band | Yağmurlu gün → bando | şarkı, renkli notalar |
+| ✅ | **The Color Thief** | Biri dünyanın renklerini çalıyor! | gri dünya → renk patlaması (görsel şok) |
+| ✅ | **The Tiny Glowing Door** | Duvarda minik parlayan kapı belirir | dev/mini ölçek, büyülü dünya |
 | 3 | **The Last Firefly** | Bahçenin ateşböcekleri kayboluyor | gece, parlayan sürü, kurtarma |
 | 4 | **Upside-Down Day** | Yerçekimi tersine döndü, herkes uçuyor! | havada süzülen aile, kaos-komik |
 | 5 | **Lost in the Toy Box** | Aile küçülüp dev oyuncak kutusunda kayboldu | devasa ölçek, macera |
