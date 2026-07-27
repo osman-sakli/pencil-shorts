@@ -129,28 +129,40 @@ def _beat_qc_check(clip: Path) -> tuple[bool, str]:
     try:
         subprocess.run(
             [config.FFMPEG, "-y", "-ss", "2", "-i", str(clip),
-             "-frames:v", "1", "-vf", "scale=512:-1", str(frame_path)],
+             "-frames:v", "1", "-vf", "scale=1024:-1", str(frame_path)],
             check=True, capture_output=True, timeout=30)
         b64 = base64.b64encode(frame_path.read_bytes()).decode()
+        # NOT: gpt-4o-mini bu görevde test edildi, epik geniş açı/uzak-karakter
+        # sahnelerinde (ör. dev Biscuit reveal'i) tutarlı YANLIŞ POZİTİF verdi —
+        # minik uzak kalem siluetlerini insan sanıyordu. Tam gpt-4o aynı karede
+        # doğru "CLEAN" verdi. Osman 2026-07-27: hero shot'lar boşa yeniden
+        # üretilmesin diye tam model + uzak-figür açıklaması kullanılıyor.
         payload = {
-            "model": "gpt-4o-mini",
+            "model": "gpt-4o",
             "messages": [{
                 "role": "user",
                 "content": [
                     {"type": "text", "text": (
                         "This is a frame from a children's cartoon featuring pencil-shaped "
-                        "toy characters and cartoon animals (dogs, ladybugs, chameleons). "
-                        "Answer with ONLY one word.\n"
-                        "Say CLEAN if the frame shows ONLY cartoon pencil characters and/or "
-                        "cartoon animals — nothing else.\n"
-                        "Say VIOLATION if you see ANY realistic human person (adult or child, "
-                        "even small/blurry/background/silhouette), OR a crowd of generic "
-                        "unbranded plain wooden pencils without faces/colors."
+                        "toy characters (rounded colorful bodies tapering to a silver "
+                        "pen-tip point at the bottom, no visible separate human legs) and "
+                        "cartoon animals (dogs, ladybugs, chameleons). IMPORTANT: some shots "
+                        "show these pencil characters as small, distant, or partly-"
+                        "silhouetted figures (e.g. tiny ant-sized characters far below, or "
+                        "standing near a giant animal) — these are STILL pencil characters, "
+                        "not humans, even if their colors or faces are hard to see at that "
+                        "distance. Answer with ONLY one word.\n"
+                        "Say CLEAN if every figure in the frame is a cartoon pencil character "
+                        "or cartoon animal (including small/distant ones).\n"
+                        "Say VIOLATION only if you see a figure with clearly HUMAN "
+                        "proportions — visible separate legs, human clothing, human hair, or "
+                        "a realistic human face/skin — or a crowd of generic unbranded plain "
+                        "wooden pencils."
                     )},
                     {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}"}},
                 ],
             }],
-            "max_tokens": 5,
+            "max_tokens": 8,
         }
         req = ur.Request(
             "https://api.openai.com/v1/chat/completions",
