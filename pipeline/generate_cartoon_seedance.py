@@ -110,6 +110,62 @@ def sprite_path(char: str, emotion: str = "neutral") -> Path:
     return config.ROOT / "characters" / "sprites" / f"{char}.png"
 
 
+def _beat_qc_check(clip: Path) -> tuple[bool, str]:
+    """Beat klibinde insan/jenerik kalabalık var mı diye vision modeliyle kontrol eder.
+
+    Osman (2026-07-27): "her beat'i kontrol et, ondan sonra diğerine geç — bazen
+    insanlar giriyor." Her beat indirildikten HEMEN SONRA, bir sonrakine geçmeden
+    önce çağrılır. Dönüş: (temiz_mi, sebep). Vision çağrısı başarısız olursa
+    (API hatası vb.) üretim durmasın diye temiz kabul edilir.
+    """
+    import base64
+    import os
+    import urllib.request as ur
+
+    key = os.getenv("OPENAI_API_KEY", "")
+    if not key:
+        return True, "kontrol atlandı (OPENAI_API_KEY yok)"
+    frame_path = clip.with_suffix(".qcframe.jpg")
+    try:
+        subprocess.run(
+            [config.FFMPEG, "-y", "-ss", "2", "-i", str(clip),
+             "-frames:v", "1", "-vf", "scale=512:-1", str(frame_path)],
+            check=True, capture_output=True, timeout=30)
+        b64 = base64.b64encode(frame_path.read_bytes()).decode()
+        payload = {
+            "model": "gpt-4o-mini",
+            "messages": [{
+                "role": "user",
+                "content": [
+                    {"type": "text", "text": (
+                        "This is a frame from a children's cartoon featuring pencil-shaped "
+                        "toy characters and cartoon animals (dogs, ladybugs, chameleons). "
+                        "Answer with ONLY one word.\n"
+                        "Say CLEAN if the frame shows ONLY cartoon pencil characters and/or "
+                        "cartoon animals — nothing else.\n"
+                        "Say VIOLATION if you see ANY realistic human person (adult or child, "
+                        "even small/blurry/background/silhouette), OR a crowd of generic "
+                        "unbranded plain wooden pencils without faces/colors."
+                    )},
+                    {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}"}},
+                ],
+            }],
+            "max_tokens": 5,
+        }
+        req = ur.Request(
+            "https://api.openai.com/v1/chat/completions",
+            data=json.dumps(payload).encode(),
+            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+        with ur.urlopen(req, timeout=30) as r:
+            resp = json.loads(r.read())
+        answer = resp["choices"][0]["message"]["content"].strip().upper()
+        return ("VIOLATION" not in answer), answer
+    except Exception as e:
+        return True, f"kontrol hatası (atlandı, üretim durmadı): {e}"
+    finally:
+        frame_path.unlink(missing_ok=True)
+
+
 def build_prompt(beat: dict, cast: list[str], aspect: str,
                  environments: dict[str, str], img_offset: int = 0) -> str:
     env = environments.get(beat.get("background", "home"), DEFAULT_ENV)
@@ -126,6 +182,14 @@ def build_prompt(beat: dict, cast: list[str], aspect: str,
     n = len(cast[:4 - img_offset])
     count_lock = (f"There must be EXACTLY {n} pencil character"
                   f"{'s' if n != 1 else ''} in this scene — no more, no fewer.")
+    retry_notice = ""
+    if beat.get("_qc_retry"):
+        retry_notice = (
+            "\n\nCRITICAL RETRY NOTICE: the previous generation of this EXACT shot "
+            "was REJECTED because it contained a forbidden human figure or a crowd "
+            "of generic unbranded pencils. This must NOT happen again. Render ONLY "
+            "the exact named characters listed above — nothing else, no other "
+            "figures anywhere in the frame, foreground or background, blurred or not.")
     return (
         f"{opening}{STYLE} {SIZE_RULE} Setting: {env}. "
         f"The cast consists EXCLUSIVELY of these pencil characters: {who}. "
@@ -136,6 +200,7 @@ def build_prompt(beat: dict, cast: list[str], aspect: str,
         f"{comp}\n\n"
         # Kapanış vurgusu: modeller prompt sonuna en çok uyar
         f"{HARD_CONSTRAINTS}"
+        f"{retry_notice}"
     )
 
 
@@ -437,6 +502,28 @@ def main() -> None:
             res = render_beat(i, beat, args.resolution, same_scene_url,
                               aspect=args.aspect, environments=env_overrides,
                               model=beat.get("model", args.model))
+            # Osman (2026-07-27): her beat üretilir üretilmez KONTROL et, sıradakine
+            # ancak temiz geçince geç — insan/kalabalık kaçağı devam zincirine bulaşmasın.
+            if res:
+                clip, _ = res
+                ok, reason = _beat_qc_check(clip)
+                retry_n = 0
+                while not ok and retry_n < 2:
+                    retry_n += 1
+                    print(f"  beat {i}: QC BAŞARISIZ ({reason}) — güçlendirilmiş prompt, "
+                          f"süreklilik referansı KAPALI, {retry_n}/2. deneme…")
+                    beat_strict = {**beat, "_qc_retry": retry_n}
+                    res = render_beat(i, beat_strict, args.resolution, None,
+                                      aspect=args.aspect, environments=env_overrides,
+                                      model="full")
+                    if res:
+                        clip, _ = res
+                        ok, reason = _beat_qc_check(clip)
+                if ok:
+                    print(f"  beat {i}: QC geçti ✓ ({reason})")
+                else:
+                    print(f"  beat {i}: ⚠️ QC {retry_n} denemede de geçmedi — ELLE KONTROL ET "
+                          f"(beat_{i}.mp4) — üretim yine de devam ediyor")
         except Exception as e:
             print(f"  beat {i} HATA: {e}")
             print("  (bakiye bitmiş olabilir — üretilen klipler out/cartoon/ içinde duruyor)")

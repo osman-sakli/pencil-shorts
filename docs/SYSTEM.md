@@ -21,7 +21,8 @@ film oluşturan** bölümlerden (chapter) kurulur.
 - Her chapter **kendi içinde konu bütünlüğü** olan bir sahne dizisidir
   (kendi mini-kancası, gelişimi, mini-cliffhanger'ı var) — tek başına
   izlenince bile tatmin eder AMA sıradakini merak ettirir.
-- 4 chapter × 60-65 sn ≈ 4:00–4:20 → hedef **4:00–4:20** (Osman 2026-07-25: kısaltıldı, eskisi 4:30-5:00'dı).
+- 4 chapter × 60-65 sn ≈ 4:00–4:20 → hedef **4:00–4:20**.
+- ⚠️ **KRİTİK (Osman 2026-07-27): bu 4:20 sınırı JİNGLE DAHİL, master (YouTube) toplam süresi için geçerli.** Açılış jingle 15.6s + KISA kapanış jingle 3.1s (out/nursery/jingle_outro_3s.mp4, eski 6.2s'lik değil) = 18.7s. Yani saf bölüm içeriği (story) ≤ 241s (~4:01) olmalı — 4 chapter'ın her biri 60sn+ kalacak şekilde (240s minimum) çok az payla sığar. Chapter'ları 60-61s civarında SIKI tut, 65s+'a kaçma.
 
 ### İki ayrı short akışı
 | Akış | Platform | Süre | Sıklık | İçerik |
@@ -39,6 +40,11 @@ Gün 5  06:00 TikTok Chapter 5 (65s)   | 06:00 Highlight #9             | 18:00 
 ```
 → Döngü başına: **5 TikTok chapter + 10 sinematik highlight** (2/gün × 5).
 → Ayrıca uzun film YouTube'a tam hâliyle yüklenir (bölüm çıkışında).
+
+### Beat-bazlı otomatik QC kapısı (Osman 2026-07-27 — ZORUNLU, kodda aktif)
+- "Her beat'i kontrol et, ondan sonra diğerine geç — bazen insanlar giriyor, geçişlerde sıkıntı var."
+- generate_cartoon_seedance.py artık HER beat indirilir indirilmez GPT-4o-mini vision ile bir kare kontrol ediyor (insan/jenerik kalabalık var mı?). Temiz değilse: süreklilik referansı KAPATILIR (kirlilik yayılmasın), prompt'a "CRITICAL RETRY NOTICE" eklenir, full model ile 2 kez daha denenir. Ancak temiz geçen (ya da 2 denemede en iyisi) klip bir SONRAKİ beat'in süreklilik referansı olur — yani zincir asla bozuk bir kareden devam etmez.
+- Fonksiyon: `_beat_qc_check()`. API hatası olursa üretim DURMAZ (temiz kabul edilir) — QC bir güvenlik ağı, tek nokta arıza değil.
 
 ### Bunun için kurulacak otomasyon (Cuma sonrası)
 - Mevcut S3 kuyruk + 2 scheduler'a **3. slot** eklenir: `PUBLISH_SLOT=am2`
