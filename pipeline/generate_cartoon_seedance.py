@@ -25,9 +25,15 @@ import synthesize_voice
 ENDPOINTS = {
     "full": "bytedance/seedance-2.0/reference-to-video",
     "mini": "bytedance/seedance-2.0/mini/reference-to-video",
+    # 2026-08-07 (Osman: "başka versiyon varsa daha iyisini kullan, fal'da check
+    # et"): Seedance 2.5 — 30sn'ye kadar TEK KESİNTİSİZ çekim, native karakter/
+    # sahne/palet kilitleme (2.0'ın basit kare-referanslı devamlılığından çok
+    # daha güçlü). Fiyatı 2.0-full ile hemen hemen aynı (~$0.13/sn, video
+    # referanslıyken) — hero/geçiş-riskli sahnelerde 2.0-full YERİNE kullanılır.
+    "v25": "bytedance/seedance-2.5/reference-to-video",
 }
 ENDPOINT = ENDPOINTS["full"]  # geriye dönük uyumluluk
-RATES_480P = {"full": 0.135, "mini": 0.0721}  # $/sn
+RATES_480P = {"full": 0.135, "mini": 0.0721, "v25": 0.2205}  # $/sn (v25: referanssız üst sınır, ihtiyatlı tahmin)
 CARTOON_OUT = config.OUT / "cartoon"
 
 AI_CHARS = {"oz", "mas", "bas", "saf", "sem", "mira", "biscuit", "mittens", "snip"}
@@ -301,7 +307,7 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
              "-show_entries", "format=duration", "-of", "csv=p=0", str(out_path)],
             capture_output=True, text=True)
         got = float(probe.stdout.strip() or 0)
-        if got >= float(duration) * 0.8 and out_path.stat().st_size > 400_000:
+        if got >= float(duration) * 0.8 and out_path.stat().st_size > 150_000:
             break
         print(f"  beat {beat_idx}: indirme kopuk ({got:.1f}s/{duration}s), deneme {attempt}/3")
     print(f"  beat {beat_idx} indirildi → {out_path.name}")
@@ -420,7 +426,7 @@ def main() -> None:
     ap.add_argument("--redo", default="",
                     help="sadece bu beat'leri yeniden üret (virgüllü liste); "
                          "full model + video referanssız (kirlilik zinciri kırılır)")
-    ap.add_argument("--model", default="mini", choices=["mini", "full"],
+    ap.add_argument("--model", default="mini", choices=["mini", "full", "v25"],
                     help="varsayılan model; beat'te \"model\" alanı varsa o kazanır")
     args = ap.parse_args()
 
@@ -505,8 +511,8 @@ def main() -> None:
         elif i < args.start or (args.beats and i >= args.start + args.beats):
             continue
         if redo_set is not None:
-            # Onarım modu: full model, video referansı yok (kirlilik yayılmasın)
-            beat = {**beat, "model": "full"}
+            # Onarım modu: en güçlü model (v25), video referansı yok (kirlilik yayılmasın)
+            beat = {**beat, "model": "v25"}
             prev_url, prev_bg = None, None
         same_scene_url = prev_url if beat.get("background") == prev_bg else None
         env_overrides = {**ENVIRONMENTS, **script.get("environments", {})}
@@ -527,7 +533,7 @@ def main() -> None:
                     beat_strict = {**beat, "_qc_retry": retry_n}
                     res = render_beat(i, beat_strict, args.resolution, None,
                                       aspect=args.aspect, environments=env_overrides,
-                                      model="full")
+                                      model="v25")
                     if res:
                         clip, _ = res
                         ok, reason = _beat_qc_check(clip)
