@@ -197,6 +197,18 @@ characters:
     color: "#E53935"
     scale: 0.35
 
+  ember:
+    name: "Ember"
+    role: "Guest - the last firefly"
+    persona: "A tiny shy firefly who thinks she's the last one left. Speaks softly, easily scared, her glow dims when she's sad and brightens when she's happy or brave. Gentle and sweet."
+    voice: "af_sky"
+    voice_provider: "edge"
+    voice_edge: "en-US-AnaNeural"
+    voice_rate: "-8%"
+    voice_pitch: "+20Hz"
+    color: "#FFC940"
+    scale: 0.3
+
 backgrounds:
   - home
   - kitchen

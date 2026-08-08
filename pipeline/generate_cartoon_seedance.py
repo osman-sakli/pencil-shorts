@@ -73,6 +73,7 @@ CHAR_DESC = {
     "twinkle": "Twinkle the magical star child (small glowing golden five-pointed star, big sparkly eyes, rosy cheeks, tiny stubby arms, soft golden glow with sparkles, smaller than baby Mira, floats — no feet)",
     "pip":     "Pip the chameleon (small matte gray-white clay-colored body, huge sad-then-happy eyes with long lashes, curled tail, tiny paws — an animal, NO pen tip)",
     "rolo":    "Rolo the wise ladybug (glossy red shell with black spots, tiny round gold-wire glasses, warm kind eyes, thin antennae with round tips, six tiny legs — an animal, NO pen tip, very small)",
+    "ember":   "Ember the shy firefly (small dark-teal round body, two translucent iridescent wings, big worried sparkly eyes, tiny antennae with round tips, a warm glowing amber-gold lantern-shaped belly that glows brighter when happy and dimmer when sad — an animal, NO pen tip, tiny)",
 }
 
 # Her karaktere sabit seed → aynı karakter aynı çekirdekten üretilir (kayma azalır)
@@ -467,7 +468,7 @@ def main() -> None:
         est = len(beats) * 6.0
         mix = [b.get("model", args.model) for b in beats]
         rate = sum(RATES_480P[m] for m in mix) / len(mix)
-        print(f"model karışımı: {mix.count('mini')} mini + {mix.count('full')} full")
+        print(f"model karışımı: {mix.count('mini')} mini + {mix.count('full')} full + {mix.count('v25')} v25")
         dump = Path(config.OUT / "dry_run_prompts.txt")
         lines = []
         for i, b in enumerate(beats):
