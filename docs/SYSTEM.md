@@ -10,19 +10,22 @@
 
 ---
 
-## 1. YAYIN MODELİ — "5 günde bir sinematik film"
+## 1. YAYIN MODELİ — "haftalık (her Cuma) sinematik film"
 
-Her **5 günde bir** benzersiz, muhteşem, ~**4:00–4:20 dakikalık sinematik kısa
-film** üretilir. Bu film, ayrı ayrı da izlenebilen ama **birleşince tam bir
-film oluşturan** bölümlerden (chapter) kurulur.
+⚠️ **KURAL (Osman 2026-08-07/08 — güncel, önceki "5 günde bir" YERİNE geçti):**
+yeni bölüm **HER HAFTA CUMA GÜNÜ** yayınlanır. Bir sonraki Cuma'ya kadar YENİ
+bölüm üretimi başlatılmaz (Osman ayrıca onay/talimat vermedikçe). Film, ayrı
+ayrı da izlenebilen ama **birleşince tam bir film oluşturan** bölümlerden
+(chapter) kurulur.
 
 ### Bölümün iç yapısı
-- Film **4–5 adet "65 saniyelik chapter"e** bölünür.
+- Film **3 adet "60-65 saniyelik chapter"e** bölünür (eskiden 4-5'ti; 2026-08-07'de
+  4:00 tavanı + 60sn+ chapter kuralı çakışınca 3'e düşürüldü — bkz. aşağı).
 - Her chapter **kendi içinde konu bütünlüğü** olan bir sahne dizisidir
   (kendi mini-kancası, gelişimi, mini-cliffhanger'ı var) — tek başına
   izlenince bile tatmin eder AMA sıradakini merak ettirir.
-- 4 chapter × 60-65 sn ≈ 4:00–4:20 → hedef **4:00–4:20**.
-- ⚠️ **KRİTİK (Osman 2026-07-27): bu 4:20 sınırı JİNGLE DAHİL, master (YouTube) toplam süresi için geçerli.** Açılış jingle 15.6s + KISA kapanış jingle 3.1s (out/nursery/jingle_outro_3s.mp4, eski 6.2s'lik değil) = 18.7s. Yani saf bölüm içeriği (story) ≤ 241s (~4:01) olmalı — 4 chapter'ın her biri 60sn+ kalacak şekilde (240s minimum) çok az payla sığar. Chapter'ları 60-61s civarında SIKI tut, 65s+'a kaçma.
+- 3 chapter × 60-70 sn ≈ 3:00–3:30 story → toplam (jingle dahil) hedef **≤4:00**.
+- ⚠️ **KRİTİK (Osman 2026-07-27, sıkılaştırıldı 2026-08-07): süre sınırı JİNGLE DAHİL, master (YouTube) toplam süresi için geçerli, tavan artık 4:00 (eskiden 4:20).** Açılış jingle 15.6s + KISA kapanış jingle 3.1s (out/nursery/jingle_outro_3s.mp4) = 18.7s. Saf bölüm içeriği (story) ≤ 221s (~3:41) olmalı. 3 chapter'ın her biri 60sn+ kalacak şekilde (180s minimum) rahat payla sığar — 4 chapter'a ZORLAMA, matematik tutmuyor.
 
 ### İki ayrı short akışı
 | Akış | Platform | Süre | Sıklık | İçerik |
