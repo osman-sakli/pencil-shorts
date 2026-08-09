@@ -113,9 +113,9 @@ her konu şu 4 kancadan **en az 2'sini** taşımalı:
 7. Master + chapter'lar (65s, TikTok 60s+ GARANTİ) + 10 highlight (20-25s).
 8. Uzun YouTube = Osman onayıyla. Chapter/highlight = otomatik kuyruk.
 
-### Bölüm ekonomisi
-- ~40-48 beat, 40p mini + hero'lar full 480p → ~$25-30/bölüm.
-- 5 güne yayılır → günde ~$5-6. Büyük tek yükleme kesintiyi önler.
+### Bölüm ekonomisi (2026-08-09 güncellendi: her beat v25)
+- ~27-33 beat (3 chapter yapısı), TÜMÜ v25 480p → ~$30-38/bölüm.
+- Haftalık döngüye yayılır. Bakiyeyi $40-50 yükle, ortada bitmesin.
 
 ---
 
@@ -230,14 +230,17 @@ sinematik** açılış ve kapanış jingle'ı.
 
 
 ## 6. EP8+ DİREKTİFLERİ (Osman 2026-08-09)
-1. **Seedance 2.5 (v25) varsayılan/tercih edilen model** olmaya devam — kalite
-   onaylandı, hero shot'larda ve artık MÜMKÜNSE daha genişinde kullan.
+1. **Seedance 2.5 (v25) HER BEAT'TE, HER ZAMAN kullanılır** (Osman 2026-08-09:
+   "her zaman 2.5 sedance kullan") — mini/full artık varsayılan değil, sadece
+   acil bütçe durumunda düşün. `--model` argparse varsayılanı "v25" yapıldı.
+   Maliyet notu: tüm bölüm v25 ile ~$30-38'e çıkabilir (eski hibrit ~$24-27'ydi)
+   — bölüm başı bakiye yüklemesini buna göre ($40-50) planla.
 2. **Senaryolar daha dikkat çekici olsun** — konu bankası + görsel şok/merak/
    duygu/tekrar-büyü kancaları kuralı (bkz. §2) HER bölümde daha sıkı uygulanacak.
-3. **TikTok chapter'larına jingle EKLENMEYECEK** (sadece YouTube master'da kalır)
-   — bu, chapter'ların 60sn+ hedefine ulaşması için süre bütçesini rahatlatır.
-   Not: bu hiç kod içinde sabit değildi, hep manuel bir ffmpeg adımıydı — artık
-   o adım ATLANACAK, kod değişikliği gerekmedi.
+3. **TikTok chapter'larına jingle EKLENİR** (Osman 2026-08-09'da düzeltti: bir
+   önceki "jingle kaldır" talimatı YANLIŞ anlaşılmıştı). Jingle, chapter süresi
+   60sn'nin altında kalırsa onu 60sn+'a TAŞIYAN bir tampon/dolgu görevi görür —
+   yani chapter kısa çıkarsa jingle ekleyerek 60sn eşiğini garantiye al.
 4. **6 karakter aynı anda kadroda olabilir — ama SADECE v25 (Seedance 2.5)
    modelinde.** mini/full (2.0) hâlâ 4 ile sınırlı (referans kapasitesi düşük).
    Kod: `MAX_CAST = {"mini": 4, "full": 4, "v25": 6}` (generate_cartoon_seedance.py).

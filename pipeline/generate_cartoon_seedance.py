@@ -433,7 +433,7 @@ def main() -> None:
     ap.add_argument("--redo", default="",
                     help="sadece bu beat'leri yeniden üret (virgüllü liste); "
                          "full model + video referanssız (kirlilik zinciri kırılır)")
-    ap.add_argument("--model", default="mini", choices=["mini", "full", "v25"],
+    ap.add_argument("--model", default="v25", choices=["mini", "full", "v25"],
                     help="varsayılan model; beat'te \"model\" alanı varsa o kazanır")
     args = ap.parse_args()
 
