@@ -42,10 +42,29 @@ def _kokoro(text: str, voice: str, wav_path: Path) -> list[dict]:
 
 # Sahne duygusu → seslendirme talimatı eki
 _EMOTION_HINT = {
-    "happy": " Speak with delighted, giggly excitement.",
-    "angry": " Speak with comic frustration, huffing.",
-    "surprised": " Speak with gasping amazement.",
-    "sad": " Speak softly, pouty and sniffly.",
+    # Osman 2026-08-09: "seslerde gerçekçi insanlar gibi olsun, heyecanlansın,
+    # üzülsün" — jenerik "cartoon-y" ipuçları yerine gerçek bir oyuncunun
+    # performans yönlendirmesi gibi, nefes/tempo/mikro-duraklama detaylı.
+    "happy":     " Perform this like a real person who is genuinely thrilled — "
+                 "voice brightens, pace quickens slightly, a real smile audible "
+                 "in the tone, natural little laugh or breath of joy woven in, "
+                 "not exaggerated or cartoonish — like an actual kid or parent "
+                 "who just got great news.",
+    "angry":     " Perform this like a real person who is genuinely frustrated — "
+                 "voice tightens, a sharp exhale or short pause before the words, "
+                 "louder and clipped but still natural, not a cartoon growl — "
+                 "like someone truly annoyed but holding it together.",
+    "surprised": " Perform this like a real person caught completely off guard — "
+                 "a sharp real intake of breath before speaking, pitch jumps up "
+                 "naturally, words come slightly faster and breathless — like "
+                 "genuine human shock, not a cartoon gasp.",
+    "sad":       " Perform this like a real person who is genuinely hurt or "
+                 "disappointed — voice drops and slows, a slight waver or catch "
+                 "in the throat, quieter, real vulnerability audible — like an "
+                 "actual person trying not to cry, not a pouty cartoon voice.",
+    "neutral":   " Perform this like a real person in natural conversation — "
+                 "warm, relaxed, genuine human cadence with natural micro-pauses, "
+                 "not flat or robotic.",
 }
 
 
