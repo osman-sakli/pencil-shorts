@@ -34,6 +34,10 @@ ENDPOINTS = {
 }
 ENDPOINT = ENDPOINTS["full"]  # geriye dönük uyumluluk
 RATES_480P = {"full": 0.135, "mini": 0.0721, "v25": 0.2205}  # $/sn (v25: referanssız üst sınır, ihtiyatlı tahmin)
+# Kadro (cast) üst sınırı model başına: 2.0 (mini/full) gerçekte 4 referansla en
+# iyi sonucu veriyor; 2.5 (v25) fal'a göre 50'ye kadar referans destekliyor —
+# Osman 2026-08-09: "6 karakter aynı anda olamıyor mu?" -> v25'te artık olabiliyor.
+MAX_CAST = {"mini": 4, "full": 4, "v25": 6}
 CARTOON_OUT = config.OUT / "cartoon"
 
 AI_CHARS = {"oz", "mas", "bas", "saf", "sem", "mira", "biscuit", "mittens", "snip"}
@@ -186,11 +190,12 @@ def _beat_qc_check(clip: Path) -> tuple[bool, str]:
 
 
 def build_prompt(beat: dict, cast: list[str], aspect: str,
-                 environments: dict[str, str], img_offset: int = 0) -> str:
+                 environments: dict[str, str], img_offset: int = 0,
+                 max_cast: int = 4) -> str:
     env = environments.get(beat.get("background", "home"), DEFAULT_ENV)
     who = "; ".join(
         f"@Image{i+1+img_offset} is {CHAR_DESC.get(c, c)}"
-        for i, c in enumerate(cast[:4 - img_offset]))
+        for i, c in enumerate(cast[:max_cast - img_offset]))
     opening = ""
     if img_offset:
         opening = ("@Image1 is the EXACT opening frame of this shot — the video "
@@ -198,7 +203,7 @@ def build_prompt(beat: dict, cast: list[str], aspect: str,
                    "this environment and lighting, then animate forward. ")
     comp = ("Vertical 9:16 composition." if aspect == "9:16"
             else "Cinematic horizontal 16:9 composition.")
-    n = len(cast[:4 - img_offset])
+    n = len(cast[:max_cast - img_offset])
     count_lock = (f"There must be EXACTLY {n} pencil character"
                   f"{'s' if n != 1 else ''} in this scene — no more, no fewer.")
     retry_notice = ""
@@ -234,10 +239,11 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
         print(f"  beat {beat_idx}: ses yok ({audio}), atlanıyor")
         return None
 
+    max_cast = MAX_CAST.get(model, 4)
     cast = beat.get("cast", [beat["character"]])
     # Konuşan karakter her zaman ilk sprite referansı
     cast = [beat["character"]] + [c for c in cast if c != beat["character"]]
-    cast = cast[:4]
+    cast = cast[:max_cast]
     image_urls = [fal_client.upload_file(str(sprite_path(c, beat.get("emotion", "neutral") if c == beat["character"] else "neutral")))
                   for c in cast]
     # Kompozit başlangıç karesi varsa @Image1 olur (kimlik + kompozisyon garantisi)
@@ -268,7 +274,7 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
     duration = str(min(8, max(4, round(audio_s + 1.5))))
 
     args = {
-        "prompt": build_prompt(beat, cast, aspect, environments or ENVIRONMENTS, img_offset),
+        "prompt": build_prompt(beat, cast, aspect, environments or ENVIRONMENTS, img_offset, max_cast),
         "image_urls": image_urls,
         "audio_urls": [audio_url],
         "resolution": resolution,
@@ -443,8 +449,9 @@ def main() -> None:
         for c in b.get("cast", []):
             if c not in config.CHARACTERS:
                 errors.append(f"beat {i}: cast'te bilinmeyen '{c}'")
-        if len(b.get("cast", [])) > 4:
-            errors.append(f"beat {i}: cast 4'ten kalabalık (kayma riski)")
+        cast_cap = MAX_CAST.get(b.get("model", args.model), 4)
+        if len(b.get("cast", [])) > cast_cap:
+            errors.append(f"beat {i}: cast {cast_cap}'ten kalabalık ({b.get('model', args.model)} modeli için)")
         if not b.get("action"):
             errors.append(f"beat {i}: action alanı boş")
         if b.get("background") not in env_all:

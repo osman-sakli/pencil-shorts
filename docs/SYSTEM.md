@@ -227,3 +227,19 @@ sinematik** açılış ve kapanış jingle'ı.
 6. Her chapter ≥1 hero shot, kamera dili, atmosfer ışık, sıfır boş kare.
 7. Karakterler tutarlı (sert prompt+seed), imza replikler, insan asla.
 8. Para: önden yükle, dry-run → tek test → tam üretim → QC → redo.
+
+
+## 6. EP8+ DİREKTİFLERİ (Osman 2026-08-09)
+1. **Seedance 2.5 (v25) varsayılan/tercih edilen model** olmaya devam — kalite
+   onaylandı, hero shot'larda ve artık MÜMKÜNSE daha genişinde kullan.
+2. **Senaryolar daha dikkat çekici olsun** — konu bankası + görsel şok/merak/
+   duygu/tekrar-büyü kancaları kuralı (bkz. §2) HER bölümde daha sıkı uygulanacak.
+3. **TikTok chapter'larına jingle EKLENMEYECEK** (sadece YouTube master'da kalır)
+   — bu, chapter'ların 60sn+ hedefine ulaşması için süre bütçesini rahatlatır.
+   Not: bu hiç kod içinde sabit değildi, hep manuel bir ffmpeg adımıydı — artık
+   o adım ATLANACAK, kod değişikliği gerekmedi.
+4. **6 karakter aynı anda kadroda olabilir — ama SADECE v25 (Seedance 2.5)
+   modelinde.** mini/full (2.0) hâlâ 4 ile sınırlı (referans kapasitesi düşük).
+   Kod: `MAX_CAST = {"mini": 4, "full": 4, "v25": 6}` (generate_cartoon_seedance.py).
+   Finale/aile-buluşması sahnelerinde artık TÜM aileyi (Oz+Mas+Bas+Saf+Sem+Mira)
+   tek karede kullanabiliriz — ama bu sahneleri `"model": "v25"` işaretlemeyi UNUTMA.
