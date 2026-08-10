@@ -1,0 +1,14 @@
+{
+  "title": "Jingle Outro",
+  "beats": [
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "home",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "text": "Bye bye!",
+      "action": "HERO SHOT: the entire Pen Family stands together in their cozy living room — the blue dad pen Oz, pink mom pen Mas, teal teenager pen Bas, purple pen girl Saf, green toddler pen Sem, and tiny yellow baby pen Mira — all six waving goodbye warmly with big smiles, gentle sparkles drifting, warm golden light. Camera: slow gentle pull-back from the whole family, centered, vertical composition, sweet farewell mood.",
+      "model": "v25"
+    }
+  ]
+}

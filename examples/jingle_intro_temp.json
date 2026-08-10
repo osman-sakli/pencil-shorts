@@ -1,0 +1,14 @@
+{
+  "title": "Jingle",
+  "beats": [
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "home",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "text": "The Pen Family!",
+      "action": "HERO SHOT: the entire Pen Family stands together in a joyful line in their cozy living room — tallest to smallest: the blue dad pen Oz, pink mom pen Mas, teal teenager pen Bas, purple pen girl Saf, green toddler pen Sem, and tiny yellow baby pen Mira. All six wave and bounce together with big warm smiles, confetti-like sparkles drifting through the air, warm golden light. Camera: slow cinematic push-in on the whole family, centered, horizontal composition, energetic and welcoming.",
+      "model": "v25"
+    }
+  ]
+}
