@@ -336,13 +336,24 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
     return out_path, video_url
 
 
-def _speech_offset_s(clip: Path, tts: Path) -> float:
+def _speech_offset_s(clip: Path, tts: Path, max_search_s: float = 12.0) -> float:
     """Seedance klibinin kendi ses izinde konuşmanın başladığı anı bul.
 
     Klip sesi, referans TTS'in dudak-senkronlu hâlini içerir ama karakter
     genelde 1-2 sn giriş hareketinden SONRA konuşur. TTS'i 0'a yapıştırmak
     'ses ağızdan önce geliyor' hatası yaratır (Osman, 2026-07-15). Zarf
     korelasyonuyla gecikmeyi bulup TTS'i tam ağza oturturuz.
+
+    Osman (2026-08-16): 30sn'lik v25 beat'lerinde eski 4sn'lik arama penceresi
+    yetersiz kalıyordu (konuşma 4sn'den sonra başlarsa hiç bulunamıyordu) AMA
+    pencereyi tüm klibe açmak da RİSKLİ: mistik sahnelerdeki ortam sesi/müzik,
+    kısa TTS'in zarf şekliyle şans eseri iyi korelasyon verip YANLIŞ (uzak,
+    gerçek dışı) bir offset seçebiliyor — sesi duyamadığım için bunu gözle
+    doğrulayamıyorum. Orta yol: pencere 12sn'ye kadar açıldı (eski 4sn'den
+    geniş ama tüm klip değil — action metinlerimiz konuşmayı genelde ilk
+    birkaç saniyede yazıyor) VE güven eşiği eklendi: en iyi eşleşme, TTS'in
+    kendi enerjisine göre yeterince güçlü değilse (muhtemelen gürültü/müzik
+    eşleşmesi), şüpheli kabul edilip GÜVENLİ SABİT (1.5sn) değere düşülür.
     """
     import numpy as np
 
@@ -359,18 +370,27 @@ def _speech_offset_s(clip: Path, tts: Path) -> float:
 
     a, b = envelope(clip), envelope(tts)
     if len(a) < 30 or len(b) < 30:
-        return 0.0
+        return 1.5
     a = a - a.mean()
     b = b - b.mean()
-    max_lag = min(len(a) - len(b) // 2, 400)  # en fazla 4 sn kaydırma
+    self_energy = float(np.dot(b, b))  # TTS'in kendiyle mükemmel eşleşme skoru
+    if self_energy <= 0:
+        return 1.5
+    max_lag = min(len(a) - len(b) // 2, int(max_search_s * 100))
     if max_lag <= 0:
-        return 0.0
+        return 1.5
     best_c, best_lag = -1e18, 0
     for lag in range(0, max_lag):
         seg = a[lag:lag + len(b)]
         c = float(np.dot(seg, b[:len(seg)]))
         if c > best_c:
             best_c, best_lag = c, lag
+    # Güven kontrolü: en iyi eşleşme, TTS'in kendi enerjisinin en az %12'si
+    # kadar güçlü değilse (deneysel eşik), muhtemelen gürültü/müzik ile
+    # şans eseri eşleşmedir — güvenli sabit gecikmeye düş.
+    confidence = best_c / self_energy
+    if confidence < 0.12:
+        return 1.5
     return best_lag / 100.0
 
 
