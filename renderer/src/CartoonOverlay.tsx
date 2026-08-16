@@ -1,7 +1,5 @@
 import React from "react";
 import { AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Subtitles } from "./Subtitles";
-import { EndCard } from "./EndCard";
 import { Word } from "./types";
 
 export interface MusicSegment {
@@ -78,8 +76,6 @@ export const CartoonOverlay: React.FC<{ data: OverlayData }> = ({ data }) => {
 
   if (frame >= data.totalDurationFrames) return null;  // end card kaldırıldı (Osman)
 
-  const active = data.beats.find((b) => frame >= b.startFrame && frame < b.endFrame);
-
   const MUSIC_SPEECH = 0.13; // konuşma altında
   const MUSIC_GAP = 0.34;    // diyalog aralarında CANLI (Osman: cılız kalmasın)
   const RAMP = 10;           // kenar yumuşatma (kare)
@@ -148,15 +144,6 @@ export const CartoonOverlay: React.FC<{ data: OverlayData }> = ({ data }) => {
       })}
 
       <TitleCard title={data.title} />
-      {active && (
-        <Subtitles
-          text={active.text}
-          words={active.words}
-          t={t}
-          color={active.color}
-          speakerName={active.name}
-        />
-      )}
     </AbsoluteFill>
   );
 };

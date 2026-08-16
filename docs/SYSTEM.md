@@ -246,3 +246,42 @@ sinematik** açılış ve kapanış jingle'ı.
    Kod: `MAX_CAST = {"mini": 4, "full": 4, "v25": 6}` (generate_cartoon_seedance.py).
    Finale/aile-buluşması sahnelerinde artık TÜM aileyi (Oz+Mas+Bas+Saf+Sem+Mira)
    tek karede kullanabiliriz — ama bu sahneleri `"model": "v25"` işaretlemeyi UNUTMA.
+
+## 7. EP9+ DİREKTİFLERİ (Osman 2026-08-16)
+
+1. **Ekranda altyazı/konuşma yazısı YOK artık.** Osman: "bir daha ki sefere
+   altta konuşma yazıları çıkmasın." `CartoonOverlay.tsx`'ten `<Subtitles>`
+   bileşeni tamamen kaldırıldı (kod, konfigürasyon değil — bir daha eklenmesin,
+   sadece başlık kartı kalır). Bu, TÜM gelecek bölüm/chapter/highlight
+   render'larını otomatik kapsar.
+2. **"6 karakter birlikte" bölümlerinde TUTARLILIK zorunlu.** Osman: "6
+   karakteri aynı anda kullan, beatlerde aynısını yap, bazen 5 oluyor
+   anlamıyorum, next week öyle yapma." Kural: bir bölüm "hep birlikte 6
+   karakter" konseptiyle yazılıyorsa, senaryodaki HER TEK beat'in `"cast"`
+   alanına altısı da (Oz, Mas, Bas, Saf, Sem, Mira) açıkça yazılır — bazı
+   beat'lerde `"cast"` alanını boş bırakıp varsayılana (`[konuşan karakter]`
+   → tek kişi) düşmek YASAK, bu 5/6 tutarsızlığının kök nedeniydi. Ayrıca
+   `"model": "v25"` her beat'te sabitlenmeli (MAX_CAST=6 sadece v25'te).
+3. **Fon müziği daha canlı/hareketli olsun.** Osman: "daha güzel fon
+   müzikleri bul kullan hareketli olsun." `fetch_music.py`'deki QUERIES
+   listesi jenerik/durgun terimlerden ("happy children", "kids funny")
+   enerjik/macera temalı terimlere çevrildi ve havuzdan en alakalı (ilk 5)
+   sonuçtan seçim yapılıyor (eskiden ilk 10'dan rastgele). Yine de her
+   bölümde kulakla kontrol et — Pixabay'de "upbeat" etiketli her track
+   gerçekten hareketli çıkmayabilir.
+4. **Ses senkron mimarisi DEĞİŞTİ — artık Seedance'in KENDİ ürettiği ses
+   izi kullanılıyor, bizim ayrı TTS'imizi tahmini bir gecikmeyle bindirme
+   YÖNTEMİ TERK EDİLDİ.** Osman: "sesler uyuşmuyor... ayzı açıldığında ses
+   çıkmıyor, önden veriyorsun, olmazsa seedance yapsın yapamaz mı." Kök
+   sorun: `_speech_offset_s` zarf-korelasyonuyla TAHMİN yapıyordu ve bu
+   tahmin en az 3 kez (Ep7, Ep8 ilk deneme, Ep8 ikinci deneme) yanlış çıktı
+   — kulakla doğrulayamadığım için kör bir tahminceydi. Yeni yöntem:
+   `generate_audio=True` ile Seedance'e ürettirdiğimiz ses izi (dudak
+   hareketiyle BİRLİKTE üretildiği için senkronu garantili) doğrudan mux'ta
+   kullanılıyor — offset tahmini yok. Referans TTS hâlâ karakter sesini
+   yönlendirmek için Seedance'e gönderiliyor (`audio_urls`), sadece son
+   videoya ARTIK bindirilmiyor. Sadece içerik filtresine takılıp
+   `generate_audio=False`'a düşülen (şarkı vb.) beat'lerde eski TTS-bindirme
+   yöntemine (best-effort offset) düşülüyor — bu nadir yol hâlâ eski riski
+   taşıyor. **Ep9'da ilk birkaç beat'i üretir üretmez mutlaka DİNLE** (bu
+   yöntem hiç test edilmedi, Osman'ın kulağıyla ilk kez Ep9'da doğrulanacak).

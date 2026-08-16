@@ -394,55 +394,78 @@ def _speech_offset_s(clip: Path, tts: Path, max_search_s: float = 12.0) -> float
     return best_lag / 100.0
 
 
+def _has_audio_stream(clip: Path) -> bool:
+    probe = subprocess.run(
+        [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
+         "-select_streams", "a", "-show_entries", "stream=index",
+         "-of", "csv=p=0", str(clip)],
+        capture_output=True, text=True)
+    return bool(probe.stdout.strip())
+
+
 def mux_and_concat(items: list[tuple[int, Path]], out_file: Path,
                    aspect: str = "9:16") -> None:
-    """Her klibe kendi TTS sesini AĞIZ HAREKETİNE HİZALAYARAK bindir, birleştir."""
+    """Klipleri birleştir.
+
+    Osman (2026-08-16): TTS'i kendi ayrı sesimizle bindirip zarf-korelasyonuyla
+    'tahmin edilen' bir gecikmeyle hizalamak (_speech_offset_s) tekrar tekrar
+    yanlış senkron üretti — kulakla doğrulayamadığımız bir tahmin üzerine
+    kurulu, doğası gereği kırılgan bir yöntemdi. Bunun yerine Seedance'in
+    KENDİ ürettiği ses izini kullanıyoruz (generate_audio=True + audio_urls
+    referansımız): bu ses, modelin zaten dudak hareketiyle BİRLİKTE ürettiği
+    iz olduğu için senkron garantili — tahmin gerekmiyor. Referans TTS'i hâlâ
+    üretime karakter sesini yönlendirmek için gönderiyoruz, sadece son mux'ta
+    artık onu kullanmıyoruz. İçerik filtresi yüzünden generate_audio=False'a
+    düşülen (örn. şarkı) beat'lerde klipte ses izi olmaz — o durumda eski
+    TTS-bindirme yoluna (best-effort offset) düşülür.
+    """
     w, h = ("1080", "1920") if aspect == "9:16" else ("1920", "1080")
     norm: list[Path] = []
-    offsets: dict[str, float] = {}
     for beat_idx, clip in items:
-        audio = config.OUT / f"beat_{beat_idx}.mp3"
         n = clip.with_suffix(".norm.mp4")
-
-        # Konuşma başlangıcını tespit et; sesi tam oraya yerleştir
-        probe = subprocess.run(
-            [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
-             "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
-            capture_output=True, text=True)
-        clip_s = float(probe.stdout.strip() or 0)
-        probe = subprocess.run(
-            [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
-             "-show_entries", "format=duration", "-of", "csv=p=0", str(audio)],
-            capture_output=True, text=True)
-        tts_s = float(probe.stdout.strip() or 0)
-        try:
-            off = _speech_offset_s(clip, audio)
-        except Exception:
-            off = 0.0
-        # Konuşma sonunu klipten taşırma
-        off = max(0.0, min(off, max(0.0, clip_s - tts_s - 0.05)))
-        offsets[str(beat_idx)] = round(off, 3)
-        delay_ms = int(off * 1000)
-
-        subprocess.run(
-            [config.FFMPEG, "-y", "-i", str(clip), "-i", str(audio),
-             "-map", "0:v", "-map", "1:a",
-             "-vf", f"scale={w}:{h}:force_original_aspect_ratio=decrease,"
-                    f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,fps=30",
-             "-af", f"adelay={delay_ms}:all=1,apad",  # sesi ağza hizala + doldur
-             "-shortest",
-             "-c:v", "libx264", "-preset", "fast", "-crf", "18",
-             "-c:a", "aac", "-ar", "44100", "-ac", "2",
-             str(n)],
-            check=True, capture_output=True)
+        if _has_audio_stream(clip):
+            subprocess.run(
+                [config.FFMPEG, "-y", "-i", str(clip),
+                 "-map", "0:v", "-map", "0:a",
+                 "-vf", f"scale={w}:{h}:force_original_aspect_ratio=decrease,"
+                        f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,fps=30",
+                 "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                 "-c:v", "libx264", "-preset", "fast", "-crf", "18",
+                 "-c:a", "aac", "-ar", "44100", "-ac", "2",
+                 str(n)],
+                check=True, capture_output=True)
+        else:
+            # Fallback: klipte ses yok (generate_audio=False'a düşülmüştü) —
+            # kendi TTS'imizi tahmini gecikmeyle bindir.
+            audio = config.OUT / f"beat_{beat_idx}.mp3"
+            probe = subprocess.run(
+                [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
+                 "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
+                capture_output=True, text=True)
+            clip_s = float(probe.stdout.strip() or 0)
+            probe = subprocess.run(
+                [config.FFMPEG.replace("ffmpeg", "ffprobe"), "-v", "error",
+                 "-show_entries", "format=duration", "-of", "csv=p=0", str(audio)],
+                capture_output=True, text=True)
+            tts_s = float(probe.stdout.strip() or 0)
+            try:
+                off = _speech_offset_s(clip, audio)
+            except Exception:
+                off = 0.0
+            off = max(0.0, min(off, max(0.0, clip_s - tts_s - 0.05)))
+            delay_ms = int(off * 1000)
+            subprocess.run(
+                [config.FFMPEG, "-y", "-i", str(clip), "-i", str(audio),
+                 "-map", "0:v", "-map", "1:a",
+                 "-vf", f"scale={w}:{h}:force_original_aspect_ratio=decrease,"
+                        f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2,fps=30",
+                 "-af", f"adelay={delay_ms}:all=1,apad,loudnorm=I=-16:TP=-1.5:LRA=11",
+                 "-shortest",
+                 "-c:v", "libx264", "-preset", "fast", "-crf", "18",
+                 "-c:a", "aac", "-ar", "44100", "-ac", "2",
+                 str(n)],
+                check=True, capture_output=True)
         norm.append(n)
-    # Altyazı zamanlaması için offsetleri kaydet (build_cartoon_overlay okur)
-    off_file = CARTOON_OUT / "audio_offsets.json"
-    existing = {}
-    if off_file.exists():
-        existing = json.loads(off_file.read_text())
-    existing.update(offsets)
-    off_file.write_text(json.dumps(existing, indent=1))
     list_file = CARTOON_OUT / "concat.txt"
     list_file.write_text("\n".join(f"file '{n.name}'" for n in norm))
     subprocess.run(

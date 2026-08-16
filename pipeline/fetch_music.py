@@ -17,7 +17,11 @@ from pathlib import Path
 CACHE_DIR = Path(tempfile.gettempdir()) / "pencil_music"
 CACHE_DIR.mkdir(exist_ok=True)
 
-QUERIES = ["happy children", "kids funny", "cartoon playful", "children upbeat"]
+# Osman (2026-08-16): "daha guzel fon muzikleri bul kullan hareketli olsun" —
+# önceki sorgular ("happy children", "kids funny") çoğu zaman durgun/jenerik
+# nursery-tarzı parçalar getiriyordu. Enerjik/macera temalı terimlere çevrildi.
+QUERIES = ["upbeat adventure", "energetic cartoon", "magical adventure kids",
+           "playful orchestral upbeat", "cinematic kids adventure"]
 
 
 def _get_api_key() -> str:
@@ -56,7 +60,10 @@ def get_music_path() -> Path | None:
         if not tracks:
             return None
 
-        track = random.choice(tracks[:10])
+        # İlk 5 (Pixabay alaka sırasına göre en yakın eşleşmeler) — eskiden
+        # ilk 10'dan seçiliyordu, bu da alakasız/durgun parçaları da havuza
+        # katıyordu.
+        track = random.choice(tracks[:5])
         audio_url = track.get("audio", "")
         if not audio_url:
             return None
