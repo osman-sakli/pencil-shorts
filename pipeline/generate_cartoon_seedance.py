@@ -78,6 +78,7 @@ CHAR_DESC = {
     "pip":     "Pip the chameleon (small matte gray-white clay-colored body, huge sad-then-happy eyes with long lashes, curled tail, tiny paws — an animal, NO pen tip)",
     "rolo":    "Rolo the wise ladybug (glossy red shell with black spots, tiny round gold-wire glasses, warm kind eyes, thin antennae with round tips, six tiny legs — an animal, NO pen tip, very small)",
     "ember":   "Ember the shy firefly (small dark-teal round body, two translucent iridescent wings, big worried sparkly eyes, tiny antennae with round tips, a warm glowing amber-gold lantern-shaped belly that glows brighter when happy and dimmer when sad — an animal, NO pen tip, tiny)",
+    "inkling": "Inkling the ancient ink spirit (smooth glowing body made of swirling iridescent liquid ink in shifting deep blue-purple-teal colors, semi-translucent glowing edges, big warm luminous amber eyes, small flowing tendril arms and legs that taper like ink droplets, gentle radiant glow — a magical spirit, NOT a pencil, no pen tip, no human features)",
 }
 
 # Her karaktere sabit seed → aynı karakter aynı çekirdekten üretilir (kayma azalır)
@@ -271,7 +272,21 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
         upload_audio = padded
         audio_s = 2.2
     audio_url = fal_client.upload_file(str(upload_audio))
-    duration = str(min(8, max(4, round(audio_s + 1.5))))
+    # v25 (Seedance 2.5) tek çekimde 30sn'ye kadar destekliyor — mistik/uzun
+    # sahne beat'leri için kullanılır (Osman 2026-08-15: "30 saniyelik beatler").
+    # mini/full (2.0) hâlâ 4-8sn'de kalır.
+    #
+    # ÖNEMLİ: süre SADECE konuşma sesinin uzunluğuna göre belirlenirse, kısa
+    # replikli ama "sürekli hareket/efekt" tarif eden beat'ler (ör. "28 saniye
+    # kesintisiz kamera hareketi") gerçekte ~5sn'de kesiliyordu — action
+    # metnindeki sinematik niyet uygulanmıyordu. Script'te beat'e "duration"
+    # alanı (sn) verilirse bu ZORUNLU hedef olarak kullanılır (ses kısa olsa
+    # bile Seedance kalan süreyi görsel/atmosferik hareketle doldurur).
+    dur_cap = 30 if model == "v25" else 8
+    if beat.get("duration"):
+        duration = str(min(dur_cap, max(4, int(beat["duration"]))))
+    else:
+        duration = str(min(dur_cap, max(4, round(audio_s + 1.5))))
 
     args = {
         "prompt": build_prompt(beat, cast, aspect, environments or ENVIRONMENTS, img_offset, max_cast),
@@ -472,8 +487,13 @@ def main() -> None:
     print(f"✓ Doğrulama temiz: {len(beats)} beat, karakterler/sprite'lar/mekânlar tamam")
 
     if args.dry_run:
-        est = len(beats) * 6.0
+        # Model-bazlı süre tahmini: v25 uzun/30sn beat'ler için yazılıyor
+        # olabilir (Osman 2026-08-15: "30 saniyelik beatler"), mini/full hâlâ
+        # kısa (~6sn) diyalog beat'leri. len(beats)*6 sabiti artık YANLIŞ
+        # oluyordu (30sn'lik bölümde 8 beat = 48sn gibi göstermişti, gerçeği
+        # ~230sn'ydi).
         mix = [b.get("model", args.model) for b in beats]
+        est = sum(28.0 if m == "v25" else 6.0 for m in mix)
         rate = sum(RATES_480P[m] for m in mix) / len(mix)
         print(f"model karışımı: {mix.count('mini')} mini + {mix.count('full')} full + {mix.count('v25')} v25")
         dump = Path(config.OUT / "dry_run_prompts.txt")

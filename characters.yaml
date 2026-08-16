@@ -209,6 +209,18 @@ characters:
     color: "#FFC940"
     scale: 0.3
 
+  inkling:
+    name: "Inkling"
+    role: "Guest - ancient ink spirit guardian"
+    persona: "An ancient, serene spirit made of living swirling ink, guardian of the River of Living Ink. Speaks slowly, warmly, with quiet wonder and wisdom, like a gentle grandparent made of magic. Never rushed, always kind."
+    voice: "af_sky"
+    voice_provider: "edge"
+    voice_edge: "en-US-AnaNeural"
+    voice_rate: "-20%"
+    voice_pitch: "-15Hz"
+    color: "#2A4B9B"
+    scale: 0.5
+
 backgrounds:
   - home
   - kitchen
