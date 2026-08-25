@@ -1,0 +1,115 @@
+{
+  "title": "Upside-Down Day! 🙃🌀",
+  "background": "living_room_morning",
+  "music": "adventure",
+  "description": "Sem finds a strange old spinning top... and one giggly spin later, the WHOLE HOUSE is upside down and the whole family is floating! 🙃🌀 A wild, funny adventure about family and teamwork. #kids #cartoon #funny #penfamily",
+  "hashtags": [
+    "kids",
+    "cartoon",
+    "funny",
+    "family",
+    "adventure",
+    "penfamily",
+    "gravity"
+  ],
+  "environments": {
+    "living_room_morning": "a cozy sunlit pen-family living room on an ordinary morning, warm wooden floor, a soft rug, a low coffee table with breakfast bowls, big windows pouring in golden morning light, family photos on the wall — completely normal, completely safe, gravity working exactly like it should",
+    "living_room_upside_down": "the same cozy living room the instant gravity reverses: breakfast bowls, spoons, cushions and toys all drifting UP off the floor toward the ceiling in slow motion, the rug curling gently upward at its corners, golden morning light now streaming sideways through the windows, everything weightless and impossible, a faint swirling glow still lingering in the air where the spinning top went off",
+    "kitchen_chaos_upside_down": "the pen-family kitchen in full reversed-gravity chaos: milk pouring UPWARD out of a floating carton in a slow silver ribbon, pancakes and fruit tumbling gently toward the ceiling, pots and pans drifting lazily past overhead like slow balloons, cabinet doors hanging open with cereal boxes spinning free, warm kitchen light glowing everywhere, comedic and joyful not scary",
+    "window_danger": "the living room near the big open window, curtains billowing as the whole family drifts helplessly closer to it, the porch and open sky visible beyond, morning light streaming through, a real sense of gentle floating drift and urgency — anything not held onto keeps sliding toward the open window",
+    "family_glow_circle": "the middle of the floating living room, the family gathered in a tight circle holding hands in midair, a soft warm golden glow beginning to build between their joined hands, drifting furniture and toys frozen mid-float all around them, dust motes sparkling in the golden light, a hush of concentration and love in the air",
+    "gravity_restoring": "the living room as gravity gently reverses back: a warm golden pulse of light ripples outward from the family's joined hands in a slow glowing wave, everything that was floating — bowls, cushions, toys, the spinning top itself — begins drifting gracefully back DOWN through the golden light like glowing snow falling in reverse, magical and joyful",
+    "living_room_landed": "the living room the moment everything settles back onto the floor: cushions and toys and breakfast bowls resting gently back in place (a little rearranged, a little messy, completely fine), the family in a soft laughing pile on the rug, morning light warm and normal again, the little spinning top lying still and harmless on the floor",
+    "living_room_golden": "the same cozy living room a little later, golden late-morning light pouring through the windows, everything back in its place, the family gathered close together on the rug in one warm group hug, the little spinning top now sitting proudly on the coffee table like a trophy, peaceful and warm and safe"
+  },
+  "beats": [
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "living_room_morning",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Look what I found! I got a pwan!",
+      "action": "24 seconds of continuous warm morning motion: the whole pen family — blue dad pen Oz, pink mom pen Mas, teal teenager pen Bas, purple pen girl Saf, green toddler pen Sem, and baby Mira — are gathered together around the coffee table finishing breakfast, all six clearly visible at once. Green toddler pen Sem bounces up proudly on his ballpoint tip holding a small antique spinning top that glimmers with a faint strange shimmer, grinning his biggest chaos-machine grin. Bas glances up from her phone with mild suspicion, Saf leans in with instant curious fascination, Oz chuckles not yet worried, Mas raises an eyebrow. Camera: one continuous slow push-in circling the whole family group, warm golden morning light, ending centered on the shimmering top in Sem's hands.",
+      "model": "v25",
+      "duration": 24
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "living_room_upside_down",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "mystery",
+      "text": "Wait... why are we going UP?!",
+      "action": "26 seconds of continuous impossible motion: Sem spins the shimmering top as fast as his little arms can manage, giggling — it spins into a blur of light, and suddenly, silently, gravity reverses: all six family members — Oz, Mas, Bas, Saf, Sem, Mira — lift gently off the floor together in stunned unison, breakfast bowls and cushions and toys drifting upward around them in slow motion, purple pen girl Saf's eyes going huge as she realizes her feet aren't touching the rug anymore. Camera: one continuous shot starting low at floor level and rising WITH the family as they lift off, tilting slowly to reveal the whole room's contents floating upward around them, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "kitchen_chaos_upside_down",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "adventure",
+      "text": "Everybody relax! ...Okay, I did NOT see THIS one coming.",
+      "action": "28 seconds of continuous chaotic-joyful motion: the whole family drifts together into the kitchen where reversed gravity has taken full comedic effect — milk pours upward in a silver ribbon from a floating carton, pancakes and fruit tumble slowly toward the ceiling, pots and pans drift lazily overhead. Pink mom pen Mas tries to stay composed while gently bumping into a floating pancake, blue dad pen Oz spins slowly upside down trying to grab a drifting mug, teal teenager pen Bas films it all on her phone laughing, purple pen girl Saf giggles chasing a floating grape, green toddler pen Sem cackles with delight, baby Mira claps her tiny hands at everything drifting past. Camera: one continuous whirling shot circling through the floating kitchen chaos, following the family as they tumble and laugh together, never cutting.",
+      "model": "v25",
+      "duration": 28
+    },
+    {
+      "character": "oz",
+      "emotion": "surprised",
+      "background": "window_danger",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "mystery",
+      "text": "Hold onto each other — we are NOT losing anybody today!",
+      "action": "26 seconds of continuous urgent motion: a gust through the big open window catches the drifting family and begins pulling them steadily closer to it, curtains billowing, the open sky visible beyond — blue dad pen Oz's playful smile drops into real protective alarm as he reaches out and catches baby Mira first, pulling her close, then reaching for green toddler pen Sem who's drifting fastest toward the window. Pink mom pen Mas grabs purple pen girl Saf's hand, teal teenager pen Bas grabs Mas's other arm, the whole family linking together into one drifting chain just before the window. Camera: one continuous urgent tracking shot pulling back ahead of the drifting family as they link hands one by one, the open window looming closer, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "family_glow_circle",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "adventure",
+      "text": "Family meeting! Everybody — hold hands, RIGHT NOW!",
+      "action": "28 seconds of continuous determined motion: safely away from the window now, blue dad pen Oz pulls the whole floating family into a tight circle in the middle of the living room, all six joining hands — Oz, Mas, Bas, Saf, Sem, and little Mira reaching up from Mas's arms to complete the circle. A soft warm golden glow begins to build between their joined hands, growing brighter with each heartbeat, drifting furniture and toys hovering frozen all around them as if the whole room is holding its breath. Camera: one continuous slow circular shot orbiting the family circle at eye level, the golden glow building steadily brighter throughout, never cutting.",
+      "model": "v25",
+      "duration": 28
+    },
+    {
+      "character": "mira",
+      "emotion": "happy",
+      "background": "gravity_restoring",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "happy",
+      "text": "Yay!",
+      "action": "HERO SHOT, 30 seconds of continuous explosive-warm motion: baby Mira giggles and reaches one tiny hand straight into the center of the family's golden glow, clapping — and the whole glow erupts into a warm golden pulse that ripples outward through the entire room in a slow glowing wave. Everything that was floating — bowls, cushions, toys, the little shimmering top itself — begins drifting gracefully back DOWN through the golden light like glowing snow falling in reverse, the whole family lowering gently together, faces lit with wonder and relief, still holding hands. Camera: one sweeping continuous crane shot pulling back and rising to reveal the entire room's golden reversal in full, ending centered on Mira's delighted giggling face, never cutting.",
+      "model": "v25",
+      "duration": 30
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "living_room_landed",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "happy",
+      "text": "Okay, that is officially going on my story.",
+      "action": "26 seconds of continuous cozy-joyful motion: the whole family settles softly back onto the living room floor in a laughing tangled pile on the rug, cushions and bowls and toys resting gently back around them, the little spinning top rolling to a harmless stop nearby. Teal teenager pen Bas holds her phone up triumphantly filming the messy happy pile, purple pen girl Saf already asking a rapid-fire question about how the top worked, green toddler pen Sem beaming with pride at having 'the best pwan ever,' Oz and Mas laughing and pulling everyone into the pile together. Camera: one continuous slow overhead-to-eye-level shot settling down onto the happy pile, warm normal morning light returning, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "living_room_golden",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Turns out... the right way up is always together.",
+      "action": "SIGNATURE FINALE, 26 seconds of continuous warm motion: the whole family — Oz, Mas, Bas, Saf, Sem, and Mira — sits gathered close on the rug in one warm group hug, golden late-morning light pouring through the windows, the little spinning top now resting proudly on the coffee table like a trophy. Oz holds them all close, speaking the words gently and warmly, everyone smiling, baby Mira giggling in the middle of the pile. Camera: one slow continuous crane shot rising up and away from the warm family hug, golden light filling the frame, ending on the whole family glowing softly together.",
+      "model": "v25",
+      "duration": 26
+    }
+  ]
+}
