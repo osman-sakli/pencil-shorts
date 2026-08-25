@@ -47,7 +47,7 @@
     },
     {
       "character": "mas",
-      "emotion": "happy",
+      "emotion": "surprised",
       "background": "kitchen_chaos_upside_down",
       "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
       "music": "adventure",
@@ -80,7 +80,7 @@
     },
     {
       "character": "mira",
-      "emotion": "happy",
+      "emotion": "neutral",
       "background": "gravity_restoring",
       "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
       "music": "happy",
