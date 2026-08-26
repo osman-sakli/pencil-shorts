@@ -73,6 +73,40 @@ her konu şu 4 kancadan **en az 2'sini** taşımalı:
 4. **TEKRARLANAN BÜYÜ** — çocuğun tekrar tekrar izleyeceği bir öğe (şarkı,
    dönüşüm, bir replik, bir dans).
 
+### ⚠️ TEKRAR YASAĞI (Osman 2026-08-26): "senaryo cok kotu, hep ayni seyler"
+Ep8 ve Ep9 FARKLI temalarla yazıldı ama AYNI İSKELETİ kullandı: büyülü obje →
+aile şaşkınlık/kaos → tehlike/çöküş → aile el ele/daire olup PARLAYAN SEVGİ
+İLE her şeyi düzeltiyor → eve dönüş → grup sarılması finali. Osman: "hep aynı
+şeyleri bir daha istemiyorum. hepsi farklı anlar mekanlar beatler olacak,
+akıcı olacak" + "Oddbods'tan biraz ilham al."
+
+**KURAL — her yeni bölümden önce kontrol et:**
+1. **Çözüm mekaniği HER BÖLÜMDE FARKLI olmalı.** "Aile el ele tutuşup
+   parlayarak düzeltiyor" bir daha KULLANILMASIN (Ep8+Ep9'da tüketildi).
+   Alternatifler: bir karakterin kendine özgü becerisi/kişilik özelliği işi
+   çözer (Saf'ın merakı bir ipucu bulur, Bas'ın telefonu/sosyal medya bilgisi
+   işe yarar, Sem'in kazası kazayla çözümü tetikler), akıllıca bir hile/plan,
+   komik bir yanlış anlaşılmanın düzelmesi, fiziksel komedi/slapstik bir an,
+   basit pratik bir eylem (büyü/parlama GEREKMEZ).
+2. **Oddbods tarzından ilham al**: hızlı tempolu, fiziksel komedi ağırlıklı,
+   karakter kişiliğinden doğan mizah (her karakterin kendi tuhaflığı bir
+   anın motoru olsun), sahne içi kısa çarpıcı vinyet'ler — tek uzun "büyülü
+   yolculuk" yerine farklı mekân/an'lar arasında AKICI ama ÇEŞİTLİ geçişler.
+   Az diyalog + çok fiziksel/görsel gag da olabilir, her beat konuşma
+   gerektirmez.
+3. **Beat şablonunu tekrarlama.** Ep8/Ep9'un sabit iskeleti (kurulum→şaşkınlık→
+   tehlike→daire/glow→restorasyon→iniş→sarılma) bir sonraki bölümde AYNEN
+   kullanılmasın — farklı sayıda beat, farklı duygu eğrisi, farklı final
+   türü (illa sarılma değil — bir şaka, bir imza replik, bir küçük sürpriz
+   de olabilir) denensin.
+4. **Mekân çeşitliliği.** Ep8/Ep9 gibi "ev/çalışma odası → tek bir büyülü
+   ortam → eve dönüş" kalıbına saplanma — bölüm içinde birden fazla FARKLI
+   mekân arası akıcı geçiş (Oddbods'daki gibi sahne sahne farklı köşeler)
+   dene, illa simetrik "başladığı yere dönüş" olmasın.
+5. Yeni bölüm yazmadan önce, önceki 2-3 bölümün konu bankası tablosundaki
+   kancasını VE gerçekte kullanılan çözüm mekaniğini gözden geçir — bir
+   öncekiyle aynıysa senaryoyu YENİDEN düşün.
+
 ### Sahne görselliği (Seedance'i "harika" kullanmak)
 - **Her chapter en az 1 "hero shot"** içerir: geniş açı, sinematik ışık,
   parçacık efekti (glitter/kar/ateşböceği/yaprak), full model 720p opsiyonel.
