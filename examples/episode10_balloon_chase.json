@@ -1,0 +1,114 @@
+{
+  "title": "The Great Balloon Chase! 🎈💨",
+  "background": "backyard_party",
+  "music": "adventure",
+  "description": "Mira's balloon just floated away — with Sem's favorite toy dinosaur tied to the string! Now the WHOLE family is racing across town before the wind takes it forever! 🎈💨 A breathless, funny, non-stop chase. #kids #cartoon #funny #penfamily #adventure",
+  "hashtags": [
+    "kids",
+    "cartoon",
+    "funny",
+    "family",
+    "adventure",
+    "penfamily",
+    "chase"
+  ],
+  "environments": {
+    "backyard_party": "a sunny pen-family backyard mid birthday-party, colorful bunting strings overhead, a table of cupcakes, balloons bobbing everywhere, one bright yellow balloon with a small toy dinosaur figure dangling from its string, warm golden afternoon light",
+    "garden_fence_liftoff": "the moment a gust rips the yellow balloon up and over the garden fence, the toy dinosaur swinging wildly beneath it, wind-blown leaves and flower petals swirling upward with it, the family's backyard shrinking below as the balloon climbs into open sky",
+    "park_sprinklers": "a wide sunny park lawn crossed by long spinning lawn sprinklers throwing rainbow-lit arcs of water, joggers and picnic blankets scattered about, the yellow balloon drifting just above sprinkler-spray height, droplets catching the sunlight like scattered gems",
+    "market_street": "a bustling outdoor street market, colorful awnings and fruit stalls packed close together, strings of paper lanterns overhead, shoppers weaving between stalls, the balloon threading between hanging lanterns and awning edges just out of reach",
+    "rooftop_ledges": "a row of cozy neighborhood rooftops with chimney pots, laundry lines and potted plants, warm late-afternoon light raking across the tiles, a clear view of the whole town spread out below, wind gusting harder up at this height",
+    "fountain_plaza": "a grand town-square plaza with a tall stone fountain at its center, sunlight scattering through the spray into little rainbows, pigeons scattering, wide open paving stones perfect for a final desperate sprint",
+    "park_bench_evening": "the same park as before but now golden early evening, long soft shadows, a wooden park bench under a big shady tree, the town quieting down, warm and calm after all the running"
+  },
+  "beats": [
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "backyard_party",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "happy",
+      "text": "My dino! Wait — where's it going?!",
+      "action": "20 seconds of continuous festive-then-panicked motion: the whole pen family is mid backyard birthday party, balloons and cupcakes everywhere, all six visible together laughing and celebrating. Baby Mira happily holds a bright yellow balloon with green toddler pen Sem's favorite toy dinosaur tied to its string as a party decoration. A sudden gust catches the balloon and yanks it straight out of her tiny grip. Sem's happy party grin freezes as he watches his dinosaur swing wildly, rising into the air, chaos-energy instantly redirected into a dead sprint toward it. Camera: one continuous shot starting on the festive party scene then whip-following the balloon's sudden escape upward, never cutting.",
+      "model": "v25",
+      "duration": 20
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "garden_fence_liftoff",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "adventure",
+      "text": "It's already over the fence — we have to catch it NOW!",
+      "action": "24 seconds of continuous urgent motion: the whole family scrambles over and through the garden fence in a comedic tumble, purple pen girl Saf first over the top, eyes huge with alarm as she watches the yellow balloon climb rapidly into the open sky above the neighborhood, the toy dinosaur swinging beneath it. Leaves and flower petals swirl upward in the gust. The rest of the family piles over the fence behind her — Oz vaulting dramatically, Mas lifting Mira over, Bas already filming, Sem sprinting flat out. Camera: one continuous shot following the family's scramble over the fence and into a full sprint down the street after the rising balloon, never cutting.",
+      "model": "v25",
+      "duration": 24
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "park_sprinklers",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "adventure",
+      "text": "Nothing gets past your old man— whoa, cold, cold, COLD!",
+      "action": "26 seconds of continuous comedic-chase motion: the family sprints across a wide park lawn crossed by spinning sprinklers throwing rainbow-lit water arcs. Blue dad pen Oz confidently declares he's got this, running full speed with chest puffed — and gets blasted directly in the face by a rotating sprinkler arc mid-sentence, stumbling but never stopping, drenched and still grinning gamely. The rest of the family dodges and weaves around the spinning water jets behind him, Saf timing a jump through a gap, Bas shrieking and covering her phone, droplets catching sunlight everywhere. Camera: one continuous tracking shot running alongside the family through the sprinkler field, water droplets and motion blur throughout, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "market_street",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "adventure",
+      "text": "This is going VIRAL either way, let's GO!",
+      "action": "26 seconds of continuous high-energy motion: the family weaves through a bustling outdoor street market, colorful awnings and paper lanterns overhead, the yellow balloon threading between hanging lanterns just out of reach above the crowd. Teal teenager pen Bas leads the charge now, thrilled grin filming one-handed while ducking under an awning with the other, ponytail and sunglasses flying, ducking past fruit stalls, purple pen girl Saf snatching a fallen orange out of the air and tossing it back to the vendor without breaking stride, the whole family weaving through startled shoppers in a comedic blur. Camera: one continuous fast tracking shot weaving through the crowded market alongside the family, colorful motion blur throughout, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "rooftop_ledges",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "mystery",
+      "text": "Wait — the wind's pushing it toward the FOUNTAIN!",
+      "action": "24 seconds of continuous windswept motion: the family scrambles up a fire escape onto a row of cozy neighborhood rooftops, chimney pots and laundry lines around them, wind gusting harder at this height, the whole town spread out below. Pink mom pen Mas plants herself at the roof's edge, eyes tracking the balloon's drift with sudden sharp realization, pointing decisively toward a distant fountain plaza where the wind is clearly carrying it. The family pivots as one, scrambling back down toward the street in the new direction, laundry flapping wildly around them. Camera: one continuous shot rising with the family onto the rooftop, holding on Mas's realization, then dropping back down with their new direction, never cutting.",
+      "model": "v25",
+      "duration": 24
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "fountain_plaza",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "happy",
+      "text": "Three! Two! One — everybody GO!",
+      "action": "SIGNATURE CHANT BEAT, 24 seconds of continuous rhythmic-building motion: the family bursts into the grand fountain plaza, sunlight scattering through the fountain's spray into little rainbows, pigeons scattering underfoot. Green toddler pen Sem leads a bouncy rhythmic countdown chant as the whole family lines up their final sprint toward the balloon now drifting low over the fountain's edge, everyone counting down together in unison, building energy with each number, Oz and Mas exchanging a determined nod, Bas and Saf grinning at each other. Camera: one continuous shot pulling back to reveal the full plaza and the family's synchronized countdown sprint building toward the fountain, never cutting.",
+      "model": "v25",
+      "duration": 24
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "fountain_plaza",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "happy",
+      "text": "Got it — I actually GOT it!",
+      "action": "HERO SHOT, 26 seconds of continuous triumphant motion: purple pen girl Saf grabs a stray butterfly net leaning against a market cart at the fountain's edge and leaps up onto the fountain's rim, stretching to full extension as the balloon drifts directly overhead through the rainbow-lit spray. She swings the net up and catches the string in one clean triumphant motion, dinosaur toy and all, water droplets sparkling around her in slow motion as she staggers back laughing in disbelief at her own catch. The rest of the family arrives just in time to cheer, Sem snatching his dinosaur back and hugging it tight. Camera: one continuous shot rising with Saf's leap and catch, then settling on the family's cheering huddle around her, never cutting.",
+      "model": "v25",
+      "duration": 26
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "park_bench_evening",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Well. That's enough excitement for one day. ...Right?",
+      "action": "COMEDIC CLOSER, 20 seconds of continuous warm-funny motion: the whole family collapses laughing onto a park bench in the golden evening light, completely out of breath, Sem clutching his rescued dinosaur triumphantly, Saf still holding the butterfly net like a trophy, Bas already scrolling through her chase footage grinning. Blue dad pen Oz leans back with a satisfied sigh delivering his line — and immediately, in the background, baby Mira lets go of a SECOND balloon that starts drifting away, everyone's eyes slowly turning to follow it with matching groans and grins. Camera: one continuous shot settling on the family's exhausted collapse, then panning to catch the second balloon escaping in the background, ending on their resigned laughing reactions, never cutting.",
+      "model": "v25",
+      "duration": 20
+    }
+  ]
+}
