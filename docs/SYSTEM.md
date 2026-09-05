@@ -28,35 +28,49 @@ ayrı da izlenebilen ama **birleşince tam bir film oluşturan** bölümlerden
 - ⚠️ **KRİTİK (Osman 2026-07-27, sıkılaştırıldı 2026-08-07): süre sınırı JİNGLE DAHİL, master (YouTube) toplam süresi için geçerli, tavan artık 4:00 (eskiden 4:20).** Açılış jingle 15.6s + KISA kapanış jingle 3.1s (out/nursery/jingle_outro_3s.mp4) = 18.7s. Saf bölüm içeriği (story) ≤ 221s (~3:41) olmalı. 3 chapter'ın her biri 60sn+ kalacak şekilde (180s minimum) rahat payla sığar — 4 chapter'a ZORLAMA, matematik tutmuyor.
 
 ### İki ayrı short akışı
-| Akış | Platform | Süre | Sıklık | İçerik |
-|---|---|---|---|---|
-| **A) TikTok chapter** | TikTok | **65 sn** | Günde 1 (sabah 06:00) | Filmin o günkü chapter'ı (60 sn+ = para) |
-| **B) Sinematik highlight** | Facebook + YouTube Shorts + Instagram | **20–25 sn** | **Günde 2 (06:00 ve 18:00)** | Filmin en çarpıcı tek anları |
+| Akış | Platform | Süre | İçerik |
+|---|---|---|---|
+| **A) TikTok chapter** | TikTok | **60-85 sn** | Filmin o günkü chapter'ı (60 sn+ = para) |
+| **B) Sinematik highlight** | Facebook + YouTube Shorts + Instagram | **20–30 sn** | Filmin en çarpıcı tek anları |
 
-### 5 günlük döngü takvimi (örnek)
+⚠️ **KURAL (Osman 2026-09-05): "haftada bir yapacagiz ona gore bol. her gun
+bir tane short olacak."** Bölüm haftalık (Cuma) çıkıyor ama içeriği (3 chapter
++ 5 highlight = 8 parça) bir SONRAKİ bölüme kadar olan günlere **GÜNDE TAM
+BİR PARÇA** olacak şekilde YAYILIR — hiçbir gün 2 parça (chapter+highlight
+aynı anda) düşmesin. `queue_parts.py`/`queue_highlights.py` varsayılan
+olarak ikisini de "yayın günü+1'den itibaren art arda" kuyruğa aldığı için
+(chapter'lar sabah/am, highlight'lar akşam/pm slotunda), bu ikisi ÇAKIŞIR —
+otomatik kuyruğa aldıktan SONRA queue.json'u S3'ten çekip ilgili kayıtların
+`not_before` alanlarını elle güncelleyerek chapter/highlight'ları ARDIŞIK
+günlere (aynı gün değil) dağıt. Örnek (Ep10, 8 parça → 8 gün):
 ```
-Gün 1  06:00 TikTok Chapter 1 (65s)   | 06:00 Highlight #1 (FB/YT/IG)  | 18:00 Highlight #2
-Gün 2  06:00 TikTok Chapter 2 (65s)   | 06:00 Highlight #3             | 18:00 Highlight #4
-Gün 3  06:00 TikTok Chapter 3 (65s)   | 06:00 Highlight #5             | 18:00 Highlight #6
-Gün 4  06:00 TikTok Chapter 4 (65s)   | 06:00 Highlight #7             | 18:00 Highlight #8
-Gün 5  06:00 TikTok Chapter 5 (65s)   | 06:00 Highlight #9             | 18:00 Highlight #10
+Gün 1 (am)  Chapter 1
+Gün 2 (pm)  Highlight 1
+Gün 3 (am)  Chapter 2
+Gün 4 (pm)  Highlight 2
+Gün 5 (am)  Chapter 3
+Gün 6 (pm)  Highlight 3
+Gün 7 (pm)  Highlight 4
+Gün 8 (pm)  Highlight 5
 ```
-→ Döngü başına: **5 TikTok chapter + 10 sinematik highlight** (2/gün × 5).
-→ Ayrıca uzun film YouTube'a tam hâliyle yüklenir (bölüm çıkışında).
+8 parça haftalık döngüye tam sığmıyor (7 gün) — 8. gün bir sonraki bölümün
+üretim/onay sürecine denk gelebilir, sorun değil, kuyruk otomatik yürür.
+→ Ayrıca uzun film YouTube'a tam hâliyle yüklenir (bölüm çıkışında, Osman
+onayı gerekir — bkz. §6 ve §7).
 
 ### Beat-bazlı otomatik QC kapısı (Osman 2026-07-27 — ZORUNLU, kodda aktif)
 - "Her beat'i kontrol et, ondan sonra diğerine geç — bazen insanlar giriyor, geçişlerde sıkıntı var."
 - generate_cartoon_seedance.py artık HER beat indirilir indirilmez GPT-4o-mini vision ile bir kare kontrol ediyor (insan/jenerik kalabalık var mı?). Temiz değilse: süreklilik referansı KAPATILIR (kirlilik yayılmasın), prompt'a "CRITICAL RETRY NOTICE" eklenir, full model ile 2 kez daha denenir. Ancak temiz geçen (ya da 2 denemede en iyisi) klip bir SONRAKİ beat'in süreklilik referansı olur — yani zincir asla bozuk bir kareden devam etmez.
 - Fonksiyon: `_beat_qc_check()`. API hatası olursa üretim DURMAZ (temiz kabul edilir) — QC bir güvenlik ağı, tek nokta arıza değil.
 
-### Bunun için kurulacak otomasyon (Cuma sonrası)
-- Mevcut S3 kuyruk + 2 scheduler'a **3. slot** eklenir: `PUBLISH_SLOT=am2`
-  (sabah 06:00 ikinci highlight) veya pm'i 18:00'e çek + yeni sabah highlight.
-- Net: **06:00** → TikTok chapter + FB/YT/IG highlight (2 iş), **18:00** →
-  FB/YT/IG highlight (1 iş). Yani sabah 2, akşam 1 highlight değil —
-  Osman "günde iki short" dedi: **06:00 highlight + 18:00 highlight** = 2/gün
-  (FB/YT/IG), TikTok bunlardan ayrı sabah chapter'ı.
-- `queue_highlights.py` her döngüde 10 highlight'ı am/pm slotlarıyla dizecek.
+### Yayın otomasyonu (GÜNCEL — Osman 2026-09-05'teki "günde 1 short" kuralıyla)
+- Ek scheduler slotu YOK — mevcut am/pm 2 slot yeterli, ikisi aynı GÜNE
+  düşmesin diye tarihler elle dağıtılıyor (yukarıdaki §1 kuralına bak).
+- `queue_parts.py` (chapter'lar, am) ve `queue_highlights.py` (highlight'lar,
+  pm) her ikisi de kendi başına ardışık günlere yazar — BİRLİKTE
+  çalıştırıldıklarında çakışırlar, bu yüzden ikisi de çalıştırıldıktan SONRA
+  queue.json S3'ten indirilip ilgili kayıtların `not_before` alanı elle
+  ardışık/çakışmayan günlere dağıtılır, sonra geri yüklenir.
 
 ---
 
