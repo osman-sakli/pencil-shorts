@@ -58,6 +58,11 @@ def _post(platforms: list[str], key: str, user: str,
     data = [("user", user), ("title", title), ("description", description)]
     for p in platforms:
         data.append(("platform[]", p))
+    if "youtube" in platforms:
+        # Pen Family is clearly child-directed content (kawaii cartoon
+        # characters, kids hashtags) — COPPA requires this declaration on
+        # YouTube. Disables comments + personalized ads for the video.
+        data.append(("selfDeclaredMadeForKids", "true"))
     for attempt in range(4):
         try:
             with open(video, "rb") as f:
