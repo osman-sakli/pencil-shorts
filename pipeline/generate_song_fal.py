@@ -18,6 +18,10 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+from pathlib import Path as _Path
+
+from dotenv import load_dotenv
+load_dotenv(_Path(__file__).resolve().parent.parent / ".env")
 import urllib.request
 from pathlib import Path
 

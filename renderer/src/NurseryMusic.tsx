@@ -5,11 +5,13 @@ import {
 } from "remotion";
 
 export interface NurseryWord { word: string; start: number; end: number; }
+export interface NurseryCast { sprite: string; start: number; end: number; }
 export interface NurseryData {
   audio: string;
   title: string;
   words: NurseryWord[];
-  characterSprite: string;   // e.g. "characters/sprites/twinkle.png"
+  characterSprite: string;   // e.g. "characters/sprites/twinkle.png" (tek karakter / varsayılan)
+  cast?: NurseryCast[];      // opsiyonel: birden fazla karakter, zamana göre sırayla öne çıkar
   videoSrc?: string;         // opsiyonel: aile montajı arka plan (varsa yıldız sahnesi yerine)
   totalDurationFrames: number;
   fps: number;
@@ -89,6 +91,19 @@ export const NurseryMusic: React.FC<{ data: NurseryData }> = ({ data }) => {
 
   const hasVideo = !!data.videoSrc;
 
+  // Birden fazla karakter varsa: o anki zamanı kapsayan karakteri göster,
+  // yoksa en yakın gelecek/geçmiş karakteri, o da yoksa varsayılan sprite.
+  let activeSprite = data.characterSprite;
+  if (data.cast && data.cast.length > 0) {
+    const current = data.cast.find((c) => t >= c.start && t <= c.end);
+    if (current) {
+      activeSprite = current.sprite;
+    } else {
+      const next = data.cast.find((c) => t < c.start);
+      activeSprite = (next ?? data.cast[data.cast.length - 1]).sprite;
+    }
+  }
+
   return (
     <AbsoluteFill style={{
       background: "linear-gradient(180deg,#0A0E2A 0%,#1A1550 45%,#2A1E6A 100%)",
@@ -121,7 +136,7 @@ export const NurseryMusic: React.FC<{ data: NurseryData }> = ({ data }) => {
             width: 460, height: 460,
             filter: `drop-shadow(0 0 ${40 * glowPulse}px rgba(255,220,90,${glowPulse}))`,
           }}>
-            <Img src={staticFile(data.characterSprite)}
+            <Img src={staticFile(activeSprite)}
                  style={{ width: "100%", height: "100%", objectFit: "contain" }} />
           </div>
         </>
