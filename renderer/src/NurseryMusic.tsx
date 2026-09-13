@@ -5,7 +5,7 @@ import {
 } from "remotion";
 
 export interface NurseryWord { word: string; start: number; end: number; }
-export interface NurseryCast { sprite: string; start: number; end: number; }
+export interface NurseryCast { sprite: string; start: number; end: number; scale?: number; }
 export interface NurseryData {
   audio: string;
   title: string;
@@ -94,14 +94,12 @@ export const NurseryMusic: React.FC<{ data: NurseryData }> = ({ data }) => {
   // Birden fazla karakter varsa: o anki zamanı kapsayan karakteri göster,
   // yoksa en yakın gelecek/geçmiş karakteri, o da yoksa varsayılan sprite.
   let activeSprite = data.characterSprite;
+  let activeScale = 1;
   if (data.cast && data.cast.length > 0) {
     const current = data.cast.find((c) => t >= c.start && t <= c.end);
-    if (current) {
-      activeSprite = current.sprite;
-    } else {
-      const next = data.cast.find((c) => t < c.start);
-      activeSprite = (next ?? data.cast[data.cast.length - 1]).sprite;
-    }
+    const chosen = current ?? data.cast.find((c) => t < c.start) ?? data.cast[data.cast.length - 1];
+    activeSprite = chosen.sprite;
+    activeScale = chosen.scale ?? 1;
   }
 
   return (
@@ -132,7 +130,7 @@ export const NurseryMusic: React.FC<{ data: NurseryData }> = ({ data }) => {
           }} />
           <div style={{
             position: "absolute", left: "50%", top: "34%",
-            transform: `translate(-50%,-50%) translate(${sway}px,${bob}px) scale(${scalePulse})`,
+            transform: `translate(-50%,-50%) translate(${sway}px,${bob}px) scale(${scalePulse * activeScale})`,
             width: 460, height: 460,
             filter: `drop-shadow(0 0 ${40 * glowPulse}px rgba(255,220,90,${glowPulse}))`,
           }}>
