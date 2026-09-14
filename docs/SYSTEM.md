@@ -214,6 +214,10 @@ AKTİF HAT bu bölümdür.
   kanal olacak" — ayrı bir Türkçe kanal açılmadı, bilinçli tercih). Türkçe
   içerik için geleneksel ninniler (Dandini Dandini, Uyusun da Büyüsün gibi)
   kullanılabilir — halk malı, telif sorunu yok, zaten sevilen melodiler.
+- **Türkçe marka adı: "Kalem Ailesi"** (Osman 2026-09-13 onayladı — "Pen
+  Family"nin birebir çevirisi, marka tanınırlığını korur). Türkçe video
+  başlıkları/açıklamaları "Kalem Ailesi" adını kullanır; karakter isimleri
+  (Oz, Mas, Bas, Saf, Sem, Mira) DİLDEN BAĞIMSIZ aynı kalır, çevrilmez.
 
 ### Yöntem bölüşümü (maliyet sürdürülebilirliği için)
 - **Sinematik film → Seedance** (~$28-55, yürüme/aksiyon/sinematik gerek).
