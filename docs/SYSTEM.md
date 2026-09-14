@@ -193,24 +193,66 @@ senaryolaştırılır. Banka tükendikçe yenileri eklenir.
 
 ---
 
-## 4b. NURSERY MÜZİK HATTI (3 günde bir — Osman direktifi 2026-07-07)
+## 4b. NURSERY MÜZİK HATTI — ARTIK ANA HAT (Osman 2026-09-12/13 pivotu)
 
-Sinematik filmlerin ARASINA, **her 3 günde bir** nursery rhyme / çocuk şarkısı
-videosu. Evergreen, sonsuz tekrar izlenir, algoritma sever (Cocomelon modeli).
+⚠️ **BÜYÜK STRATEJİ DEĞİŞİKLİĞİ (2026-09-12):** Osman: "sistemi degistirelim
+sadece sarki cocuk sarkilari bebek sarkilari yapalim." Gerekçe: haftalık
+sinematik bölüm formatı yeterince izlenmiyordu ("izlenmiyor"); bebek/nursery
+şarkısı formatı (Cocomelon modeli) hedef yaş grubunda çok daha yüksek tekrar-
+izlenme getiriyor. **Haftalık sinematik bölüm üretimi DURDURULDU** — Osman
+ayrıca talimat vermedikçe yeni bölüm (Ep11+) başlatılmaz. §1-3 (bölüm
+üretim disiplini) bölüm üretimi yeniden başlarsa hâlâ geçerli, ama şu an
+AKTİF HAT bu bölümdür.
+
+### Yayın sıklığı ve format (2026-09-13 — GÜNCEL, öncekini geçersiz kılar)
+- **Her 4 günde bir** yeni nursery videosu (eskiden 3 günde birdi).
+- **Uzun video 3-4 DAKİKA olabilir** (eskiden 1.5-3 dk) — Osman: "uzun olna
+  3-4 dakika olabilir... harika nursery sarkilar istiyorum."
+- Uzun videodan **short'lar da kesilir** (chapter/highlight mantığının
+  nursery karşılığı) — aynı gün-başına-bir-parça kuralı (§1) burada da geçerli.
+- **Dil: HEM İngilizce HEM Türkçe, AYNI KANALDA** (Osman 2026-09-13: "ayni
+  kanal olacak" — ayrı bir Türkçe kanal açılmadı, bilinçli tercih). Türkçe
+  içerik için geleneksel ninniler (Dandini Dandini, Uyusun da Büyüsün gibi)
+  kullanılabilir — halk malı, telif sorunu yok, zaten sevilen melodiler.
 
 ### Yöntem bölüşümü (maliyet sürdürülebilirliği için)
-- **Sinematik film → Seedance** (~$28, yürüme/aksiyon/sinematik gerek).
+- **Sinematik film → Seedance** (~$28-55, yürüme/aksiyon/sinematik gerek).
 - **Nursery → KOD-KUKLA (Remotion), BEDAVA.** Şarkı+dans tek ortamda geçer,
   karakter yürümesine gerek yok → kod-kuklanın zaafı burada önemsiz, üstelik
-  %100 tutarlı + sıfır maliyet. 3 günde bir sıklık ancak böyle sürdürülür.
+  %100 tutarlı + sıfır video-üretim maliyeti (tek maliyet: şarkı sesi).
 
-### Şarkı sesi (KRİTİK — TTS şarkı söyleyemez)
-- **Suno / Udio** gibi AI müzik aracıyla söylenmiş vokal üretilir:
-  ya klasik (Twinkle Twinkle, Wheels on the Bus, Old MacDonald, ABC, Baby
-  Shark tarzı) ya da "Pen Family" özgün şarkıları.
+### Şarkı sesi — SUNO (ücretli), KALİTE ÖNCELİKLİ (2026-09-13 kesinleşti)
+- Osman: "hangisi iyi kaliteli olursa... ucretli olani" — **Suno tercih
+  edilir**, fal DiffRhythm sadece ucuz/hızlı prototip testi için kullanılır.
+  DiffRhythm resmi olarak Türkçe DESTEKLEMİYOR (İngilizce/Mandarin/İspanyolca/
+  Korece dokümante edilmiş) — Türkçe ninniler için zaten Suno ZORUNLU.
+- Akış: ben sözleri yazarım (İngilizce ya da Türkçe ninni sözleri), Osman
+  Suno'da kendi hesabıyla üretir, bana sesi verir → Remotion'da montaj.
 - Vokal + enstrüman track → Remotion'da karakterler ağız/dans senkronu +
   ekranda zıplayan karaoke şarkı sözleri.
-- ⚠️ Osman'dan gereken: Suno hesabı/anahtarı (ya da onaylı vokal kaynağı).
+
+### Karakterler — ESKİ (orijinal) tasarım kullanılıyor (2026-09-13 kararı)
+- Osman önce basitleştirilmiş "bebek modu" tasarımlar denedi (aksesuarsız,
+  kocaman gözlü, sade), sonra "eski karekterleri kullan... onlar uzerinde
+  calis" dedi — orijinal Pen Family tasarımlarına (gözlük, kravat, güneş
+  gözlüğü vb. aksesuarlarıyla) geri dönüldü.
+- ⚠️ TEKNİK NOT: orijinal sprite'lar (`characters/sprites/{isim}_neutral.png`)
+  OPAK BEYAZ arka planlı (Seedance referansı için böyle üretilmişti) —
+  NurseryMusic şeffaflık beklediği için doğrudan kullanılınca beyaz kutu
+  görünüyor. `characters/sprites/nursery/{isim}_{emotion}_transparent.png`
+  altında rembg ile şeffaflaştırılmış kopyalar var, YENİ nursery içeriği hep
+  BUNLARI kullanmalı, orijinalleri değil.
+- ⚠️ EMOTION SEÇİMİ ÖNEMLİ: bazı karakterlerin "neutral" ifadesi kapalı/yarı
+  kapalı gözlü (Mira: "sleepy peaceful eyes", Bas: "bored half-lidded eyes")
+  — bebek dikkatini çekmek için AÇIK göz şart, bu ikisi için "happy" ifadesi
+  kullan (mira_happy, bas_happy → transparent kopyaları). Oz/Mas/Saf/Sem'in
+  neutral'ı zaten açık gözlü, onlar değişmedi.
+- NurseryMusic.tsx artık `cast` alanı destekliyor (2026-09-12 eklendi):
+  `{sprite, start, end, scale}` dizisi — şarkı boyunca birden fazla karakter
+  arasında zamana göre geçiş yapar, her birinin `characters.yaml`'daki
+  `scale` değeriyle (oz 1.05 → mira 0.70) doğru boy hiyerarşisini korur.
+  Tek karakterli şarkılar (ör. sadece Twinkle) hâlâ eski `characterSprite`
+  alanını kullanabilir, `cast` opsiyoneldir.
 
 ### Nursery görseli — YALNIZ yıldız değil, AİLE olsun
 - Sadece Twinkle sprite'ı = cansız, Osman beğenmedi (2026-07-07).
@@ -225,10 +267,11 @@ Yeni bir nursery ya da özel short ÖNCE Osman'a gösterilir, onayıyla yayınla
 Sadece zaten onaylı bölümlerin kuyruğa dizili chapter/highlight'ları otomatik
 gider. (star-only nursery onay alınmadan gidip beğenilmedi — bir daha olmasın.)
 
-### Nursery yapısı
-- 1.5–3 dk şarkı. Dikey (9:16) doğrudan üretilir (kırpma yok).
+### Nursery yapısı (2026-09-13 güncellendi)
+- **3-4 dakika** şarkı (eskiden 1.5-3 dk). Dikey (9:16) doğrudan üretilir (kırpma yok).
 - Nakarat tekrarlı, sözler ekranda (öğretici + tekrar izleme).
-- Kısa 20-30s "en cıvıl" bölümü short olarak da kesilir (FB/YT/IG).
+- Kısa 20-30s "en cıvıl" bölüm(ler)i short olarak da kesilir (TikTok/FB/YT/IG)
+  — 4 günlük döngüye §1'deki "günde 1 short" kuralıyla yayılır.
 - İmza karakterler şarkı söyler → tanınırlık artar.
 
 ### MÜZİK KURALI (Osman 2026-07-09): GERÇEK müzik, cılız AI vokal değil
