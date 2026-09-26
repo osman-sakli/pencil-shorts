@@ -289,10 +289,23 @@ gider. (star-only nursery onay alınmadan gidip beğenilmedi — bir daha olmas�
   - Karaoke sözleri her zaman DOĞRU yazılı sözlerden (transkript değil, bozuk olur).
 
 ### Nursery şarkı bankası (başlangıç)
-Twinkle Twinkle (Twinkle karakteriyle birebir!), Wheels on the Bus (aile
-gezisi), Old MacDonald (Biscuit + hayvanlar), ABC Song (Saf okulda), Rain
-Rain Go Away (yağmurlu gün), Clean Up Song, Bath Song, Colors Song, Numbers
-Song, If You're Happy (aile).
+Twinkle Twinkle (Twinkle karakteriyle birebir! — 2026-07'de ÜRETİLDİ, bir
+daha yapma), Wheels on the Bus (aile gezisi), Old MacDonald (Biscuit +
+hayvanlar), ABC Song (Saf okulda), Rain Rain Go Away (yağmurlu gün), Clean
+Up Song, Bath Song, Colors Song (2026-09'da test edildi), Numbers Song, If
+You're Happy (aile).
+
+### ⚠️ STRATEJİ (Osman 2026-09-25): Türkçe şarkıları İngilizceye uyarla — "fenomen olur mu?"
+Sadece Batı klasiklerini (Twinkle, Wheels on the Bus) kullanmak yerine,
+Türkiye'de sevilen ama İngilizce dünyada HİÇ bilinmeyen çocuk şarkılarını
+İngilizceye uyarlamak — birebir çeviri değil, ruhunu koruyan yeniden yazım.
+Böylece İngilizce izleyici için tamamen ORİJİNAL/rakipsiz içerik çıkıyor
+(her kanalın yaptığı Twinkle #47823 değil). İlk örnek: "Küçük Kurbağa" →
+"Little Frog" (examples/songs/little_frog.txt) — zıplama/vırak gibi
+tekrarlanabilir aksiyonlar korundu (Baby Shark'ı viral yapan mekanik aynısı).
+Aday Türkçe şarkılar (henüz uyarlanmadı): Minik Serçe, Elma Şekeri, Bak
+Postacı Geliyor, Papatyalar. Ali Baba'nın Bir Çiftliği Var → Old MacDonald'ın
+zaten birebir Türkçe karşılığı, bu YENİLİK sağlamaz, atla.
 
 ---
 
