@@ -79,6 +79,7 @@ CHAR_DESC = {
     "rolo":    "Rolo the wise ladybug (glossy red shell with black spots, tiny round gold-wire glasses, warm kind eyes, thin antennae with round tips, six tiny legs — an animal, NO pen tip, very small)",
     "ember":   "Ember the shy firefly (small dark-teal round body, two translucent iridescent wings, big worried sparkly eyes, tiny antennae with round tips, a warm glowing amber-gold lantern-shaped belly that glows brighter when happy and dimmer when sad — an animal, NO pen tip, tiny)",
     "inkling": "Inkling the ancient ink spirit (smooth glowing body made of swirling iridescent liquid ink in shifting deep blue-purple-teal colors, semi-translucent glowing edges, big warm luminous amber eyes, small flowing tendril arms and legs that taper like ink droplets, gentle radiant glow — a magical spirit, NOT a pencil, no pen tip, no human features)",
+    "ribbit":  "Ribbit the cheerful pond frog (bright glossy grass-green round chubby body, cream-green belly patch, tiny yellow spots on the back, huge round friendly glossy eyes, short stubby webbed arms and legs, big happy smile — a real animal frog, NO pen tip, no human features)",
 }
 
 # Her karaktere sabit seed → aynı karakter aynı çekirdekten üretilir (kayma azalır)

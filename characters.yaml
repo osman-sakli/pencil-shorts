@@ -81,6 +81,17 @@ characters:
     color: "#ffcc4d"
     scale: 0.70
 
+  ribbit:
+    name: "Ribbit"
+    role: "Pond friend (frog)"
+    persona: "A cheerful bright-green frog who lives at the pond near the Pen Family's house. Playful, bouncy, loves to hop and sing. Says 'Ribbit ribbit!' / 'Hop with me!' / 'Come on in, the pond's great!' Fearless and silly, never sad for long. Not a pencil — a magical little pond spirit/pet."
+    voice: "af_sky"
+    voice_edge: "en-US-AnaNeural"
+    voice_rate: "+10%"
+    voice_pitch: "+20Hz"
+    color: "#3FAE4A"
+    scale: 0.75
+
   eli:
     name: "Eli"
     role: "Neighbor friend"

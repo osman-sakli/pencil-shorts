@@ -1,0 +1,83 @@
+{
+  "title": "Little Frog! 🐸💚",
+  "background": "pond_morning_arrival",
+  "music": "happy",
+  "description": "Mira and Sem meet Ribbit the frog at the garden pond — and can't stop hopping along to his song! 🐸💚 A sunny, splashy sing-along adventure.",
+  "hashtags": ["kids", "cartoon", "nursery", "song", "penfamily", "frog"],
+  "environments": {
+    "pond_morning_arrival": "a sunny garden pond in the morning, lily pads floating on sparkling water, tall green reeds along the bank, warm golden morning light, dragonflies glinting in the air, a small wooden footbridge — cheerful and inviting",
+    "pond_chorus_hop": "the same garden pond a moment later, mid-splash: rippling water circles, little droplets caught sparkling in the sunlight, lily pads bobbing, bright cheerful energy, warm morning light",
+    "lily_pad_wonder": "a calm close corner of the pond, a single large lily pad glowing softly in dappled sunlight, a few iridescent dragonflies drifting slowly past, gentle ripples, peaceful and magical",
+    "pond_afternoon_play": "the garden pond in bright early-afternoon sunlight, more playful splashes, little rainbow glints in the spray, reeds swaying, joyful busy energy",
+    "pond_golden_dance": "the garden pond bathed in warm golden-hour light, long soft shadows, the water glowing amber and pink, magical warm glow over everything, festive dance-party energy",
+    "pond_sunset_finale": "the garden pond at sunset, sky glowing deep orange and pink, the water reflecting the colors like a mirror, fireflies just beginning to twinkle at the edges, warm cozy triumphant mood"
+  },
+  "beats": [
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "pond_morning_arrival",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "happy",
+      "text": "Ribbit ribbit! Come play!",
+      "action": "16 seconds of continuous cheerful motion: baby Mira and little green pen Sem wander up to the sunny garden pond and spot Ribbit the frog happily hopping along the bank and splashing in the shallow water, tiny droplets catching the morning light. Ribbit turns and waves a stubby webbed arm at them with a huge friendly froggy grin, hopping once in greeting. Mira giggles and reaches toward the water, Sem's eyes go wide with delighted chaos-energy excitement. Camera: one continuous slow push-in from the footbridge toward the pond's edge as the three notice each other, never cutting.",
+      "model": "v25",
+      "duration": 16
+    },
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "pond_chorus_hop",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "happy",
+      "text": "Jump so high, ribbit!",
+      "action": "12 seconds of continuous joyful bouncing motion: Ribbit springs happily up and down along the lily pads, croaking joyfully with each bounce, little rings of water rippling outward and droplets sparkling in the sun with every splash-landing. Baby Mira claps her tiny hands in delight watching, little green pen Sem tries to copy the hop with his own chaotic bouncy jump right at the pond's edge, wobbling happily. Camera: one continuous bouncy tracking shot following Ribbit's jumps and swinging over to Sem's copycat hop, energetic and rhythmic, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "lily_pad_wonder",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "calm",
+      "text": "Look at the dragonflies!",
+      "action": "10 seconds of continuous gentle wonder motion: Ribbit settles calmly onto a large glowing lily pad, big round eyes blinking slowly and peacefully as a few iridescent dragonflies drift past catching the dappled sunlight. Baby Mira and little green pen Sem lean in close together at the pond's edge, both utterly still and wide-eyed with quiet wonder, watching the dragonflies float by. Camera: one continuous slow tracking shot drifting alongside the dragonflies from Ribbit's lily pad over to Mira and Sem's amazed faces, calm and magical, never cutting.",
+      "model": "v25",
+      "duration": 10
+    },
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "pond_afternoon_play",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "happy",
+      "text": "You did it, hop hop hop!",
+      "action": "9 seconds of continuous triumphant-playful motion: little green pen Sem finally lands a big successful hop right alongside Ribbit, both bouncing together in perfect goofy rhythm as playful splashes send little rainbow glints of spray into the air, reeds swaying behind them. Ribbit croaks with pure joy at Sem's success, baby Mira bounces excitedly in place clapping. Camera: one continuous energetic tracking shot circling the two hopping side by side through the sparkling spray, never cutting.",
+      "model": "v25",
+      "duration": 9
+    },
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "pond_golden_dance",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "happy",
+      "text": "One, two, three, hop far!",
+      "action": "HERO SHOT, 12 seconds of continuous festive dance motion: bathed in warm golden-hour light, Ribbit, baby Mira, and little green pen Sem all hop together in a joyful synchronized rhythm along the pond's edge, counting together with huge happy grins, the water glowing amber and pink beneath them, warm magical light haloing the whole scene. Camera: one sweeping continuous crane shot circling the three dancing figures as the golden light glows brighter, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "ribbit",
+      "emotion": "happy",
+      "background": "pond_sunset_finale",
+      "cast": ["ribbit", "mira", "sem"],
+      "music": "calm",
+      "text": "Ribbit waves goodbye!",
+      "action": "SIGNATURE FINALE, 12 seconds of continuous warm motion: the garden pond glows deep orange and pink at sunset, the water mirroring the colors, tiny fireflies just beginning to twinkle at the edges. Ribbit sits happily between baby Mira and little green pen Sem at the pond's edge, all three waving warmly, Ribbit giving one last happy croak-wave, Mira giggling, Sem beaming with pride. Camera: one slow continuous crane shot rising up and away from the cozy trio, the sunset glow filling the frame, never cutting.",
+      "model": "v25",
+      "duration": 12
+    }
+  ]
+}
