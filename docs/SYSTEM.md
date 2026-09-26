@@ -210,14 +210,22 @@ AKTİF HAT bu bölümdür.
   3-4 dakika olabilir... harika nursery sarkilar istiyorum."
 - Uzun videodan **short'lar da kesilir** (chapter/highlight mantığının
   nursery karşılığı) — aynı gün-başına-bir-parça kuralı (§1) burada da geçerli.
-- **Dil: HEM İngilizce HEM Türkçe, AYNI KANALDA** (Osman 2026-09-13: "ayni
-  kanal olacak" — ayrı bir Türkçe kanal açılmadı, bilinçli tercih). Türkçe
-  içerik için geleneksel ninniler (Dandini Dandini, Uyusun da Büyüsün gibi)
-  kullanılabilir — halk malı, telif sorunu yok, zaten sevilen melodiler.
-- **Türkçe marka adı: "Kalem Ailesi"** (Osman 2026-09-13 onayladı — "Pen
-  Family"nin birebir çevirisi, marka tanınırlığını korur). Türkçe video
-  başlıkları/açıklamaları "Kalem Ailesi" adını kullanır; karakter isimleri
-  (Oz, Mas, Bas, Saf, Sem, Mira) DİLDEN BAĞIMSIZ aynı kalır, çevrilmez.
+- ⚠️ **DÜZELTME (Osman 2026-09-26): YAYINLANAN HER ŞEY İNGİLİZCE OLACAK.**
+  "kalem ailesi yazmissin turkce bu hersey ingilzce olascadi. ninileri
+  turkceden ingilzceye cevirecegiz amacimiz bu ama turkce yazmana gerek
+  yok." Yani: geleneksel Türkçe ninniler/çocuk şarkıları (Dandini Dandini,
+  Küçük Kurbağa gibi) sadece İLHAM KAYNAĞI — sözleri İngilizceye uyarlanır
+  (bkz. yukarıdaki "Türkçe şarkıları İngilizceye uyarla" stratejisi),
+  YAYINLANAN video/başlık/açıklama HER ZAMAN İngilizce. Türkçe dilinde
+  yayınlanmış bir video YOK ve planlanmıyor.
+- **"Kalem Ailesi" marka adı KULLANILMAYACAK** — bu, "aynı kanalda hem
+  İngilizce hem Türkçe içerik olacak" varsayımıyla 2026-09-13'te onaylanmıştı
+  ama o varsayım 2026-09-26'da geçersiz kılındı (yukarıya bak). Video
+  başlıklarında/açıklamalarında SADECE "Pen Family" kullan, "Kalem Ailesi"
+  YAZMA. (Not: "Little Frog" videosunun ilk yayınında yanlışlıkla başlığa
+  "Kalem Ailesi" eklendi — upload-post.com API'si yayınlanmış başlığı
+  değiştiremiyor, Osman isterse her platformun kendi uygulamasından elle
+  düzeltebilir, bu ondan sonraki HİÇBİR videoda tekrarlanmayacak bir hata.)
 
 ### Yöntem bölüşümü (maliyet sürdürülebilirliği için)
 - **Sinematik film → Seedance** (~$28-55, yürüme/aksiyon/sinematik gerek).
