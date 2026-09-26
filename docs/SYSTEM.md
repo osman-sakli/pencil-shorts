@@ -199,10 +199,10 @@ senaryolaştırılır. Banka tükendikçe yenileri eklenir.
 sadece sarki cocuk sarkilari bebek sarkilari yapalim." Gerekçe: haftalık
 sinematik bölüm formatı yeterince izlenmiyordu ("izlenmiyor"); bebek/nursery
 şarkısı formatı (Cocomelon modeli) hedef yaş grubunda çok daha yüksek tekrar-
-izlenme getiriyor. **Haftalık sinematik bölüm üretimi DURDURULDU** — Osman
-ayrıca talimat vermedikçe yeni bölüm (Ep11+) başlatılmaz. §1-3 (bölüm
-üretim disiplini) bölüm üretimi yeniden başlarsa hâlâ geçerli, ama şu an
-AKTİF HAT bu bölümdür.
+izlenme getiriyor. Haftalık sinematik bölüm üretimi DURDURULMUŞTU — ama
+2026-09-27'de Osman kısa formatla YENİDEN BAŞLATTI, bkz. §4d aşağıda.
+§1-3'teki (eski 3-4dk / 3-chapter format, "5 günde bir"/"Cuma" kuralı)
+ARTIK GEÇERLİ DEĞİL — §4d'deki yeni haftalık+1:30dk kuralı bunun yerine geçti.
 
 ### Yayın sıklığı ve format (2026-09-13 — GÜNCEL, öncekini geçersiz kılar)
 - **Her 4 günde bir** yeni nursery videosu (eskiden 3 günde birdi).
@@ -333,6 +333,39 @@ sinematik** açılış ve kapanış jingle'ı.
   İncil'ine birebir uyar (kalem-ucu ayak dahil).
 - Dosyalar: out/jingle_intro_15s.mp4, out/jingle_intro_5s.mp4,
   out/jingle_outro_15s.mp4, out/jingle_outro_5s.mp4 (üretilince).
+
+## 4d. HAFTALIK ÇİFT HAT: 1 ninni + 1 kısa çizgi film, İKİSİ DE İKİ FORMATTA (Osman 2026-09-27)
+
+⚠️ **KURAL:** Osman: "hafta da bir nini yayinlayalim hafta da bir kisa cizgi
+film 1.30 dakikalik yeter... aslinda ikiside hem yatay hem de dik
+olmamazmi." Sinematik bölümler (eski 3-4dk/3-chapter format, §1-3) YERİNE
+bu iki hat geçti:
+
+1. **Haftada 1 ninni** (İngilizceye uyarlanmış — bkz. §4b'deki "Türkçe
+   şarkıları İngilizceye uyarla" stratejisi ve "her şey İngilizce" kuralı).
+2. **Haftada 1 kısa çizgi film — SADECE 1:30 dakika** (eski 3-4 dakikalık
+   format ARTIK YOK — çok daha ucuz/hafif: ~6-9 beat, chapter'lara bölünmez,
+   tek parça olarak yayınlanır).
+
+### İKİ FORMAT KURALI — Seedance'e SADECE BİR KEZ öde
+Her iki hat da (ninni + kısa film) hem **yatay (16:9, YouTube normal video
+slotu)** hem **dikey (9:16, Shorts/TikTok/IG Reels/FB Reels)** olarak
+yayınlanır — AMA Seedance'i iki kez ÇAĞIRMA:
+1. Videoyu SADECE 16:9 (yatay) üret — Seedance native olarak bu formatta
+   üretir, bu MASTER'dır.
+2. Dikey versiyonu bu masterdan **blurfill** tekniğiyle ÜCRETSİZ çıkar
+   (`fitMode: "blurfill"` — CartoonOverlay'de chapter/highlight kesimi için
+   zaten kullanılan aynı yöntem: üstte/altta bulanık+kararmış dolgu,
+   ortada tam 16:9 görüntü net). Remotion render'ı bedava, ikinci Seedance
+   ödemesi YOK.
+3. Kısa filmde chapter yok ama bu blurfill mantığı chapter'lardan bağımsız
+   çalışır — `build_cartoon_overlay.py` + `CartoonOverlay`'i `width:1080,
+   height:1920, fitMode:"blurfill"` ile tek parça üzerinde çalıştırmak yeterli.
+4. Nursery şarkıları için (NurseryMusic.tsx tabanlı, kod-kukla format)
+   aynı mantık: `theme`/`width`/`height` parametreleriyle 16:9 render al,
+   gerekirse blurfill benzeri bir dolgu ekle — ama eğer şarkı GERÇEK
+   Seedance sahnesiyle yapılıyorsa (bkz. "Little Frog" örneği, §4b) o zaman
+   zaten CartoonOverlay'deki blurfill yöntemi aynen kullanılabilir.
 
 ## 5. ÖZET — DEĞİŞMEZ KURALLAR
 1. 5 günde bir 4:00-4:20 dk sinematik film (4 × 60-65s chapter).
