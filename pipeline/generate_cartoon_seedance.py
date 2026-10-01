@@ -300,11 +300,19 @@ def render_beat(beat_idx: int, beat: dict, resolution: str,
         # Konuşan karaktere sabit seed → aynı karakter tutarlı üretilir
         "seed": CHAR_SEED.get(beat["character"], 1234),
     }
-    # Sahne/stil sürekliliği: önceki klip aynı ortamdaysa referans ver
+    # Sahne/stil sürekliliği: beat.continuity==True ise (ya da hiç belirtilmemişse
+    # aynı background ile) önceki klip referans verilir — Osman (2026-10-01):
+    # "beat gecisleri cok kotu... onceki sahnenin devamindan alsin" — beat'ler
+    # arası kesme sert olmasın, @Video1'in devamı gibi akmalı. "Aynı ortam"
+    # ZORUNLU DEĞİL artık (sahne doğal olarak evrilebilir, ör. aynı göletin
+    # farklı anları) — asıl istenen karakter/stil/kamera tutarlılığı.
     if prev_clip_url:
         args["video_urls"] = [prev_clip_url]
-        args["prompt"] += (" Continue in exactly the same environment, art "
-                           "style and character designs as @Video1.")
+        args["prompt"] += (" This shot continues directly from @Video1 — same "
+                           "characters, consistent art style, matching camera "
+                           "energy, and a smooth natural continuation of the "
+                           "action; the setting may evolve naturally within the "
+                           "same continuous scene rather than resetting.")
 
     print(f"  beat {beat_idx} [{beat['character']}] üretiliyor ({model})…")
     try:
@@ -586,7 +594,17 @@ def main() -> None:
             # Onarım modu: en güçlü model (v25), video referansı yok (kirlilik yayılmasın)
             beat = {**beat, "model": "v25"}
             prev_url, prev_bg = None, None
-        same_scene_url = prev_url if beat.get("background") == prev_bg else None
+        # Süreklilik: beat'te "continuity" AÇIKÇA belirtilmişse o karar geçerli
+        # (True → zorla bağla, False → zorla kes); hiç belirtilmemişse eski
+        # davranışa (background ismi eşleşmesi) düş — Osman (2026-10-01):
+        # "beat gecisleri cok kotu... onceki sahnenin devamindan alsin".
+        # Varsayılan olarak background isimleri FARKLI olsa bile (sahne aynı
+        # yerde doğal olarak evriliyorsa) script "continuity": true yazarak
+        # bunu zorlayabilir.
+        if "continuity" in beat:
+            same_scene_url = prev_url if beat["continuity"] else None
+        else:
+            same_scene_url = prev_url if beat.get("background") == prev_bg else None
         env_overrides = {**ENVIRONMENTS, **script.get("environments", {})}
         try:
             res = render_beat(i, beat, args.resolution, same_scene_url,
