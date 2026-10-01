@@ -381,6 +381,37 @@ yayinla hergun. veya cizgi filmi tiktok da uzun olabilir." Yani:
   kesip GÜNLÜK olarak Instagram'a yayılabilir (haftalık ana çıkışın dışında,
   o haftanın malzemesini günlere bölerek) — §1'deki "günde 1 short" kuralı
   burada "günde en az 1 Instagram klibi" olarak uygulanabilir.
+- **Kısa klip dağıtımı netleşti (2026-10-01):** TikTok ve YouTube (uzun
+  slot) TAM videoyu alır (TikTok dikey, YouTube yatay). Instagram+Facebook+
+  YouTube Shorts ise ~15sn'lik kısa klip(ler) alır — tek bölümden birden
+  fazla (4-5) farklı an kesilip GÜNLÜK yayılabilir (queue_highlights.py
+  `--platforms instagram,facebook,youtube` ile, TikTok hariç tutulur çünkü
+  TikTok zaten tam videoyu aldı). `queue_highlights.py`'nin varsayılan
+  başlangıç tarihi "yarın"dır — Osman "bugünden itibaren" derse queue.json'u
+  S3'ten çekip `not_before` tarihlerini elle bugüne kaydır (örnek kod: Ep10
+  bölümünde kullanılan aynı patern).
+
+### ⚠️ ÜRETİM KALİTESİ (Osman 2026-10-01): beat geçişleri + eksik karakter
+"beat gecisleri cok kotu... onceki sahnenin devamindan alsin... uzun sahne
+kullanabilirsin 30 saniyelik üretimlerden" + "niye mira yok":
+1. **Süreklilik artık `background` isim eşleşmesine bağlı DEĞİL.** Script'te
+   bir beat'e `"continuity": true` yazarsan, önceki beat'in background ismi
+   farklı olsa bile (sahne doğal evriliyorsa — ör. aynı göletin farklı
+   anları) önceki klip referans alınır. Sahne GERÇEKTEN farklı bir yere/ana
+   kesiyorsa (portal geçişi, eve dönüş gibi) `"continuity": false` yaz ya da
+   hiç yazma — zorla bağlama. **Script yazarken HER beat için bilinçli karar
+   ver**, varsayılana (background ismi eşleşmesi) güvenme — genelde isimler
+   zaten farklı yazılıyor (sahneyi betimlemek için), bu yüzden eskiden
+   hiçbir zaman tetiklenmiyordu.
+2. **Daha az, daha uzun beat tercih et** — v25 tek çekimde 30sn'ye kadar
+   destekliyor. Bir sahneyi 2-3 kısa beat'e bölmek yerine (geçiş riski) TEK
+   uzun beat'te anlatmayı dene, özellikle aynı mekânda geçen anlar için.
+3. **Karakter kadrosunu kontrol et — Mira unutulmasın.** "Aile" sahnelerinde
+   varsayılan olarak Oz/Mas/Bas/Saf/Sem kullanıp Mira'yı atlamak kolay oluyor
+   (özellikle onunla ilgili emotion-sprite content-policy sorunları yaşandığı
+   için bilinçsizce kaçınılmış olabilir — bkz. §4b'deki fal.ai filtre notları).
+   Script'i yazdıktan sonra cast listesini gözden geçir: Mira'nın dışarıda
+   bırakılması bilinçli bir hikaye kararı mı, yoksa alışkanlıktan mı?
 
 ## 5. ÖZET — DEĞİŞMEZ KURALLAR
 1. 5 günde bir 4:00-4:20 dk sinematik film (4 × 60-65s chapter).
