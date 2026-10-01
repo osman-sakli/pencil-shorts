@@ -1,0 +1,90 @@
+{
+  "title": "Dad's Stand-Up Disaster! 🎤😂",
+  "background": "backyard_stage_night",
+  "music": "happy",
+  "description": "Oz tries stand-up comedy at the backyard talent show... and EVERY joke gets hijacked. 🎤😂 Can the family save his set? A hilarious, heartwarming comedy-song finale.",
+  "hashtags": ["kids", "cartoon", "funny", "comedy", "penfamily", "talentshow", "standup"],
+  "environments": {
+    "backyard_stage_night": "a cozy backyard talent-show setup at night, a small wooden stage lit by warm string lights zigzagging overhead, a glowing spotlight on a simple microphone stand, folding lawn chairs arranged facing the stage, fairy lights twinkling, a hand-painted 'TALENT NIGHT' banner strung between two trees",
+    "backyard_stage_glow": "the same backyard stage, now bathed in warmer golden-pink glowing light as the mood shifts, string lights pulsing softly in rhythm, sparkle particles drifting through the air, the whole yard feeling magical and festive, spotlight widening to embrace the stage"
+  },
+  "beats": [
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "backyard_stage_night",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "Alright everybody — Dad's doing COMEDY tonight!",
+      "action": "13 seconds of continuous confident-nervous motion: blue dad pen Oz strides up onto the small backyard stage under the warm spotlight, microphone in hand, puffing his chest with big confident dad-energy that doesn't quite hide a nervous gulp. The rest of the family — Mas, Bas, Saf, Sem — sits in folding lawn chairs below, string lights twinkling overhead, watching with anticipation. Camera: one continuous slow push-in from the lawn chairs up onto Oz under the spotlight, building comedic anticipation, never cutting.",
+      "model": "v25",
+      "duration": 13
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "backyard_stage_night",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "BOOM! I'm a dinosaur, RAWR!",
+      "action": "12 seconds of continuous comedic-interrupt motion: the instant blue dad pen Oz opens his mouth to deliver his first joke's setup, green toddler pen Sem leaps up from his lawn chair and bursts into a completely unrelated dinosaur roar right in the middle of the punchline, stomping around gleefully. The rest of the family dissolves into laughter — not at Oz's joke, but at Sem's chaotic interruption — while Oz freezes mid-sentence with a deflated, bewildered expression. Camera: one continuous whip-pan from Oz's frozen face down to Sem's gleeful dinosaur chaos and back to the laughing crowd, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "backyard_stage_night",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "Wait... why would the chicken even WANT to?",
+      "action": "12 seconds of continuous overanalyzing-comedy motion: blue dad pen Oz tries a second joke, launching into a classic setup — but purple pen girl Saf's eyes go huge with genuine curious confusion and she blurts out an earnest, overanalytical question that completely derails the punchline's logic. The family bursts out laughing again at HER sincere confusion instead of Oz's joke, Oz's shoulders sagging further, his confident grin cracking. Camera: one continuous shot holding on Oz's building delivery then snapping to Saf's wide-eyed interruption and the crowd's laughter, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "backyard_stage_night",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "This is SO going on my story.",
+      "action": "12 seconds of continuous sarcastic-comedy motion: blue dad pen Oz attempts a third joke, visibly flop-sweating now — teal teenager pen Bas holds up her phone filming with a gleefully sarcastic grin, loudly narrating her own commentary over his punchline instead of listening, getting a bigger laugh from the crowd than Oz does. Oz's microphone arm drops slightly, his confident posture completely deflated, staring at the crowd in defeated disbelief. Camera: one continuous shot swinging from Bas's phone-narration to Oz's crumbling composure, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "mas",
+      "emotion": "neutral",
+      "background": "backyard_stage_night",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "calm",
+      "text": "Okay. My turn to save this.",
+      "action": "11 seconds of continuous determined-warm motion: pink mom pen Mas rises calmly from her lawn chair with a knowing, composed smile, walking purposefully up toward the stage as blue dad pen Oz braces for it to get even worse, flinching. Instead, Mas reaches the stage and begins clapping a simple warm rhythm, looking out at the rest of the family with an inviting gesture, the string lights overhead beginning to pulse gently in time. Camera: one continuous tracking shot following Mas's calm walk to the stage and her rhythmic clap beginning, building anticipation, never cutting.",
+      "model": "v25",
+      "duration": 11
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "backyard_stage_glow",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "He tried his best, that's all that counts!",
+      "action": "SIGNATURE SONG FINALE, 18 seconds of continuous joyful musical motion: the whole family — Mas, Bas, Saf, Sem — leaps up and gathers around blue dad pen Oz on the stage, the backyard glowing warm golden-pink, string lights pulsing brightly in rhythm, sparkle particles drifting through the air. They all burst into a bouncy, joyful group chant together, clapping and swaying in sync, turning Oz's failed stand-up set into a celebratory sing-along, Oz's defeated expression melting into delighted surprised laughter as he joins in dancing with them. Camera: one sweeping continuous crane shot circling the whole family singing and dancing together under the glowing lights, pure joy throughout, never cutting.",
+      "model": "v25",
+      "duration": 18
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "backyard_stage_glow",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "Knock knock! Who's there? ME AGAIN!",
+      "action": "COMEDIC BUTTON, 10 seconds of continuous funny motion: as the song winds down and the family catches its breath laughing, blue dad pen Oz raises the microphone one more time for a victory joke — and green toddler pen Sem immediately pops up right beside him interrupting again with his own knock-knock joke before Oz can finish, the whole family groaning and laughing at once. Oz throws his head back laughing instead of getting annoyed, pulling Sem into a warm side-hug. Camera: one continuous shot holding on the whole family's final big laugh together under the twinkling lights, ending on a freeze-frame-feeling beat, never cutting.",
+      "model": "v25",
+      "duration": 10
+    }
+  ]
+}

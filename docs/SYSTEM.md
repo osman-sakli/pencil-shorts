@@ -367,6 +367,21 @@ yayınlanır — AMA Seedance'i iki kez ÇAĞIRMA:
    Seedance sahnesiyle yapılıyorsa (bkz. "Little Frog" örneği, §4b) o zaman
    zaten CartoonOverlay'deki blurfill yöntemi aynen kullanılabilir.
 
+### ⚠️ PLATFORM SINIRI (Osman 2026-10-01): Instagram'a 20 saniyeden uzun video YOK
+"instagrama 20sn dan fazla video gondermiyoruz. gerekirse sarkiyi bol bol
+yayinla hergun. veya cizgi filmi tiktok da uzun olabilir." Yani:
+- **TikTok**: uzunluk sorun değil — tam haftalık kısa film (1:30) veya tam
+  şarkı doğrudan gidebilir, kırpmaya gerek yok.
+- **YouTube**: aynı şekilde sorun değil (normal video slotu + ≤3dk ise Shorts).
+- **Facebook**: ayrı bir üst sınır belirtilmedi, mevcut highlight pratiği
+  (20-30sn) zaten uyumlu.
+- **Instagram**: SERT SINIR 20 saniye. Haftalık kısa film/şarkı Instagram'a
+  OLDUĞU GİBİ gitmez — her birinden ≤20sn'lik highlight/klip(ler) kesilip
+  gönderilmeli. İhtiyaç varsa aynı içerikten BİRDEN FAZLA 20sn'lik klip
+  kesip GÜNLÜK olarak Instagram'a yayılabilir (haftalık ana çıkışın dışında,
+  o haftanın malzemesini günlere bölerek) — §1'deki "günde 1 short" kuralı
+  burada "günde en az 1 Instagram klibi" olarak uygulanabilir.
+
 ## 5. ÖZET — DEĞİŞMEZ KURALLAR
 1. 5 günde bir 4:00-4:20 dk sinematik film (4 × 60-65s chapter).
 2. TikTok: günde 1, sabah 06:00, 65s chapter (konu bütünlüğü).

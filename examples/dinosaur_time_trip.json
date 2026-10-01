@@ -1,0 +1,95 @@
+{
+  "title": "We Traveled Back to Dinosaur Time! 🦕⏰",
+  "background": "backyard_fossil_discovery",
+  "music": "adventure",
+  "description": "Sem's silly dinosaur roar accidentally zaps the WHOLE family back to prehistoric times! 🦕⏰ A wild, funny, roaring adventure with new dino friends.",
+  "hashtags": ["kids", "cartoon", "funny", "dinosaur", "penfamily", "adventure", "timetravel"],
+  "environments": {
+    "backyard_fossil_discovery": "a sunny backyard, Sem crouched over an old mossy fossil-rock half-buried near the garden, roaring playfully at it with his toy dinosaur, the rock beginning to pulse with a strange glowing crack of light, the rest of the family nearby",
+    "portal_swirl": "a swirling vortex of glowing prehistoric light and ancient dust, ferns and distant silhouettes of giant trees spinning past, time itself seeming to bend, awe-inspiring and dizzying",
+    "prehistoric_jungle_arrival": "an awe-inspiring Jurassic jungle clearing: colossal ferns and towering cycad trees, mist drifting low across the ground, a distant volcano glowing faintly against the sky, shafts of prehistoric sunlight breaking through the canopy",
+    "dino_meadow_play": "a lush prehistoric meadow dotted with strange flowering plants, a sparkling jungle waterfall cascading in the background, warm golden light, perfect for playful chasing",
+    "dino_roar_approach": "the jungle clearing growing tense: towering ferns swaying violently, the ground trembling with each distant thunderous footstep, birds (well, pterosaurs) scattering from the trees, dramatic shafts of light cutting through dust",
+    "dino_celebration_sunset": "the prehistoric jungle at a glowing orange sunset, the volcano silhouetted dramatically in the distance, warm light washing over the clearing, the portal's glow reappearing softly nearby, triumphant and joyful",
+    "backyard_fossil_return": "the same sunny backyard, moments after the glowing portal fades, the old fossil-rock now sitting still and quiet, everyone sprawled happily on the grass, completely ordinary again except for a few prehistoric leaves still caught in their hair"
+  },
+  "beats": [
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "backyard_fossil_discovery",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "adventure",
+      "text": "RAWR! I'm the biggest dinosaur EVER!",
+      "action": "12 seconds of continuous playful-then-shocking motion: green toddler pen Sem crouches over an old mossy fossil-rock in the backyard, gleefully roaring at it with his toy dinosaur clutched tight, stomping around in delighted chaos-energy play while the rest of the family — Oz, Mas, Bas, Saf — relaxes nearby. On his loudest roar, the fossil-rock suddenly cracks with a pulse of strange glowing prehistoric light, everyone freezing in stunned silence. Camera: one continuous push-in from Sem's playful roaring to the rock's sudden ominous glow, building from silly to shocking, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "oz",
+      "emotion": "surprised",
+      "background": "portal_swirl",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "mystery",
+      "text": "Hold on tight — whatever THAT is!",
+      "action": "12 seconds of continuous dizzying motion: a swirling vortex of glowing prehistoric light erupts from the fossil-rock and sweeps the whole family — Oz, Mas, Bas, Saf, Sem — up into a spinning time-portal, ancient ferns and towering silhouettes blurring past, dust and light spiraling around them. Blue dad pen Oz grabs for the nearest family members with wide alarmed eyes, everyone tumbling together through the swirling light. Camera: one continuous whirling shot spinning alongside the tumbling family through the portal, disorienting and thrilling, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "saf",
+      "emotion": "surprised",
+      "background": "prehistoric_jungle_arrival",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "mystery",
+      "text": "Wait... are those REAL dinosaurs?!",
+      "action": "13 seconds of continuous awe-shock motion: the family tumbles out of the portal and lands together in an awe-inspiring Jurassic jungle clearing, colossal ferns and towering trees all around, a distant volcano glowing faintly, mist drifting low. Purple pen girl Saf scrambles up first, eyes enormous with astonishment as she spots real dinosaur silhouettes moving in the misty distance, the rest of the family rising around her in matching amazement. Camera: one continuous shot rising from the tumbled landing to a sweeping reveal of the full prehistoric jungle, never cutting.",
+      "model": "v25",
+      "duration": 13
+    },
+    {
+      "character": "mas",
+      "emotion": "surprised",
+      "background": "dino_meadow_play",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "Oh! It thinks Sem is its baby!",
+      "action": "12 seconds of continuous joyful-comedic motion: a small, friendly, big-eyed baby dinosaur bounds out of the ferns into the sunlit meadow and nuzzles excitedly against green toddler pen Sem, mistaking his toy dinosaur — and his own roaring — for one of its own kind. Pink mom pen Mas gasps in delighted surprise, hand to her chest, as Sem giggles and roars happily back at the baby dino, the two bounding off playfully together past a sparkling jungle waterfall. Camera: one continuous bouncy tracking shot following the baby dino and Sem's new friendship through the meadow, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "oz",
+      "emotion": "surprised",
+      "background": "dino_roar_approach",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "mystery",
+      "text": "That roar is NOT the baby one!",
+      "action": "12 seconds of continuous tense-comedic motion: a thunderous distant roar shakes the jungle clearing, towering ferns swaying violently and the ground trembling with each approaching footstep, pterosaurs scattering from the trees overhead. Blue dad pen Oz throws his arms out protectively in front of the family, eyes huge with alarm, while the baby dinosaur ducks behind Sem's legs looking just as nervous as everyone else — clearly scared of the same big newcomer, not the cause of it. Camera: one continuous shot holding on the family's braced huddle as the rumbling grows louder, tension building, never cutting.",
+      "model": "v25",
+      "duration": 12
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "dino_celebration_sunset",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "It's just the baby's big sister — SHE'S FRIENDLY!",
+      "action": "SIGNATURE SONG FINALE, 18 seconds of continuous joyful musical motion: the huge newcomer turns out to be the baby dinosaur's gentle big sibling, nuzzling happily instead of attacking, and the whole jungle clearing bursts into warm golden sunset light as the family and their new dinosaur friends break into a joyful group song together, dancing and roaring along in celebratory rhythm, the volcano glowing softly in the distance. Teal teenager pen Bas films it all laughing with delight, the whole family and both dinosaurs swaying together in triumphant unison. Camera: one sweeping continuous crane shot circling the family and dinosaurs celebrating together under the sunset glow, never cutting.",
+      "model": "v25",
+      "duration": 18
+    },
+    {
+      "character": "sem",
+      "emotion": "happy",
+      "background": "backyard_fossil_return",
+      "cast": ["oz", "mas", "bas", "saf", "sem"],
+      "music": "happy",
+      "text": "Can we roar again tomorrow?!",
+      "action": "COMEDIC BUTTON, 10 seconds of continuous warm-funny motion: the glowing portal gently returns the family to the ordinary sunny backyard, everyone sprawled happily on the grass with a few stray prehistoric leaves still caught in their hair, the old fossil-rock sitting quiet and still once more. Green toddler pen Sem pops up instantly, already roaring again with pure joy and hopeful excitement, toy dinosaur held high, the rest of the family collapsing into warm exhausted laughter at his unstoppable enthusiasm. Camera: one continuous shot settling on the family's happy collapsed pile then catching Sem's instant eager pop-up, ending on a warm freeze-frame-feeling laugh, never cutting.",
+      "model": "v25",
+      "duration": 10
+    }
+  ]
+}
