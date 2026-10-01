@@ -381,15 +381,22 @@ yayinla hergun. veya cizgi filmi tiktok da uzun olabilir." Yani:
   kesip GÜNLÜK olarak Instagram'a yayılabilir (haftalık ana çıkışın dışında,
   o haftanın malzemesini günlere bölerek) — §1'deki "günde 1 short" kuralı
   burada "günde en az 1 Instagram klibi" olarak uygulanabilir.
-- **Kısa klip dağıtımı netleşti (2026-10-01):** TikTok ve YouTube (uzun
-  slot) TAM videoyu alır (TikTok dikey, YouTube yatay). Instagram+Facebook+
-  YouTube Shorts ise ~15sn'lik kısa klip(ler) alır — tek bölümden birden
-  fazla (4-5) farklı an kesilip GÜNLÜK yayılabilir (queue_highlights.py
-  `--platforms instagram,facebook,youtube` ile, TikTok hariç tutulur çünkü
-  TikTok zaten tam videoyu aldı). `queue_highlights.py`'nin varsayılan
-  başlangıç tarihi "yarın"dır — Osman "bugünden itibaren" derse queue.json'u
-  S3'ten çekip `not_before` tarihlerini elle bugüne kaydır (örnek kod: Ep10
-  bölümünde kullanılan aynı patern).
+- **Kısa klip dağıtımı netleşti (2026-10-01, TikTok eklendi/düzeltildi):**
+  YouTube (uzun slot) TAM videoyu alır (yatay). Instagram+Facebook+YouTube
+  Shorts+**TikTok** (dördü de) ~15sn'lik kısa klip(ler) alır — tek bölümden
+  birden fazla (4-5) farklı an kesilip GÜNLÜK yayılabilir
+  (`queue_highlights.py --platforms instagram,facebook,youtube,tiktok`).
+  Osman ilk başta "TikTok'a tam video, kısa klip gitmesin" dedi, sonra
+  fikrini değiştirdi: "tiktoka a kisalari yukleyelim" + "olursa da ikiside
+  kalsin" — yani TikTok'a HEM tam video (haftalık, bir kere) HEM günlük kısa
+  klipler birlikte gidebilir, biri diğerini dışlamaz, ikisi de kalır.
+  `queue_highlights.py`'nin varsayılan başlangıç tarihi "yarın"dır — Osman
+  "bugünden itibaren" derse queue.json'u S3'ten çekip `not_before`
+  tarihlerini elle bugüne kaydır (örnek kod: Ep10 bölümünde kullanılan aynı
+  patern). Zaten kuyruğa alınmış ama henüz TikTok içermeyen kayıtlara
+  sonradan TikTok eklemek için: queue.json'u çek, ilgili kayıtların
+  `platforms` listesine `"tiktok"` ekle, geri yükle (JSON'u elle editlemek
+  yeterli, queue_highlights.py'yi tekrar çalıştırmaya gerek yok).
 
 ### ⚠️ ÜRETİM KALİTESİ (Osman 2026-10-01): beat geçişleri + eksik karakter
 "beat gecisleri cok kotu... onceki sahnenin devamindan alsin... uzun sahne
