@@ -1,0 +1,83 @@
+{
+  "title": "Hush Now, Little One 🌙💫",
+  "background": "nursery_moonlight",
+  "music": "calm",
+  "description": "A sleepy bedtime lullaby — the whole Pen Family gathers to sing baby Mira to sleep under the moonlight. 🌙💫 A gentle, cozy goodnight song.",
+  "hashtags": ["kids", "lullaby", "nurseryrhyme", "penfamily", "bedtime", "babysong"],
+  "environments": {
+    "nursery_moonlight": "a cozy warm nursery room at night, a soft rocking chair by a tall window, moonlight and twinkling stars glowing through gauzy curtains, a crib with soft blankets, warm amber lamplight mixing with cool moonlight, plush toys on a shelf, deeply peaceful and tender"
+  },
+  "beats": [
+    {
+      "character": "mas",
+      "emotion": "happy",
+      "background": "nursery_moonlight",
+      "cast": ["mas", "mira"],
+      "music": "calm",
+      "text": "Hush now, little one.",
+      "action": "27 seconds of continuous tender motion: pink mom pen Mas sits gently in a rocking chair by the window, cradling baby Mira close, moonlight and soft twinkling stars glowing through gauzy curtains behind them. Mas hums softly, rocking in a slow gentle rhythm, Mira's big eyes blinking heavier and heavier, tiny hand curled against Mas's chest. Camera: one continuous slow push-in on the rocking chair, drifting dust motes catching the moonlight, never cutting.",
+      "model": "v25",
+      "duration": 27
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "nursery_moonlight",
+      "cast": ["oz", "mas", "mira"],
+      "music": "calm",
+      "text": "Sleep now, grow now.",
+      "action": "20 seconds of continuous tender motion: blue dad pen Oz quietly kneels beside the rocking chair, resting a gentle hand on Mas's shoulder and humming along softly, joining the lullaby. The warm lamplight and cool moonlight mix softly over the three of them, Mira's eyelids drooping further, utterly peaceful. Camera: one continuous slow orbiting shot drifting around the small gathered family, intimate and warm, never cutting.",
+      "model": "v25",
+      "continuity": true,
+      "duration": 20
+    },
+    {
+      "character": "saf",
+      "emotion": "neutral",
+      "background": "nursery_moonlight",
+      "cast": ["oz", "mas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Tiptoe, tiptoe, soft and sweet.",
+      "action": "22 seconds of continuous tender motion: purple pen girl Saf and green toddler pen Sem tiptoe quietly in through the nursery doorway in their pajamas, settling down softly beside Oz and Mas without a sound, drawn in by the gentle humming. The whole small group glows warm in the mixed moonlight and lamplight, everyone's faces soft with love watching baby Mira drift closer to sleep. Camera: one continuous slow tracking shot following Saf and Sem's tiptoeing entrance into the cozy gathered scene, never cutting.",
+      "model": "v25",
+      "continuity": true,
+      "duration": 22
+    },
+    {
+      "character": "bas",
+      "emotion": "happy",
+      "background": "nursery_moonlight",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Mama's humming soft lullabies.",
+      "action": "19 seconds of continuous tender motion: teal teenager pen Bas slips in last, setting her phone aside completely for once, kneeling softly beside her siblings, the whole family now gathered together swaying gently in time with the hum. Warm golden lamplight glows over the whole peaceful group, soft and unhurried. Camera: one continuous slow rising shot revealing the whole family gathered together around the rocking chair, tender and warm, never cutting.",
+      "model": "v25",
+      "continuity": true,
+      "duration": 19
+    },
+    {
+      "character": "sem",
+      "emotion": "neutral",
+      "background": "nursery_moonlight",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Dream of gardens, dream of light.",
+      "action": "HERO SHOT, 19 seconds of continuous dreamy motion: soft glowing dust motes and gentle sparkle particles drift through the moonlit nursery air like tiny stars as the whole family hums together, Mira's eyes finally closing fully, a serene sleepy smile on her face. The warm amber lamplight slowly dims as the moonlight glow brightens softly, everyone's faces glowing with quiet love. Camera: one continuous slow crane shot drifting up and over the whole gathered family, sparkles filling the frame, never cutting.",
+      "model": "v25",
+      "continuity": true,
+      "duration": 19
+    },
+    {
+      "character": "oz",
+      "emotion": "happy",
+      "background": "nursery_moonlight",
+      "cast": ["oz", "mas", "bas", "saf", "sem", "mira"],
+      "music": "calm",
+      "text": "Hush now, sweet goodnight.",
+      "action": "SIGNATURE FINALE, 25 seconds of continuous peaceful motion: the whole family stays gathered softly around the rocking chair as baby Mira sleeps peacefully in Mas's arms, moonlight glowing steady and warm through the window, the lamplight dimmed to a soft glow, everyone's eyes growing sleepy too, leaning gently together. Oz places a soft blanket over the group, the room settling into complete peaceful stillness. Camera: one slow continuous crane shot rising up and away from the sleeping family, moonlight filling the frame, ending on the whole peaceful room, never cutting.",
+      "model": "v25",
+      "continuity": true,
+      "duration": 25
+    }
+  ]
+}
