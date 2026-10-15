@@ -87,6 +87,20 @@ her konu şu 4 kancadan **en az 2'sini** taşımalı:
 4. **TEKRARLANAN BÜYÜ** — çocuğun tekrar tekrar izleyeceği bir öğe (şarkı,
    dönüşüm, bir replik, bir dans).
 
+### ⚠️ VERİYLE DOĞRULANDI (Osman 2026-10-15): izleyici 3. saniyede düşüyor
+TikTok/YouTube Studio retention grafiği kontrol edildi — izleyiciler videoyu
+**3. saniyede** bırakıyor. Kod tarafında kanıt bulundu: `CartoonOverlay.tsx`
+ve `NurseryMusic.tsx`'teki başlık kartı TAM OLARAK bu pencerede ekranda
+asılı duruyordu (80 kare / 2.67sn — kısa-form platformların "izlemeye devam
+mı?" kararını verdiği pencereyle neredeyse birebir). Her ikisi de kısaltıldı
+(şimdi ~0.8sn'lik hızlı bir etiket gibi geçiyor, ekranı bloklamıyor).
+**Ek kural — beat 0 / açılış kesinlikle "slow push-in", "establishing shot"
+gibi YAVAŞ biriken kamera talimatıyla BAŞLAMAMALI.** Kare 1'den itibaren
+zaten bir şey OLUYOR olmalı (ör. "mid-roar", "mid-celebration", "mid-gasp")
+— izleyicinin "bir şey olacakmış gibi" hissedip 3 saniye beklemesine asla
+güvenme, ilk karede zaten olmuş/oluyor olsun. Bu hem yeni bölümler hem
+nursery şarkıları için geçerli.
+
 ### ⚠️ TEKRAR YASAĞI (Osman 2026-08-26): "senaryo cok kotu, hep ayni seyler"
 Ep8 ve Ep9 FARKLI temalarla yazıldı ama AYNI İSKELETİ kullandı: büyülü obje →
 aile şaşkınlık/kaos → tehlike/çöküş → aile el ele/daire olup PARLAYAN SEVGİ

@@ -118,7 +118,9 @@ export const NurseryMusic: React.FC<{ data: NurseryData }> = ({ data }) => {
   const sway = Math.sin(frame * 0.03) * 12;
   const glowPulse = 0.6 + Math.abs(Math.sin(frame * 0.08)) * 0.4;
   const scalePulse = 1 + Math.sin(frame * 0.16) * 0.03;
-  const titleOpacity = interpolate(t, [0, 1, 5, 6.5], [0, 1, 1, 0.25],
+  // Osman (2026-10-15): same retention fix as CartoonOverlay — don't hold
+  // the title through the critical first ~3s decision window.
+  const titleOpacity = interpolate(t, [0, 0.3, 1.5, 2.5], [0, 1, 1, 0.25],
     { extrapolateRight: "clamp" });
 
   const hasVideo = !!data.videoSrc;

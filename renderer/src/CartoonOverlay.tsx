@@ -43,13 +43,19 @@ export const EMPTY_OVERLAY: OverlayData = {
   beats: [],
 };
 
-const TITLE_FRAMES = 80;
+// Osman (2026-10-15): retention analytics showed viewers dropping at ~3s —
+// almost exactly matching the old 80-frame (2.67s) title card hold time.
+// Short-form platforms decide "keep watching?" inside the first ~1-2s; a
+// lingering title card reads as an intro/ad screen during that window.
+// Cut the hold way down (24 frames ≈0.8s) so it registers as a quick label,
+// not something blocking the opening hook.
+const TITLE_FRAMES = 24;
 
 const TitleCard: React.FC<{ title: string }> = ({ title }) => {
   const frame = useCurrentFrame();
   if (frame > TITLE_FRAMES) return null;
-  const opacity = interpolate(frame, [0, 12, TITLE_FRAMES - 18, TITLE_FRAMES], [0, 1, 1, 0]);
-  const slide = interpolate(frame, [0, 14], [40, 0], { extrapolateRight: "clamp" });
+  const opacity = interpolate(frame, [0, 4, TITLE_FRAMES - 6, TITLE_FRAMES], [0, 1, 1, 0]);
+  const slide = interpolate(frame, [0, 6], [40, 0], { extrapolateRight: "clamp" });
   return (
     <div style={{
       position: "absolute", top: "10%", left: 0, right: 0,
