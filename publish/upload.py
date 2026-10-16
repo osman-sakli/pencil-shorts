@@ -9,6 +9,7 @@ Usage:
   python publish/upload.py --platforms tiktok   # single platform test
 """
 from __future__ import annotations
+import re
 import sys
 import json
 import argparse
@@ -51,6 +52,14 @@ def build_texts(manifest: dict) -> tuple[str, str]:
     return title, description
 
 
+def _slug_filename(title: str, suffix: str) -> str:
+    """Osman (2026-10-16, '14 things after uploading' checklist): the
+    uploaded FILE NAME is a weak but real SEO signal — match it to the
+    title/keywords instead of a generic local name like 'cartoon.mp4'."""
+    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80] or "video"
+    return f"{slug}{suffix}"
+
+
 def _post(platforms: list[str], key: str, user: str,
           manifest: dict, video: Path) -> dict:
     headers = {**HEADERS, "Authorization": f"Apikey {key}"}
@@ -63,12 +72,21 @@ def _post(platforms: list[str], key: str, user: str,
         # characters, kids hashtags) — COPPA requires this declaration on
         # YouTube. Disables comments + personalized ads for the video.
         data.append(("selfDeclaredMadeForKids", "true"))
+        # SEO fields from the "14 things after uploading" checklist
+        # (Osman 2026-10-16): real YouTube-side tags (separate field from
+        # the hashtags we fold into the description text), plus declared
+        # language so YouTube's own matching/search weighting is accurate.
+        for t in manifest.get("youtube_tags", manifest.get("hashtags", [])):
+            data.append(("tags[]", t))
+        data.append(("defaultLanguage", "en"))
+        data.append(("defaultAudioLanguage", "en"))
+    upload_name = _slug_filename(title, video.suffix or ".mp4")
     for attempt in range(4):
         try:
             with open(video, "rb") as f:
                 r = requests.post(
                     API, headers=headers, data=data,
-                    files=[("video", (video.name, f, "video/mp4"))],
+                    files=[("video", (upload_name, f, "video/mp4"))],
                     timeout=900,
                 )
             # Transient gateway errors (499 client-closed, 502/503/504) → retry
