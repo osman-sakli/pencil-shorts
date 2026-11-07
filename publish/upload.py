@@ -55,9 +55,19 @@ def build_texts(manifest: dict) -> tuple[str, str]:
 def _slug_filename(title: str, suffix: str) -> str:
     """Osman (2026-10-16, '14 things after uploading' checklist): the
     uploaded FILE NAME is a weak but real SEO signal — match it to the
-    title/keywords instead of a generic local name like 'cartoon.mp4'."""
-    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:80] or "video"
-    return f"{slug}{suffix}"
+    title/keywords instead of a generic local name like 'cartoon.mp4'.
+
+    Osman (2026-11-07): a hyphenated slug ("little-frog-meets-ribbit") reads
+    as SEO spam, not a real title — he wants the filename to read as an
+    actual sentence (spaces, natural capitalization) so it stands out on
+    YouTube, matching how a human would name the file. Keep spaces and
+    punctuation; only strip characters that are illegal in filenames
+    (/ \ : * ? " < > |), control characters, and emoji (multipart form
+    filenames with emoji can mangle on some servers/encodings)."""
+    no_illegal = re.sub(r'[/\\:*?"<>|\x00-\x1f]', "", title)
+    no_emoji = "".join(c for c in no_illegal if ord(c) < 0x2000 or c in "–—‘’“”")
+    clean = re.sub(r"\s+", " ", no_emoji).strip()[:120] or "video"
+    return f"{clean}{suffix}"
 
 
 def _post(platforms: list[str], key: str, user: str,
