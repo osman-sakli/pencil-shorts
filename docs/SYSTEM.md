@@ -501,3 +501,26 @@ kullanabilirsin 30 saniyelik üretimlerden" + "niye mira yok":
    yöntemine (best-effort offset) düşülüyor — bu nadir yol hâlâ eski riski
    taşıyor. **Ep9'da ilk birkaç beat'i üretir üretmez mutlaka DİNLE** (bu
    yöntem hiç test edilmedi, Osman'ın kulağıyla ilk kez Ep9'da doğrulanacak).
+
+## 6. YAYINLAMA SIRASINDA SEO (publish/upload.py, Osman 2026-10-16/11-07)
+
+upload-post.com'un gerçek API dokümanı kontrol edilip (tahmin edilmeden)
+uygulanan kalıcı alanlar:
+- **YouTube `tags[]`** (açıklamaya gömdüğümüz hashtag'lerden AYRI, YouTube'un
+  kendi SEO etiket alanı) artık gönderiliyor, varsayılan hashtag listesinden
+  dolduruluyor (`youtube_tags` script'te açıkça verilirse o kullanılır).
+- `defaultLanguage`/`defaultAudioLanguage` = "en" (her şey İngilizce kuralı).
+- ⚠️ **Dosya adı artık GERÇEK CÜMLE formatında, slug DEĞİL** (Osman
+  2026-11-07: "file isimleri baslikla uyumlu gercek cumle seklinde olsun ki
+  youtube da one ciksin" — "little-frog-meets-ribbit.mp4" tarzı tireli slug
+  SPAM gibi okunuyormuş, gerçek bir başlık gibi değil). `_slug_filename()`
+  artık sadece dosya sisteminde YASAK karakterleri (/ \ : * ? " < > | ve
+  kontrol karakterleri) ve emoji'yi temizliyor, boşluk/noktalama/büyük-küçük
+  harf AYNEN KALIYOR — yüklenen dosya adı video başlığıyla birebir aynı
+  okunur bir cümle gibi görünüyor.
+- Uygulanmayan/bekleyen maddeler (bkz. 2026-10-16 konuşması): özel thumbnail
+  A/B testi (API var, kare seçimi ayrı iş), playlist linki (Osman'ın önce
+  YouTube Studio'da playlist açması lazım), 24 saat unlisted-bekletme
+  (`youtube_publish_at` ile mümkün ama tüm zamanlama mimarisini değiştirir —
+  Osman onay vermedi, uygulanmadı). "İkinci hesaptan izleme" gibi etkileşim
+  manipülasyonu KESİNLİKLE uygulanmayacak/otomatikleştirilmeyecek.
