@@ -25,6 +25,32 @@ import upload  # noqa: E402
 BUCKET = os.getenv("QUEUE_BUCKET", "pencil-shorts-parts-339712706640")
 QUEUE_KEY = "queue.json"
 
+# Slots fire at 06:00 / 19:00 America/New_York (infra/parts_publisher.tf),
+# but the ECS container's clock is UTC: in EST months 19:00 ET is already
+# TOMORROW in UTC, so a UTC "today" released each pm batch's first item a
+# day early (2026-11-21: the whale clip due Nov 22 would have gone out on
+# Nov 21). Every day comparison below uses the New York calendar date;
+# the queue's published_at/claimed_at stamps stay in UTC.
+try:
+    from zoneinfo import ZoneInfo
+    ET = ZoneInfo("America/New_York")
+except Exception:  # no tz database in the image: a fixed UTC-5 offset still
+    # gives the right New York date at 06:00/19:00 all year round
+    ET = dt.timezone(dt.timedelta(hours=-5))
+
+
+def et_date(stamp) -> str:
+    """UTC stamp '2026-11-27T00:00:00Z' → New York date '2026-11-26'."""
+    if not isinstance(stamp, str) or not stamp:
+        return ""
+    try:
+        t = dt.datetime.fromisoformat(stamp.rstrip("Z"))
+    except ValueError:
+        return stamp[:10]
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=dt.timezone.utc)
+    return t.astimezone(ET).date().isoformat()
+
 
 def main() -> None:
     s3 = boto3.client("s3")
@@ -36,7 +62,7 @@ def main() -> None:
         return
 
     now = dt.datetime.utcnow()
-    today = dt.date.today().isoformat()
+    today = dt.datetime.now(ET).date().isoformat()  # New York date, see ET
     slot = os.getenv("PUBLISH_SLOT", "am")  # am=sabah Part, pm=akşam highlight
 
     def claimed_recently(q: dict) -> bool:
@@ -54,8 +80,8 @@ def main() -> None:
     for q in queue:
         if q.get("slot", "am") != slot:
             continue
-        stamp = (q.get("published_at") or q.get("claimed_at") or "")[:10]
-        if stamp == today:
+        stamp = q.get("published_at") or q.get("claimed_at") or ""
+        if et_date(stamp) == today:
             print(f"Bu slot bugün zaten yayınlandı/claim'li ({q['key']}) — çıkılıyor.")
             return
 
