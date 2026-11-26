@@ -1,0 +1,1922 @@
+{
+  "slug": "the_night_the_whales_sang",
+  "title": "The Night the Whales Sang",
+  "logline": "On the one night giant Sky Whales swim over town, only baby Mira looks up — and the whales won't stay unless someone finishes their song.",
+  "motif": "Whales sing the QUESTION mi-sol-la (yellow, green, blue light rings) and wait. The ANSWER is re-do (orange, red) — the melody resolves home. Mira's 5-bar rainbow toy xylophone: red=do, orange=re, yellow=mi, green=sol, blue=la.",
+  "resolution": "480p",
+  "tokens": {
+    "STYLE": "A single cinematic film frame from a premium 3D animated family feature film, widescreen 16:9. Rendered like a top Hollywood animation studio: glossy, high-detail stylized 3D characters, physically based global illumination, volumetric light shafts and soft atmospheric haze, shallow depth of field with creamy bokeh, subtle anamorphic lens flares, rich cinematic color grading — warm amber tungsten light indoors versus cool moonlit teal-blue light outdoors, in the spirit of classic 1980s family adventure films. Magical, warm, emotional, child-friendly; never scary.",
+    "CAST": "THE PEN FAMILY are living ballpoint pens and the only characters in this world — there are NO humans anywhere (no people, no human hands, no human faces in pictures or windows). Each family member must match the reference images EXACTLY (same colors, cap, face, eyes, accessories and body shape — no redesign, no added clothing): OZ the dad = the tallest; royal-blue pen with a darker blue cap, round black glasses, a blue striped necktie on his body. MAS the mom = slightly shorter than Oz; pink pen with a curled pink clip on her cap, long eyelashes, a white pearl necklace and a small pink heart on her chest. BAS the teen sister = shorter than Mas; teal pen with a white cap topped by a pink bow, purple sunglasses, a pink smartphone, an orange crossbody purse. SAF the 9-year-old sister = clearly shorter, about half of Oz's height; purple pen with a big purple bow on her cap, purple glasses, a yellow star on her chest. SEM the 4-year-old brother = small and chubby, well below Saf; green pen with a dark-green square cap, a green hoodie, rosy cheeks and a small round green nose centered on his face. MIRA the 1-year-old baby = the tiniest, about a quarter of Oz's height; bright yellow pen with a little yellow bow on top, big brown eyes, a pink pacifier and a tiny pearl necklace. Every pen has small rounded cartoon arms and hands and stands balanced on its single pen tip — they have NO legs, NO knees, NO feet, NO shoes, NO skirts, NO hair; their bodies stay rigid pen-shaped cylinders and all emotion comes from faces, arms and body tilt. Height order always: Oz > Mas > Bas > Saf > Sem > Mira. ALL SIX family members appear in every shot unless the shot says otherwise. Only the characters named for this shot appear — no duplicates, no extra pens. No text, letters, captions, logos or watermarks anywhere.",
+    "WHALE": "THE SKY WHALES: colossal, gentle, translucent whales that swim through the night sky as if it were the ocean — humpback-whale shape with long elegant wing-like pectoral fins and a wide tail fluke; their bodies look like deep-blue glowing glass filled with swirling nebula clouds of teal, violet and soft pink, freckled with tiny twinkling stars and faint constellation lines; softly glowing aqua grooves along the belly; big, kind, friendly eyes with a warm glint; a luminous rim light around the silhouette; glittering stardust trailing behind them like bubbles. A small baby whale calf with the same design swims with them. Magical and friendly, never scary.",
+    "XYLO": "Mira's tiny toy xylophone: a white wooden frame on four little red wheels with exactly five shiny bars colored red, orange, yellow, green and blue, from the longest bar on the left to the shortest on the right, plus a little wooden mallet with a red ball tip.",
+    "LIVING": "the Pen Family living room at night: cozy and warm, amber lamplight; a plump mustard-yellow sofa; a blue armchair; a round braided rug with scattered toy dinosaurs (one is an orange rubber T-rex); a small side table with a lamp and a glass of milk; bookshelves; a hanging ceiling lamp; framed pictures of pen characters; a wind chime of tiny silver stars; one whole wall is a large glass sliding patio door with long gauzy white curtains, looking out on the dark-blue starry night and the backyard; a small white mesh playpen stands right beside the glass door, next to the end of the sofa.",
+    "BACKYARD": "the Pen Family backyard at night: a soft moonlit lawn, a little white picket fence, a wooden swing set, a big tree with a tire swing, drifting fireflies; the cozy house behind with its large glass patio door glowing warm amber; beyond the fence, the rooftops of a small sleepy town with a few windows glowing blue with TV light; a huge full moon and a sky full of stars.",
+    "VIDEO_RULES": "Keep every character exactly as in the start and end frames — same colors, faces, glasses, bows, accessories, proportions and height order (Oz tallest > Mas > Bas > Saf > Sem > baby Mira tiniest); every pen moves by hopping or gliding on its single pen tip — no legs, no feet, no shoes, no skirts, no hair ever appear; all six family members stay recognizable throughout. No humans anywhere, no extra characters, no text or captions. Smooth, cinematic, physically believable motion with premium 3D animated feature-film quality. AUDIO: realistic sound effects and ambience only, plus exactly the spoken lines written here — NO music, NO score, NO singing, NO whale sounds."
+  },
+  "images": [
+    {
+      "id": "A1",
+      "kind": "design",
+      "refs": [],
+      "prompt": "Character design sheet for an animated feature film, on a deep midnight-blue starry background: {WHALE} Show one adult sky whale large in a graceful three-quarter side view, gliding with fins spread, and the small baby calf swimming beside it. Rendered in the final 3D film style, beautiful lighting. No text, no labels."
+    },
+    {
+      "id": "A2",
+      "kind": "design",
+      "refs": [],
+      "prompt": "{STYLE} Empty establishing frame of {LIVING} Wide shot from the middle of the room toward the glass patio door; no characters present. The playpen stands beside the glass door at the end of the sofa; toy dinosaurs on the rug; the glass of milk on the side table."
+    },
+    {
+      "id": "A3",
+      "kind": "design",
+      "refs": [],
+      "prompt": "{STYLE} Empty establishing frame of {BACKYARD} Wide shot from the middle of the lawn looking back at the house and its big glowing glass patio door, with a slice of starry sky above the roof; no characters present."
+    },
+    {
+      "id": "K1",
+      "refs": [
+        {
+          "ref": "mira",
+          "note": "baby Mira — copy her face, eyes, bow, pearl necklace and pacifier exactly"
+        },
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "A1",
+          "note": "the sky-whale design (seen as a reflection in her eyes)"
+        },
+        {
+          "ref": "A2",
+          "note": "the living room behind her (soft focus)"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: dramatic CLOSE-UP from OUTSIDE through the clear glass of the patio door at night: baby MIRA's face fills the left two-thirds of the frame, her nose and tiny palms pressed against the glass, pink pacifier in her mouth. Her two enormous glossy brown eyes reflect, like mirrors, the starry sky with the silhouette of a colossal glowing sky whale gliding across. Over her shoulder, through the glass and in soft focus (shallow depth of field), the warm amber living room where the rest of the family is busy and NOT looking: OZ in his blue armchair behind an open newspaper, BAS on the mustard sofa lit by her pink phone, SAF reading a big book, SEM on the rug with toy dinosaurs, MAS folding laundry — small but recognizable by their colors and shapes. Cool blue-teal light from the sky ripples over Mira's yellow face, a light haze of condensation on the glass, specks of glittering stardust drifting. Expression: hushed, spellbound wonder, eyes wide open."
+    },
+    {
+      "id": "K2",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "K1",
+          "note": "the first frame of this same continuous shot, closer: Mira at the glass with the on-model pen family inside — keep them exactly"
+        },
+        {
+          "ref": "K3",
+          "note": "the same living room with all six on-model pen characters — everyone inside the house looks like this"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the camera has pulled far back outside the house: exterior night, medium-wide, from the lawn, slightly low angle. The big glass sliding patio door glows warm amber. INSIDE, pressed against the inside of the glass at the bottom of the door, tiny baby MIRA (the yellow pen) stands in her white playpen, palms and face on the glass, looking UP at the sky. Behind her, inside the warm living room — the same room and the same on-model pen characters as the reference frames — the family is busy and oblivious: OZ in his blue armchair behind an open newspaper, BAS on the mustard sofa staring at her pink phone, SAF reading a big book, SEM on the rug with toy dinosaurs, MAS folding laundry. EVERYONE inside is a PEN character — absolutely no humans, no human adults, no human babies. Above the roof, filling the top of the frame, the gigantic glowing translucent tail fluke of a sky whale sweeps past ({WHALE}), shedding glittering stardust that drifts down; cool blue light washes over the roof and the lawn; deep starry sky."
+    },
+    {
+      "id": "K3",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "A2",
+          "note": "approved living-room set — keep its furniture, colors and lighting"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: inside {LIVING} MEDIUM shot, the camera low at playpen height near the glass door. Frame-right foreground: baby MIRA in her white mesh playpen, LARGE in frame (she fills about a third of the frame height), pacifier in, determined little face, her mallet raised over her toy xylophone on the playpen floor ({XYLO}); through the glass door behind her, the starry sky with a faint blue glow. Frame-left mid-ground, within arm's reach of the playpen: BAS sits at the near end of the mustard sofa, which stands directly beside the playpen, earbuds in, scrolling her pink phone, her orange purse on her shoulder. In the background, smaller and in soft focus but clearly recognizable: OZ in his blue armchair behind a newspaper, MAS folding laundry, SAF reading a big book, SEM on the rug with his toy dinosaurs. All six characters visible."
+    },
+    {
+      "id": "K4",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "K3",
+          "note": "the first frame of this same continuous shot — keep the set, props, lighting, colors and camera EXACTLY, change only what is described"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same shot as the reference frame (same camera, room and lighting), a few seconds later. CHANGES: BAS has gotten up from the sofa and now stands right beside the playpen, still staring at the pink phone in one hand while with the other she stuffs Mira's toy xylophone into her orange crossbody purse — half of the xylophone with its colored bars and a red wheel pokes out of the purse. There is only ONE xylophone and it is in Bas's purse: the floor of the playpen in front of Mira is now EMPTY. Baby MIRA pouts with a big frustrated face (pacifier in), pointing one tiny arm at the glass door and the night sky. Unchanged and oblivious in the background: OZ behind his newspaper in the armchair, SAF reading on the rug, SEM with his dinosaurs, MAS folding laundry behind the sofa."
+    },
+    {
+      "id": "K5",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "K3",
+          "note": "the same living room with the on-model pen family — keep the set, furniture, colors, lighting and character designs"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same living room, a wider angle from the far side of the room looking toward the glass patio door. Foreground on the side table: the glass of milk with perfect concentric ripples on its surface. The ceiling lamp is swinging, picture frames hang crooked, SEM's tower of toy dinosaurs has toppled on the rug. The family is frozen mid-activity, all looking up at the swinging lamp, puzzled: OZ has lowered his newspaper, BAS, back on the sofa with her orange purse (Mira's xylophone poking out of it), has pulled out one earbud, SAF peeks over her book, SEM clutches his orange rubber T-rex, MAS holds a half-folded towel. In the background the playpen is EMPTY and the glass patio door has slid half open, long gauzy curtains billowing inward, intense cool blue-white light pouring into the room in volumetric beams — a tiny yellow silhouette of baby MIRA toddles out through the gap into the light."
+    },
+    {
+      "id": "K6",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "K5",
+          "note": "the same living room seconds earlier — keep the set, glass door, curtains, blue light and the on-model characters"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: inside the living room, the camera low behind the family at the open glass patio door. OZ, MAS, BAS, SAF and SEM, seen from behind with correct heights, stand side by side at the threshold of the wide-open glass door, frozen and still, each standing perfectly upright on its single pen tip on the door sill — rigid pen bodies, absolutely no legs and no feet — silhouetted against blinding blue-white light pouring in from the sky; the gauzy curtains billow around them; the backyard lawn beyond is washed in glowing light and drifting stardust; far ahead on the glowing lawn, the tiny silhouette of baby MIRA stands looking up at the sky. All six visible."
+    },
+    {
+      "id": "K7",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "A3",
+          "note": "approved backyard and house exterior"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: exterior backyard at night ({BACKYARD}), low-angle medium-wide from the lawn looking back toward the house. OZ, MAS, BAS, SAF and SEM stand frozen in a row on the lawn just outside the open glowing patio door, heads tilted back, mouths open in astonished wonder, their faces lit by shifting cool blue-white light from something enormous above; glittering stardust drifting down. In the foreground at bottom-center, tiny baby MIRA seen from behind, standing in the grass, also looking straight up. Fireflies, strong rim light, soft haze. The classic awe shot."
+    },
+    {
+      "id": "K8",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "K7",
+          "note": "the first frame of this same continuous push-in — keep the characters, set and lighting EXACTLY"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same shot as the reference frame after a slow push-in: tighter on the five upturned faces of OZ, MAS, BAS, SAF and SEM (all still in frame, correct heights), mouths open in wonder, a brighter wave of blue-white light washing across them; SAF's glasses reflect glowing whale shapes; SEM's mouth wide open; baby MIRA's small head and lifted arms just visible at the bottom of the frame from behind."
+    },
+    {
+      "id": "K9",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design — copy it exactly"
+        },
+        {
+          "ref": "A3",
+          "note": "approved backyard"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: epic wide shot from high above and behind the family: the six members of the Pen Family are tiny silhouettes standing on their moonlit backyard lawn at the bottom of the frame, looking up. Beyond the picket fence, the rooftops of the small sleepy town with a few windows glowing blue with TV light, and a huge full moon. Gliding into the sky above them, a pod of colossal glowing sky whales ({WHALE}) — four adults and one small calf — swimming slowly over the rooftops toward the moon; the nearest whale passes almost overhead, its glowing nebula belly filling the upper part of the frame, stardust falling like bubbles."
+    },
+    {
+      "id": "K10",
+      "refs": [
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        },
+        {
+          "ref": "K9",
+          "note": "the first frame of this same continuous wide shot — keep the town, moon, lawn, family and lighting EXACTLY"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same wide shot as the reference frame, seconds later: the pod of sky whales now hovers in full view over the town; the LEAD whale, the largest, floats in the center of the sky facing the tiny family on the lawn, mouth open as if singing, and three expanding rings of colored light — yellow, green and blue — pulse outward from it across the stars. The calf stays close to its mother. The tiny family silhouettes look up from the lawn. Still, breathless, enormous scale."
+    },
+    {
+      "id": "K11",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        },
+        {
+          "ref": "A3",
+          "note": "approved backyard"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: on the moonlit backyard lawn, ground-level three-quarter view: the family stands facing frame-left, looking up at the giant glowing LEAD sky whale ({WHALE}) that hovers in the upper-left of the frame, watching them. SAF has turned to her family, pointing up at the whale with excitement, mouth open mid-sentence. OZ, the tallest, beside her, puffing up proudly, hands rising toward his mouth to whistle. SEM clutches his orange rubber T-rex toy. BAS holds her pink phone. MAS has her hands clasped. Tiny baby MIRA stands right next to Bas's orange purse. Blue night light, drifting stardust, fireflies."
+    },
+    {
+      "id": "K12",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        },
+        {
+          "ref": "K11",
+          "note": "the first frame of this same continuous shot — keep the camera, set, characters and lighting EXACTLY, change only what is described"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same shot as the reference frame, seconds later, everyone crestfallen: BAS lowers her pink phone sheepishly, OZ scratches his head, SEM hides his orange T-rex behind his back, SAF and MAS look up sadly. In the sky the whales have turned away and are swimming up toward the moon, the little calf glancing back. Baby MIRA, at the front, looks up at Bas's orange purse and reaches for its strap with both tiny arms."
+    },
+    {
+      "id": "K13",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        },
+        {
+          "ref": "K3",
+          "note": "shows Mira's toy xylophone design — copy the xylophone exactly"
+        },
+        {
+          "ref": "K12",
+          "note": "the same lawn seconds earlier — keep the set, characters and lighting"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: on the lawn, the same place and the same character order as the reference frame, low angle at grass level, wide. LEFT TO RIGHT: SAF, SEM (holding his orange T-rex), OZ, then BAS kneeling with her orange purse open, then baby MIRA sitting in the grass at the CENTER of the frame, large and clear, playing her tiny toy xylophone ({XYLO}) with the mallet raised high just after striking, and MAS at the right end. Everyone leans in, breathless. Two expanding rings of light — orange and red — rise from the xylophone into the night sky. High in the sky the giant LEAD whale has stopped and is turning its huge head back toward Mira, glowing brighter. Moon, stars, stardust. Six family members."
+    },
+    {
+      "id": "K14",
+      "refs": [
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design — this is the whale's face up close"
+        },
+        {
+          "ref": "K12",
+          "note": "the same lawn and the same on-model family (soft focus behind Mira)"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: intimate close two-shot at grass level: the colossal glowing face of the LEAD sky whale lowered right down to the lawn, filling the right side of the frame, its huge kind eye level with tiny baby MIRA on the left. Mira stretches out her tiny yellow arm and her fingertip touches the very tip of the whale's glowing nose; at the point of contact a bright ring of warm white-gold light bursts outward. In soft focus behind Mira: the family (OZ, MAS, BAS, SAF, SEM) gasping with joy, lit blue. Magical, tender, breathtaking."
+    },
+    {
+      "id": "K15",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "K12",
+          "note": "APPROVED on-model frame of all six family members in this same backyard — copy every character's design, proportions and pen-tip stance EXACTLY from here"
+        },
+        {
+          "ref": "saf"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "mas"
+        },
+        {
+          "ref": "bas"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: wide joyful shot of the backyard lawn at night, the same place as the approved reference frame. EXACTLY SIX characters, all on-model like the reference, each standing on its single pen tip, arranged LEFT TO RIGHT: (1) SEM, small green pen, head tilted back with his tongue out catching a falling sparkle, holding his orange T-rex; (2) SAF, purple pen with big purple bow and purple glasses, arms thrown up, laughing; (3) OZ, the tallest blue pen with black glasses, in the middle, holding (4) baby MIRA, the tiny yellow pen, up on his shoulders — she sits on top of his cap laughing with both tiny arms up; (5) MAS, pink pen with pearl necklace, laughing with her hands on her cheeks; (6) BAS, teal pen with white cap, pink bow and purple sunglasses, her phone tucked into her orange purse, gazing up and smiling. Above them the pod of sky whales spirals joyfully around each other, and huge ribbons of rainbow aurora — red, orange, yellow, green and blue — unfurl across the stars; glowing stardust falls like gentle snow. Count them: six family members, no more, no less, no humans."
+    },
+    {
+      "id": "K16",
+      "refs": [
+        {
+          "ref": "lineup"
+        },
+        {
+          "ref": "oz"
+        },
+        {
+          "ref": "mira"
+        },
+        {
+          "ref": "sem"
+        },
+        {
+          "ref": "A1",
+          "note": "approved sky-whale design"
+        },
+        {
+          "ref": "K9",
+          "note": "the same town, rooftops and moon (keep this skyline)"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: iconic wide shot — an enormous full moon low over the silhouetted rooftops of the town fills much of the frame; the pod of sky whales swims upward across the face of the moon in elegant silhouettes with glowing rim light; in the foreground, on a small grassy rise of the backyard, the Pen Family stands in dark silhouette against the moonlight (recognizable shapes and correct heights), all six of them waving goodbye — OZ with baby MIRA on his shoulders waving her tiny arm, MAS and BAS beside them, SAF and SEM in front, SEM holding his little T-rex toy. Stars and a faint aurora."
+    },
+    {
+      "id": "K17",
+      "refs": [
+        {
+          "ref": "K16",
+          "note": "the first frame of this same continuous shot — keep the moon, skyline, family silhouettes, composition and lighting EXACTLY"
+        }
+      ],
+      "prompt": "{STYLE} {CAST} SHOT: the same iconic wide shot as the reference frame, moments later: the whales are gone — the face of the moon is clear except one tiny twinkling sparkle near its edge; all six family silhouettes in the foreground (OZ, MAS, BAS, SAF, SEM and MIRA on Oz's shoulders) are laughing together, SEM holding his little T-rex toy up high, MIRA still on OZ's shoulders."
+    }
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "start": "K1",
+      "end": "K2",
+      "duration": 11,
+      "cut_in": "open",
+      "music": "Wonder",
+      "prompt": "One continuous shot. 0-3s: extreme close-up of baby Mira's huge eyes through the glass — the reflection of a giant glowing sky whale glides across her eyes; her pupils widen, her eyes grow huge with wonder, and at 3s her pink pacifier drops out of her mouth, leaving her mouth open in a little O. 3-11s: the camera pulls back smoothly and steadily away from the glass, revealing tiny Mira standing in her playpen pressed against the big glowing patio door, her family inside behind her busy and not looking (Oz behind his newspaper, Bas on her phone, Saf reading, Sem with toy dinosaurs, Mas folding laundry); the camera keeps pulling back and rising up the outside of the house as the enormous glowing tail fluke of a sky whale sweeps slowly across the top of the frame over the roof, raining glittering stardust that drifts past the camera, blue light washing over the house. Audio: soft night crickets, a faint glassy hum, a tiny plastic pop when the pacifier drops, a deep airy whoosh as the tail passes.",
+      "trim_start_frames": 6,
+      "screen": {
+        "name": "GÖZLER",
+        "camera": "Aşırı yakın plan → geriye çekilen kamera (camdan dışarı, evin dış cephesine)",
+        "action": "Mira'nın kocaman gözlerinde gökte süzülen dev balinanın yansıması. Balinanın 3 notalık SORUSU (Mi-Sol-La); üçüncü notada emzik düşüyor, ağzı 'O' oluyor. Kamera camdan geri çekiliyor: aile içeride ekranlarına/işlerine gömülü, kimse bakmıyor. Çatının üstünden ışıklı dev bir kuyruk geçiyor, yıldız tozu yağıyor.",
+        "vfx": "Göz yansıması, yıldız tozu, mavi biyolüminesans ışık"
+      }
+    },
+    {
+      "id": "B2",
+      "start": "K3",
+      "end": "K4",
+      "duration": 12,
+      "cut_in": "cut",
+      "music": "Busy home",
+      "prompt": "Inside the cozy living room, same camera framing as the start frame. 0-2s: baby Mira, determined, grips the mallet of her tiny rainbow toy xylophone; outside the glass a faint blue glow pulses. 2-5s: she strikes the ORANGE bar, then the RED bar, bounces happily, then strikes them again harder, pointing excitedly at the glass door. 5-7s: on the sofa, teal teen sister Bas, eyes glued to her pink phone, groans and says: \"Ugh, Mira... so loud!\" 7-12s: still staring at her phone, Bas hops off the sofa on her pen tip over to the playpen, plucks the xylophone away and stuffs it into her orange crossbody purse; Mira pouts with a big frustrated face and points at the night sky. In the background Sem clacks his toy dinosaurs together, Oz rustles his newspaper, Saf turns a page, Mas folds a towel — nobody looks at the window. Audio: soft wooden taps of the toy mallet, Bas's line, rustling newspaper, toy dinosaur clacks, cozy room tone.",
+      "screen": {
+        "name": "ŞŞŞ!",
+        "camera": "Orta plan, oyun parkı yüksekliği",
+        "action": "Cam ardından boğuk balina çağrısı. Mira oyuncak ksilofonuyla CEVAP veriyor: Re-Do (melodiyi 'eve' bağlayan iki nota). Bas telefondan başını kaldırmadan kanepeden zıplıyor, ksilofonu kapıp turuncu çantasına tıkıyor. (KURULUM: bu ksilofon finalin anahtarı.)",
+        "vfx": "—"
+      }
+    },
+    {
+      "id": "B3",
+      "start": "K4",
+      "end": "K5",
+      "duration": 11,
+      "cut_in": "match",
+      "music": "Strange signs",
+      "prompt": "Continuous scene in the living room. 0-3s: a deep rumble shakes the house — Bas hops back to the sofa with the xylophone poking out of her purse, and the camera glides back across the room toward the side table, where the glass of milk ripples in perfect concentric rings with each deep pulse. 3-6s: the silver star wind chime tinkles, the ceiling lamp starts to swing, picture frames tilt, and Sem's tower of toy dinosaurs topples over. 6-8s: one by one the family looks up, puzzled; Oz slowly lowers his newspaper and says: \"Did... anyone else hear that?\" 8-11s: the camera settles on the wide view: behind the family the playpen is now EMPTY and the glass patio door has slid open, long gauzy curtains billowing inward, beams of intense blue-white light pouring into the room — the tiny yellow silhouette of baby Mira toddles out through the gap into the light. Audio: deep rumble pulses, glass rattling, tinkling chimes, a clatter of toppling toys, Oz's line, a gust of wind.",
+      "screen": {
+        "name": "İŞARETLER",
+        "camera": "Salon içinde kayan kamera + süt bardağına ARA YAKIN PLAN",
+        "action": "Ev balina sesiyle titriyor: süt bardağında eş merkezli halkalar (Jurassic Park göndermesi), rüzgâr çanı, sallanan lamba, devrilen dinozor kulesi. Aile tek tek başını kaldırıyor. Arka planda park boş; cam kapı açılıyor, mavi ışık huzmeleri içeri doluyor, Mira'nın silueti dışarı süzülüyor.",
+        "vfx": "Su halkaları, hacimsel ışık huzmeleri, uçuşan perdeler"
+      }
+    },
+    {
+      "id": "B4",
+      "start": "K5",
+      "end": "K6",
+      "duration": 8,
+      "cut_in": "match",
+      "music": "Urgency",
+      "prompt": "Continuous shot. 0-2s: Mas turns toward the empty playpen, her eyes go wide and she gasps: \"Mira?!\" 2-6s: the whole family springs up at once — Oz's newspaper flies into the air, Saf's book drops, Sem leaps off the rug, Bas jumps up from the sofa clutching her phone — and they all rush, hopping fast on their pen tips, to the glowing glass door as the camera swings around behind them. 6-8s: they stop side by side at the threshold, frozen, staring out into the blinding blue-white light where tiny Mira stands far out on the lawn. Audio: Mas's gasp and line, scrambling, a paper flutter, a book thud, curtains whipping in the wind, then a sudden hush.",
+      "screen": {
+        "name": "MİRA?!",
+        "camera": "Kamera ailenin arkasına dönüyor",
+        "action": "Mas boş parkı görüyor. Herkes fırlıyor (gazete havada, kitap yere), kalem uçları üzerinde kapıya zıplıyorlar ve eşikte, kör edici mavi ışığın önünde donup kalıyorlar.",
+        "vfx": "Kör edici ters ışık"
+      }
+    },
+    {
+      "id": "B5",
+      "start": "K7",
+      "end": "K8",
+      "duration": 6,
+      "cut_in": "cut",
+      "music": "Faces",
+      "prompt": "Slow, steady push-in on the family's faces as they stare up in astonished wonder, mouths open; shifting blue-white light ripples across their faces as something enormous passes overhead; glittering stardust drifts down around them; Saf's glasses reflect glowing shapes; Sem's mouth drops open even wider; in the foreground tiny baby Mira, seen from behind, looks up and lifts her arms. Audio: a vast deep whoosh of something huge gliding overhead, soft wind, the crickets fall silent, a few amazed gasps.",
+      "screen": {
+        "name": "YÜZLER",
+        "camera": "Alçak açı, yüzlere yavaş yaklaşma (Spielberg yüzü)",
+        "action": "Dev bir karın tam tepeden geçiyor, gölgesi aileyi örtüyor. Hayranlıkla açılmış ağızlar; Saf'ın gözlüğünde balina yansımaları; ön planda Mira kollarını kaldırıyor.",
+        "vfx": "Geçen gölge, yıldız tozu, gözlük yansıması"
+      }
+    },
+    {
+      "id": "B6",
+      "start": "K9",
+      "end": "K10",
+      "duration": 11,
+      "cut_in": "cut",
+      "music": "Reveal",
+      "prompt": "Epic wide shot from behind and above the family on the lawn. 0-6s: the pod of colossal glowing sky whales glides slowly over the sleepy town toward the full moon; one whale passes directly overhead, its glowing nebula belly filling the top of the frame, stardust falling like bubbles. 6-9s: the lead whale, the largest, turns toward the family and opens its mouth as if singing — three rings of colored light (yellow, then green, then blue) pulse outward from it one after another across the sky, one second apart. 9-11s: everything goes still — the whales hover, waiting, looking down at the little family. Audio: deep airy wind, a distant soft rumble, then near-silence.",
+      "screen": {
+        "name": "KEŞİF",
+        "camera": "Epik geniş plan, ailenin arkasından",
+        "action": "Balina sürüsü uyuyan kasabanın üstünden dev aya doğru süzülüyor. Lider balina döner ve SORUYU söyler: Mi (sarı halka) – Sol (yeşil) – La (mavi). Sonra bekler. Mutlak sessizlik.",
+        "vfx": "Renkli ses halkaları, ay ışığı, sürü"
+      }
+    },
+    {
+      "id": "B7",
+      "start": "K11",
+      "end": "K12",
+      "duration": 13,
+      "cut_in": "cut",
+      "music": "Wrong answers",
+      "prompt": "On the moonlit lawn, same framing as the start frame. 0-2s: purple Saf turns to her family, pointing up excitedly, and says: \"They're waiting for an answer!\" 2-5s: Oz puffs up proudly, cups his hands around his mouth and whistles a wobbly, off-key tune; up in the sky the lead whale tilts its huge head, puzzled. 5-7s: little green Sem leaps forward, throws his arms up and ROARS like a dinosaur; the baby whale calf flinches and hides behind its mother. 7-9s: Bas holds her pink phone up high toward the sky as it blares a cheesy pop ringtone; the whales turn away. 9-13s: the whales slowly swim upward and away toward the moon, the calf glancing back; the family's faces fall — Bas lowers her phone sheepishly, Oz scratches his head, Sem hides his T-rex behind his back — and baby Mira reaches for the strap of Bas's orange purse. Audio: Saf's line, Oz's off-key whistle, Sem's big toddler roar, a cheesy phone ringtone, then a sad hush.",
+      "screen": {
+        "name": "YANLIŞ CEVAPLAR",
+        "camera": "Model kendi içinde kurgulamış: geniş → yakın planlar → geniş",
+        "action": "Oz falso ıslık çalar → balina şaşkınca başını eğer. Sem kükrer → yavru balina annesinin arkasına saklanır. Bas'ın telefonu ucuz bir pop zil sesi çalar → balinalar döner, hüzünlü inen bir şarkıyla aya doğru uzaklaşır. Aile yıkılmış; Mira, Bas'ın çantasına uzanıyor.",
+        "vfx": "—"
+      }
+    },
+    {
+      "id": "B8",
+      "start": "K12",
+      "end": "K13",
+      "duration": 12,
+      "cut_in": "match",
+      "music": "The answer",
+      "prompt": "On the lawn. 0-3s: tiny baby Mira tugs on Bas's orange purse, pointing at it insistently. 3-6s: Bas looks down, realizes, gasps softly, pulls the tiny rainbow toy xylophone and mallet out of her purse and sets it down in front of her baby sister, saying softly: \"Go on, Mira.\" 6-8s: the camera eases in as the family gathers close around Mira; she raises the mallet; everyone holds their breath. 8-10s: she strikes the ORANGE bar, then the RED bar — an orange ring of light and then a red ring of light rise from the xylophone up into the night sky. 10-12s: high above, the lead whale stops and slowly turns its giant head back toward Mira, glowing brighter. Audio: Bas's soft line, two soft mallet taps, then reverent silence and gentle night air.",
+      "screen": {
+        "name": "CEVAP",
+        "camera": "Yavaşça yaklaşan kamera",
+        "action": "Mira, Bas'ın çantasını çekiştirir. Bas anlar, ksilofonu çıkarıp kardeşine uzatır (ÖDEME: kurulumun karşılığı). Nefesler tutulur. Mira çalar: Re (turuncu halka) – Do (kırmızı halka) — melodi tamamlanır. Lider balina durur ve geri döner.",
+        "vfx": "Turuncu/kırmızı halkalar"
+      }
+    },
+    {
+      "id": "B9",
+      "start": "K13",
+      "end": "K14",
+      "duration": 12,
+      "cut_in": "match",
+      "music": "The touch",
+      "prompt": "0-6s: the lead whale descends slowly and enormously from the sky toward the lawn, its soft glow flooding the yard, the grass rippling in waves beneath it, the family's faces lit blue-white, stardust swirling, as the camera moves in close at grass level. 6-8s: it lowers its colossal gentle face right down to the grass, its huge kind eye level with tiny Mira; Mira reaches out her tiny yellow arm. 8-9s: her fingertip touches the tip of the whale's glowing nose — a bright ring of warm white-gold light bursts outward from the touch. 9-12s: Mira giggles with delight; the family behind her gasps and smiles with joy. Audio: a deep soft rumble, rushing air, grass rustling, a pure bell-like chime at the touch, Mira's baby giggle, gasps of joy.",
+      "screen": {
+        "name": "DOKUNUŞ",
+        "camera": "İniş → çimen hizasında yakın iki kişilik plan",
+        "action": "Dev balina yavaşça bahçeye iner; çimenler dalgalanır, yüzü Mira'nın hizasına gelir. Mira minik elini uzatır; parmak ucu balinanın burnuna değer — beyaz-altın ışık halkası (E.T. anı). Balina şarkıyı ilk kez TAM söyler: Mi-Sol-La-Re-Do.",
+        "vfx": "Işık halkası patlaması, dalgalanan çimen"
+      }
+    },
+    {
+      "id": "B10",
+      "start": "K14",
+      "end": "K15",
+      "duration": 13,
+      "cut_in": "match",
+      "music": "The song",
+      "prompt": "0-3s: the whale rises back up into the sky as the camera pulls back and cranes up; Oz scoops baby Mira up onto his shoulders. 3-13s: the whole pod of whales spirals joyfully around each other above the house, and huge ribbons of rainbow aurora — red, orange, yellow, green and blue — unfurl across the stars; glowing stardust falls like gentle snow; the family celebrates on the lawn: Mira laughs with her arms up on Oz's shoulders, Sem catches stardust on his tongue, Saf twirls, Mas laughs with her hands on her cheeks, and Bas slips her phone into her purse and simply gazes up, smiling. Audio: joyful laughter and cheers, a soft shimmering whoosh of aurora, the hush of falling stardust.",
+      "screen": {
+        "name": "ŞARKI",
+        "camera": "Geri çekilip yükselen vinç hareketi",
+        "action": "Balina yükselir; Oz Mira'yı başının üstüne kaldırır. Bütün sürü daire çizerek şarkıyı koro halinde söyler; Re-Do çözülüşü geldiği anda gökyüzü gökkuşağı aurorasıyla patlar, yıldız tozu kar gibi yağar; aile dans ediyor, Bas telefonunu çantasına koyup sadece yukarı bakıyor.",
+        "vfx": "Gökkuşağı aurorası, yıldız tozu karı, spiral balinalar"
+      }
+    },
+    {
+      "id": "B11",
+      "start": "K16",
+      "end": "K17",
+      "duration": 11,
+      "cut_in": "cut",
+      "music": "Goodnight",
+      "prompt": "Iconic wide shot of the enormous full moon over the town, same framing as the start frame. 0-5s: the pod of sky whales swims upward across the face of the moon in elegant glowing silhouettes; in the foreground the family stands in silhouette on the little rise, waving goodbye; baby Mira on Oz's shoulders waves her tiny arm and calls out: \"Bye-bye!\" 5-7s: the whales fade into the stars; quiet. 7-9s: little Sem squeezes his rubber toy T-rex — squeak, squeak — and far, far away near the moon a tiny sparkle twinkles in reply. 9-11s: the family bursts out laughing and Sem says proudly: \"It likes me!\" Audio: soft wind, Mira's baby voice, two rubber squeaks, warm family laughter, Sem's line.",
+      "screen": {
+        "name": "İYİ GECELER",
+        "camera": "İkonik geniş plan: dev ayın önünde siluetler",
+        "action": "Balinalar ayın önünden yükselerek geçer; aile sırtı dönük el sallar. Balinalar yıldızların arasında kaybolur. Sem oyuncak T-rex'ini sıkar: gıcık-gıcık (Re-Do)… uzaklardan minik bir balina cevap verir, ayın kenarında bir ışık parlar. Kahkahalar.",
+        "vfx": "Ay silueti, son parıltı"
+      }
+    }
+  ],
+  "score": {
+    "positive_global_styles": [
+      "cinematic orchestral film score",
+      "classic 1980s family adventure movie soundtrack",
+      "lush string section",
+      "warm French horns",
+      "celesta and harp",
+      "wordless children's choir",
+      "magical wonder",
+      "emotional and heartfelt",
+      "key of D major"
+    ],
+    "negative_global_styles": [
+      "drum kit",
+      "electronic beats",
+      "synthesizer bass",
+      "electric guitar",
+      "pop",
+      "EDM",
+      "hip hop",
+      "lo-fi",
+      "sung lyrics"
+    ],
+    "sections": [
+      {
+        "section_name": "Wonder",
+        "duration_ms": 11000,
+        "positive_local_styles": [
+          "soft mysterious celesta",
+          "shimmering high string harmonics",
+          "distant solo French horn",
+          "hushed night",
+          "sparse and magical"
+        ],
+        "negative_local_styles": [
+          "loud",
+          "percussion",
+          "fast"
+        ]
+      },
+      {
+        "section_name": "Busy home",
+        "duration_ms": 12000,
+        "positive_local_styles": [
+          "playful pizzicato strings",
+          "light bassoon and clarinet",
+          "gentle domestic comedy",
+          "bouncy and light"
+        ],
+        "negative_local_styles": [
+          "epic",
+          "choir",
+          "brass"
+        ]
+      },
+      {
+        "section_name": "Strange signs",
+        "duration_ms": 11000,
+        "positive_local_styles": [
+          "suspenseful low string tremolo",
+          "soft timpani rolls",
+          "mysterious harp glissandos",
+          "rising tension"
+        ],
+        "negative_local_styles": [
+          "happy",
+          "fast melody"
+        ]
+      },
+      {
+        "section_name": "Urgency",
+        "duration_ms": 8000,
+        "positive_local_styles": [
+          "urgent racing string ostinato",
+          "rising brass swells",
+          "building crescendo"
+        ],
+        "negative_local_styles": [
+          "calm",
+          "sparse"
+        ]
+      },
+      {
+        "section_name": "Faces",
+        "duration_ms": 6000,
+        "positive_local_styles": [
+          "sudden hush",
+          "high sustained shimmering violins",
+          "soft choir breath",
+          "awe building slowly"
+        ],
+        "negative_local_styles": [
+          "percussion",
+          "loud"
+        ]
+      },
+      {
+        "section_name": "Reveal",
+        "duration_ms": 11000,
+        "positive_local_styles": [
+          "massive awe-inspiring orchestral swell",
+          "soaring French horn melody",
+          "full strings and wordless choir",
+          "majestic cymbal swell",
+          "then fading to a held quiet chord"
+        ],
+        "negative_local_styles": [
+          "comedic",
+          "fast"
+        ]
+      },
+      {
+        "section_name": "Wrong answers",
+        "duration_ms": 9000,
+        "positive_local_styles": [
+          "comedic orchestral stings",
+          "playful tuba and bassoon",
+          "cartoon timing",
+          "light and funny"
+        ],
+        "negative_local_styles": [
+          "epic",
+          "choir"
+        ]
+      },
+      {
+        "section_name": "Whales drift away",
+        "duration_ms": 4000,
+        "positive_local_styles": [
+          "melancholy solo oboe",
+          "sad descending strings",
+          "soft"
+        ],
+        "negative_local_styles": [
+          "happy",
+          "percussion"
+        ]
+      },
+      {
+        "section_name": "The answer",
+        "duration_ms": 12000,
+        "positive_local_styles": [
+          "almost silent",
+          "a single sustained high violin note",
+          "delicate celesta",
+          "breathless anticipation",
+          "very quiet",
+          "a warm soft chord blooming at the very end"
+        ],
+        "negative_local_styles": [
+          "loud",
+          "percussion",
+          "busy"
+        ]
+      },
+      {
+        "section_name": "The touch",
+        "duration_ms": 12000,
+        "positive_local_styles": [
+          "tender emotional strings swelling",
+          "harp arpeggios",
+          "warm horn melody",
+          "gentle wordless choir",
+          "slow heartfelt build"
+        ],
+        "negative_local_styles": [
+          "comedic",
+          "fast"
+        ]
+      },
+      {
+        "section_name": "The song",
+        "duration_ms": 13000,
+        "positive_local_styles": [
+          "triumphant joyful full orchestra",
+          "soaring brass fanfare",
+          "timpani",
+          "glorious wordless choir",
+          "celebration",
+          "magical"
+        ],
+        "negative_local_styles": [
+          "sad",
+          "sparse"
+        ]
+      },
+      {
+        "section_name": "Goodnight",
+        "duration_ms": 11000,
+        "positive_local_styles": [
+          "gentle warm strings",
+          "celesta lullaby",
+          "peaceful",
+          "playful little ending"
+        ],
+        "negative_local_styles": [
+          "loud",
+          "percussion"
+        ]
+      },
+      {
+        "section_name": "End title",
+        "duration_ms": 4000,
+        "positive_local_styles": [
+          "final warm majestic chord",
+          "soft cymbal shimmer",
+          "resolving"
+        ],
+        "negative_local_styles": [
+          "fast"
+        ]
+      }
+    ]
+  },
+  "cues": [
+    {
+      "beat": "B1",
+      "t": 0.05,
+      "type": "whale",
+      "note": "mi",
+      "dur": 0.75
+    },
+    {
+      "beat": "B1",
+      "t": 0.85,
+      "type": "whale",
+      "note": "sol",
+      "dur": 0.75
+    },
+    {
+      "beat": "B1",
+      "t": 1.65,
+      "type": "whale",
+      "note": "la",
+      "dur": 1.2
+    },
+    {
+      "beat": "B1",
+      "t": 7.6,
+      "type": "whale_far",
+      "note": "sol",
+      "dur": 1.6,
+      "fall": 2.0,
+      "db": -5
+    },
+    {
+      "beat": "B2",
+      "t": 0.0,
+      "type": "whale_muffled",
+      "note": "mi",
+      "dur": 0.45,
+      "db": -3
+    },
+    {
+      "beat": "B2",
+      "t": 0.5,
+      "type": "whale_muffled",
+      "note": "sol",
+      "dur": 0.45,
+      "db": -3
+    },
+    {
+      "beat": "B2",
+      "t": 1.0,
+      "type": "whale_muffled",
+      "note": "la",
+      "dur": 0.55,
+      "db": -3
+    },
+    {
+      "beat": "B2",
+      "t": 1.7,
+      "type": "glock",
+      "note": "re",
+      "db": 1
+    },
+    {
+      "beat": "B2",
+      "t": 2.05,
+      "type": "glock",
+      "note": "do",
+      "db": 1
+    },
+    {
+      "beat": "B2",
+      "t": 3.3,
+      "type": "glock",
+      "note": "re",
+      "db": 3
+    },
+    {
+      "beat": "B2",
+      "t": 4.05,
+      "type": "glock",
+      "note": "do",
+      "db": 3
+    },
+    {
+      "beat": "B3",
+      "t": 0.3,
+      "type": "rumble",
+      "dur": 1.4
+    },
+    {
+      "beat": "B3",
+      "t": 0.3,
+      "type": "whale_muffled",
+      "note": "mi",
+      "octave": 2,
+      "dur": 0.9
+    },
+    {
+      "beat": "B3",
+      "t": 1.5,
+      "type": "rumble",
+      "dur": 1.4
+    },
+    {
+      "beat": "B3",
+      "t": 1.5,
+      "type": "whale_muffled",
+      "note": "sol",
+      "octave": 2,
+      "dur": 0.9
+    },
+    {
+      "beat": "B3",
+      "t": 2.5,
+      "type": "rumble",
+      "dur": 1.6
+    },
+    {
+      "beat": "B3",
+      "t": 2.5,
+      "type": "whale_muffled",
+      "note": "la",
+      "octave": 2,
+      "dur": 1.3
+    },
+    {
+      "beat": "B6",
+      "t": 6.2,
+      "type": "whale",
+      "note": "mi",
+      "dur": 1.35
+    },
+    {
+      "beat": "B6",
+      "t": 7.72,
+      "type": "whale",
+      "note": "sol",
+      "dur": 0.55
+    },
+    {
+      "beat": "B6",
+      "t": 8.35,
+      "type": "whale",
+      "note": "la",
+      "dur": 1.5
+    },
+    {
+      "beat": "B5",
+      "t": 0.6,
+      "type": "whale_far",
+      "note": "do",
+      "octave": 2,
+      "dur": 2.5,
+      "fall": 1.0,
+      "db": -4
+    },
+    {
+      "beat": "B7",
+      "t": 3.55,
+      "type": "whale",
+      "note": "re",
+      "dur": 0.45,
+      "db": -6
+    },
+    {
+      "beat": "B7",
+      "t": 6.05,
+      "type": "whale_far",
+      "note": "la",
+      "octave": 4,
+      "dur": 0.3,
+      "db": -9
+    },
+    {
+      "beat": "B7",
+      "t": 7.0,
+      "type": "ringtone",
+      "db": 3,
+      "pan": 0.35
+    },
+    {
+      "beat": "B7",
+      "t": 8.3,
+      "type": "whale_far",
+      "note": "la",
+      "dur": 1.1,
+      "fall": 1.0,
+      "db": -2
+    },
+    {
+      "beat": "B7",
+      "t": 9.45,
+      "type": "whale_far",
+      "note": "sol",
+      "dur": 1.0,
+      "db": -2
+    },
+    {
+      "beat": "B7",
+      "t": 10.5,
+      "type": "whale_far",
+      "note": "mi",
+      "dur": 1.8,
+      "fall": 2.5,
+      "db": -2
+    },
+    {
+      "beat": "B9",
+      "t": 0.4,
+      "type": "whale_far",
+      "note": "do",
+      "octave": 2,
+      "dur": 3.2,
+      "db": -6
+    },
+    {
+      "beat": "B9",
+      "t": 8.4,
+      "type": "chime",
+      "db": 4
+    },
+    {
+      "beat": "B9",
+      "t": 9.0,
+      "type": "whale",
+      "note": "mi",
+      "dur": 0.5,
+      "db": -3
+    },
+    {
+      "beat": "B9",
+      "t": 9.55,
+      "type": "whale",
+      "note": "sol",
+      "dur": 0.5,
+      "db": -3
+    },
+    {
+      "beat": "B9",
+      "t": 10.1,
+      "type": "whale",
+      "note": "la",
+      "dur": 0.5,
+      "db": -3
+    },
+    {
+      "beat": "B9",
+      "t": 10.65,
+      "type": "whale",
+      "note": "re",
+      "dur": 0.5,
+      "db": -3
+    },
+    {
+      "beat": "B9",
+      "t": 11.2,
+      "type": "whale",
+      "note": "do",
+      "dur": 1.2,
+      "db": -3
+    },
+    {
+      "beat": "B10",
+      "t": 3.2,
+      "type": "whale_choir",
+      "note": "mi",
+      "dur": 0.7,
+      "db": 1
+    },
+    {
+      "beat": "B10",
+      "t": 4.0,
+      "type": "whale_choir",
+      "note": "sol",
+      "dur": 0.7,
+      "db": 1
+    },
+    {
+      "beat": "B10",
+      "t": 4.8,
+      "type": "whale_choir",
+      "note": "la",
+      "dur": 0.7,
+      "db": 1
+    },
+    {
+      "beat": "B10",
+      "t": 5.6,
+      "type": "whale_choir",
+      "note": "re",
+      "dur": 0.7,
+      "db": 1
+    },
+    {
+      "beat": "B10",
+      "t": 6.4,
+      "type": "whale_choir",
+      "note": "do",
+      "dur": 1.9,
+      "db": 1
+    },
+    {
+      "beat": "B10",
+      "t": 10.4,
+      "type": "whale_far",
+      "note": "do",
+      "octave": 4,
+      "dur": 1.4,
+      "db": -8
+    },
+    {
+      "beat": "B8",
+      "t": 8.28,
+      "type": "glock",
+      "note": "re",
+      "rt60": 2.2,
+      "wet": 0.42,
+      "db": 3
+    },
+    {
+      "beat": "B8",
+      "t": 9.22,
+      "type": "glock",
+      "note": "do",
+      "rt60": 2.6,
+      "wet": 0.45,
+      "db": 3
+    },
+    {
+      "beat": "B8",
+      "t": 10.3,
+      "type": "whale_far",
+      "note": "do",
+      "dur": 1.4,
+      "db": -6
+    },
+    {
+      "beat": "B11",
+      "t": 4.3,
+      "type": "whale_far",
+      "note": "do",
+      "octave": 2,
+      "dur": 2.0,
+      "fall": 1.5,
+      "db": -6
+    },
+    {
+      "beat": "B11",
+      "t": 6.55,
+      "type": "squeak",
+      "note": "re",
+      "pan": 0.4,
+      "db": -3
+    },
+    {
+      "beat": "B11",
+      "t": 6.9,
+      "type": "squeak",
+      "note": "do",
+      "pan": 0.4,
+      "db": -3
+    },
+    {
+      "beat": "B11",
+      "t": 7.45,
+      "type": "whale_far",
+      "note": "re",
+      "octave": 4,
+      "dur": 0.35,
+      "db": -8
+    },
+    {
+      "beat": "B11",
+      "t": 7.85,
+      "type": "whale_far",
+      "note": "do",
+      "octave": 4,
+      "dur": 0.6,
+      "db": -8
+    },
+    {
+      "beat": "END",
+      "t": 0.6,
+      "type": "glock",
+      "note": "mi",
+      "rt60": 2.4,
+      "wet": 0.5,
+      "db": -8
+    },
+    {
+      "beat": "END",
+      "t": 1.0,
+      "type": "glock",
+      "note": "sol",
+      "rt60": 2.4,
+      "wet": 0.5,
+      "db": -8
+    },
+    {
+      "beat": "END",
+      "t": 1.4,
+      "type": "glock",
+      "note": "la",
+      "rt60": 2.4,
+      "wet": 0.5,
+      "db": -8
+    },
+    {
+      "beat": "END",
+      "t": 1.85,
+      "type": "glock",
+      "note": "re",
+      "rt60": 2.4,
+      "wet": 0.5,
+      "db": -8
+    },
+    {
+      "beat": "END",
+      "t": 2.35,
+      "type": "glock",
+      "note": "do",
+      "rt60": 2.8,
+      "wet": 0.55,
+      "db": -7
+    }
+  ],
+  "mix": {
+    "tonic": "D",
+    "tail_s": 4.0,
+    "native_lufs": -20.0,
+    "designed_lufs": -19.0,
+    "score_lufs": -12.2,
+    "native_mute": [
+      [
+        "B3",
+        0.0,
+        1.65
+      ],
+      [
+        "B3",
+        9.65,
+        10.9
+      ],
+      [
+        "B6",
+        1.85,
+        3.45
+      ],
+      [
+        "B9",
+        9.4,
+        11.6
+      ],
+      [
+        "B7",
+        9.0,
+        13.0,
+        -8
+      ],
+      [
+        "B2",
+        1.55,
+        4.6,
+        -12
+      ],
+      [
+        "B6",
+        5.9,
+        10.2,
+        -10
+      ],
+      [
+        "B8",
+        7.9,
+        10.3,
+        -12
+      ],
+      [
+        "B7",
+        6.9,
+        8.3,
+        -10
+      ]
+    ],
+    "score_duck": [],
+    "score_auto": [
+      [
+        [
+          "B1",
+          0
+        ],
+        -6
+      ],
+      [
+        [
+          "B1",
+          2.6
+        ],
+        -6
+      ],
+      [
+        [
+          "B1",
+          3.6
+        ],
+        0
+      ],
+      [
+        [
+          "B1",
+          10.7
+        ],
+        0
+      ],
+      [
+        [
+          "B2",
+          0
+        ],
+        -5
+      ],
+      [
+        [
+          "B2",
+          1.5
+        ],
+        -8
+      ],
+      [
+        [
+          "B2",
+          4.4
+        ],
+        -8
+      ],
+      [
+        [
+          "B2",
+          4.7
+        ],
+        -7
+      ],
+      [
+        [
+          "B2",
+          7.5
+        ],
+        -7
+      ],
+      [
+        [
+          "B2",
+          8.4
+        ],
+        -3
+      ],
+      [
+        [
+          "B2",
+          11.9
+        ],
+        -3
+      ],
+      [
+        [
+          "B3",
+          0
+        ],
+        -3
+      ],
+      [
+        [
+          "B3",
+          5.5
+        ],
+        -3
+      ],
+      [
+        [
+          "B3",
+          5.8
+        ],
+        -16
+      ],
+      [
+        [
+          "B3",
+          8.4
+        ],
+        -16
+      ],
+      [
+        [
+          "B3",
+          8.9
+        ],
+        -2
+      ],
+      [
+        [
+          "B3",
+          10.9
+        ],
+        -2
+      ],
+      [
+        [
+          "B4",
+          0
+        ],
+        -9
+      ],
+      [
+        [
+          "B4",
+          1.6
+        ],
+        -9
+      ],
+      [
+        [
+          "B4",
+          2.1
+        ],
+        -4
+      ],
+      [
+        [
+          "B4",
+          7.9
+        ],
+        -4
+      ],
+      [
+        [
+          "B5",
+          0
+        ],
+        -12
+      ],
+      [
+        [
+          "B5",
+          3.6
+        ],
+        -10
+      ],
+      [
+        [
+          "B5",
+          5.9
+        ],
+        -3
+      ],
+      [
+        [
+          "B6",
+          0
+        ],
+        -2
+      ],
+      [
+        [
+          "B6",
+          5.7
+        ],
+        -2
+      ],
+      [
+        [
+          "B6",
+          6.2
+        ],
+        -15
+      ],
+      [
+        [
+          "B6",
+          9.6
+        ],
+        -15
+      ],
+      [
+        [
+          "B6",
+          10.2
+        ],
+        -30
+      ],
+      [
+        [
+          "B6",
+          10.95
+        ],
+        -30
+      ],
+      [
+        [
+          "B7",
+          0.0
+        ],
+        -15
+      ],
+      [
+        [
+          "B7",
+          8.0
+        ],
+        -14
+      ],
+      [
+        [
+          "B7",
+          8.6
+        ],
+        -10
+      ],
+      [
+        [
+          "B7",
+          12.9
+        ],
+        -10
+      ],
+      [
+        [
+          "B9",
+          0
+        ],
+        -2
+      ],
+      [
+        [
+          "B9",
+          8.0
+        ],
+        -2
+      ],
+      [
+        [
+          "B9",
+          8.4
+        ],
+        -9
+      ],
+      [
+        [
+          "B9",
+          11.9
+        ],
+        -7
+      ],
+      [
+        [
+          "B10",
+          0
+        ],
+        -1
+      ],
+      [
+        [
+          "B10",
+          3.0
+        ],
+        -7
+      ],
+      [
+        [
+          "B10",
+          8.3
+        ],
+        -7
+      ],
+      [
+        [
+          "B10",
+          9.0
+        ],
+        0
+      ],
+      [
+        [
+          "B10",
+          12.9
+        ],
+        0
+      ],
+      [
+        [
+          "B8",
+          0
+        ],
+        -14
+      ],
+      [
+        [
+          "B8",
+          5.9
+        ],
+        -14
+      ],
+      [
+        [
+          "B8",
+          6.4
+        ],
+        -18
+      ],
+      [
+        [
+          "B8",
+          7.6
+        ],
+        -28
+      ],
+      [
+        [
+          "B8",
+          9.9
+        ],
+        -28
+      ],
+      [
+        [
+          "B8",
+          10.6
+        ],
+        -9
+      ],
+      [
+        [
+          "B8",
+          12.0
+        ],
+        -8
+      ],
+      [
+        [
+          "B11",
+          0
+        ],
+        -9
+      ],
+      [
+        [
+          "B11",
+          1.8
+        ],
+        -17
+      ],
+      [
+        [
+          "B11",
+          4.1
+        ],
+        -17
+      ],
+      [
+        [
+          "B11",
+          4.6
+        ],
+        -9
+      ],
+      [
+        [
+          "B11",
+          6.3
+        ],
+        -16
+      ],
+      [
+        [
+          "B11",
+          10.9
+        ],
+        -14
+      ],
+      [
+        [
+          "B11",
+          11.0
+        ],
+        -6
+      ],
+      [
+        [
+          "END",
+          0
+        ],
+        -6
+      ],
+      [
+        [
+          "END",
+          4.0
+        ],
+        -6
+      ]
+    ],
+    "native_auto": [
+      [
+        [
+          "B3",
+          5.5
+        ],
+        0
+      ],
+      [
+        [
+          "B3",
+          5.7
+        ],
+        4
+      ],
+      [
+        [
+          "B3",
+          8.4
+        ],
+        4
+      ],
+      [
+        [
+          "B3",
+          8.6
+        ],
+        0
+      ],
+      [
+        [
+          "B11",
+          1.8
+        ],
+        0
+      ],
+      [
+        [
+          "B11",
+          2.0
+        ],
+        3
+      ],
+      [
+        [
+          "B11",
+          4.1
+        ],
+        3
+      ],
+      [
+        [
+          "B11",
+          4.3
+        ],
+        0
+      ]
+    ]
+  },
+  "clips": [
+    {
+      "id": "eyes",
+      "from": [
+        "B1",
+        0.0
+      ],
+      "to": [
+        "B1",
+        10.79
+      ],
+      "hook": "Only the baby saw them... 🐋✨"
+    },
+    {
+      "id": "shh",
+      "from": [
+        "B2",
+        0.0
+      ],
+      "to": [
+        "B2",
+        12.0
+      ],
+      "hook": "Mira knows the whale song... but nobody listens 🎶"
+    },
+    {
+      "id": "milk",
+      "from": [
+        "B3",
+        0.0
+      ],
+      "to": [
+        "B3",
+        11.0
+      ],
+      "hook": "Why is the milk shaking?! 🥛😱"
+    },
+    {
+      "id": "reveal",
+      "from": [
+        "B5",
+        2.5
+      ],
+      "to": [
+        "B6",
+        10.4
+      ],
+      "hook": "Whales... IN THE SKY?! 🐋🌙"
+    },
+    {
+      "id": "wrong",
+      "from": [
+        "B7",
+        0.0
+      ],
+      "to": [
+        "B7",
+        13.0
+      ],
+      "hook": "Wrong answer Dad! 😂🐋"
+    },
+    {
+      "id": "answer",
+      "from": [
+        "B8",
+        0.0
+      ],
+      "to": [
+        "B8",
+        12.0
+      ],
+      "hook": "Baby Mira knows the answer 🥹🎶"
+    },
+    {
+      "id": "touch",
+      "from": [
+        "B9",
+        0.0
+      ],
+      "to": [
+        "B9",
+        12.0
+      ],
+      "hook": "The most magical touch ever ✨🐋"
+    },
+    {
+      "id": "song",
+      "from": [
+        "B10",
+        0.0
+      ],
+      "to": [
+        "B10",
+        13.0
+      ],
+      "hook": "When the whales finally sang... 🌈🐋"
+    },
+    {
+      "id": "goodnight",
+      "from": [
+        "B11",
+        0.0
+      ],
+      "to": [
+        "B11",
+        11.0
+      ],
+      "hook": "Bye-bye whales! 🌙🐋"
+    }
+  ]
+}
