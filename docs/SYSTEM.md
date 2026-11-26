@@ -434,6 +434,91 @@ kullanabilirsin 30 saniyelik üretimlerden" + "niye mira yok":
    Script'i yazdıktan sonra cast listesini gözden geçir: Mira'nın dışarıda
    bırakılması bilinçli bir hikaye kararı mı, yoksa alışkanlıktan mı?
 
+### ✅ ANAHTAR KARE ZİNCİRİ — film üretiminin YENİ STANDARDI (Osman 2026-11-21)
+📘 **Tam rehber (Kling 4.0 ile senaryo yazımı, prompt şablonları, QC, bütçe):
+`docs/KLING4_FILM_PLAYBOOK.md`. Yeni film senaryosu yazmadan önce oku.**
+"once ilk ve son sahneleri yaratacaksin ki beat gecislerinde karakter an
+kaymasi olmasin" + "tum 6 karekter olsun". İlk uygulama: "The Night the Whales
+Sang" (2:04, `examples/films/the_night_the_whales_sang.json`). Akış:
+1. `pipeline/keyframe_film.py refs` → etiketli, gerçek boy sıralı lineup + 6
+   kanonik sprite (`characters/sprites/nursery/*_transparent.png`).
+2. `images --only … --variants 2` (Nano Banana Pro edit, $0.15/görsel) →
+   önce tasarım çapaları (yaratık/mekân), sonra her beat'in BAŞ ve SON
+   karesi. Zincir: beat N'nin son karesi = beat N+1'in ilk karesi ("match");
+   sahne değişiminde ayrı kare ("cut"). `sheet` ile HER varyantı gözle incele,
+   `pick` ile seç. Elenme sebepleri (hepsi bu filmde yaşandı): insan figürü,
+   bacak/ayakkabı/etek, eksik ya da çift karakter, gerçekçi tükenmez kalem,
+   görselde yazı. 6 karakterin hepsi her karede görünür olmalı.
+3. `beats` — **2026-11-25'ten beri varsayılan model Kling 4.0** (Osman:
+   "kling4.0 kullanalim daha ucuz"): `kling/v4/image-to-video`,
+   start_image_url=baş, end_image_url=son, isteğe bağlı beat `"middle": [...]`
+   (en fazla 8 ara anahtar kare), 3–30 sn, kendi sesini HER ZAMAN üretir
+   (bayrak yok). fps sabit değil (fal örnekleri 30, bizim test 24); kadraj
+   anahtar karenin oranını izler (2752×1536 → 1280×716). fal fiyatı/sn: 720p $0.157 · 1080p $0.235 · 4K $0.549
+   (Seedance 2.5: 480p $0.2205 · 720p $0.473 · 1080p $1.164). 2 dk film:
+   Kling 720p $18.84 · Kling 1080p $28.20 · Seedance 480p $26.46 · Seedance
+   720p $56.76. Önce `--dry-run` ($0: model, maliyet, argümanlar); Seedance
+   gerekirse `--model seedance25` / film ya da beat JSON'da `"model"`. Kling
+   480p sunmadığından eski 480p filmler otomatik 720p'ye düşer. `assemble`
+   artık her beat'in kendi ölçülen fps'iyle çalışıyor;
+   `trim_*_frames` o beat'in kaynak karesiyle sayılır. Seedance'te (balina
+   filmi) beat'in ilk/son karesi anahtar kareyle birebir çıkıyordu (sınır farkı
+   3–21/255, sadece ışık). Model beat içinde kendi kurgusunu (ara yakın
+   planlar) yapabiliyor; sınırlar sabit kaldığı sürece sorun değil.
+   **Kling 4.0 ilk testi (2026-11-25, balina B4, 8 sn, 720p, $1.256):**
+   aynı K5→K6 kareleri. Çıktı ve QC: `out/films/the_night_the_whales_sang/kling_test/`
+   (`qc/`). İzleme dosyası: Masaüstü "Kling 4.0 testi - B4 karsilastirma.mp4".
+   - ✅ Sınırlar Seedance'ten çok daha sıkı: ilk kare–K5 farkı 3.1/255, son
+     kare–K6 farkı 2.0/255 (Seedance 27.3 / 24.6). Görüntü daha keskin,
+     karakter tasarımları birebir, kalem ucu kuralı tamam, insan yok.
+   - ⚠️ Zamanlama: ilk ~1.5 sn ve son ~3 sn anahtar karede bekliyor. Bütün
+     aksiyon 2.0–4.5 sn'ye sıkışıyor (prompt 2–6 sn diyordu), ağır hareket
+     bulanıklığı ve whip-pan var. Seedance aksiyonu prompt zaman çizelgesine
+     göre yayıyor.
+   - ⚠️ Replik: "Mira?!" var (multilingual Whisper "Meera?" duydu, small.en
+     duyamadı) ama Mas neredeyse hiç artiküle etmiyor (küçük "o" ağız, baş
+     dönmesi yok). Seedance'te Mas dönüyor ve ağzı replikle açılıyor.
+   **Kling 4.0 test 2 (aynı gün, $0.30 ara kare + $1.256):** B4'e `"middle":
+   ["K5m"]` ve güçlü oyunculuk/kamera yönü eklendi. Çıktı:
+   `out/films/the_night_the_whales_sang/kling_test2/`. Üçlü izleme dosyası:
+   Masaüstü "Kling 4.0 testi 2 - B4 karsilastirma.mp4".
+   - ✅ Replik ÇÖZÜLDÜ. Prompt `clearly calls out "Mira?!" — her mouth opens
+     wide on the line` diyor. Whisper net "Mira!" duydu; Mas 0.75 sn'de ağzı
+     kocaman açık, kollar açık, belirgin oyunculuk (Seedance'ten canlı).
+   - ✅ Aksiyon 1.0 sn'de başlıyor, 1–6.5 sn'ye yayılıyor (test 1: 1.5–5).
+     Bütün olaylar var: gazete, kitap, Sem+T-rex, Bas+telefon.
+   - ✅ Ara kare de pinleniyor (8.3/255), ama ZAMANINI Kling seçiyor: 8 sn'lik
+     beat'te K5m 2.25 sn'ye düştü, ortaya değil.
+   - ⚠️ Kamera fazla hareketli. K5m ile K6 arasında kamera açısı ~180° farklı
+     olduğu için Kling aileyi dolanıp yüzlerine dönüyor (3.5–4.5 sn), sonra
+     arkalarına savruluyor. Hareket tepe değeri: Seedance 16.8, Kling 48.9–53.6.
+   - ⚠️ Nano Banana "üç çeyrek arka açı" isteğine uymadı (v2 önden, v1
+     gerçekçi kalem + yanlış set). v2'de minik Mira iki ayaklı → üretimde düzelt.
+   - **KURALLAR (Kling beat'leri):**
+     (1) Her replik için açık oyunculuk yaz: kim, nasıl söylüyor, ağız
+         açılıyor.
+     (2) Ardışık anahtar kareler arasında kamera açısı ≤ ~90° olsun; büyük
+         dönüşte ara kare gerçekten arada bir açıdan çekilsin, ya da beat ikiye
+         bölünüp "cut" yapılsın.
+     (3) Kamera yolunu yaz: "camera stays on this side, never circles in
+         front of them".
+     (4) Bir beat iki denemede tutmazsa o beat'e `"model": "seedance25"`.
+4. Her beat'i Whisper ile transkript et: model "Audio:" tarifindeki
+   kelimeleri sesli okuyabiliyor → `mix.native_mute` ile sustur.
+   0. saniyede başlangıç karesinden farklı kadraj yazarsan model sert kesme
+   yapar → `trim_start_frames`.
+5. `assemble` → `timeline.json`. `film_audio.py score` (ElevenLabs
+   composition_plan, bölüm süreleri = beat süreleri, $0.60/dk) → `key`
+   (tonik tespiti) → hikâyenin kilit sesleri (motif notaları, çan, gıcırtı…)
+   `cues` ile beat-yerel zamanda birebir sentezlenir → `mix` (stem
+   normalizasyonu + müzik otomasyonu + ducking, -16 LUFS). Kritik her anda
+   ön plan marjını ölç (replik/nota, müziğin ≥6 dB üstünde).
+6. `finish` → 1080p 16:9 master (lanczos + hafif gren) + kapanış jeneriği +
+   9:16 blurfill. `clips` → 10–14 sn günlük dikey klipler.
+Maliyet (2 dk, balina filmi): anahtar kareler ~$7 (reddedilenler dahil ~45
+görsel), beat'ler ~$26.5 (Seedance 480p), müzik ~$1.2 → ~$35. Kling 4.0 720p
+ile beat'ler ~$18.8 → toplam ~$27.
+
 ## 5. ÖZET — DEĞİŞMEZ KURALLAR
 1. 5 günde bir 4:00-4:20 dk sinematik film (4 × 60-65s chapter).
 2. TikTok: günde 1, sabah 06:00, 65s chapter (konu bütünlüğü).
@@ -446,7 +531,11 @@ kullanabilirsin 30 saniyelik üretimlerden" + "niye mira yok":
 
 
 ## 6. EP8+ DİREKTİFLERİ (Osman 2026-08-09)
-1. **Seedance 2.5 (v25) HER BEAT'TE, HER ZAMAN kullanılır** (Osman 2026-08-09:
+1. ⚠️ **2026-11-25'te değişti:** Osman "kling4.0 kullanalim daha ucuz" dedi.
+   `keyframe_film.py` artık varsayılan olarak Kling 4.0 kullanıyor (bkz. §4d
+   anahtar kare zinciri). Aşağıdaki v25 kuralı, Kling'e taşınana kadar SADECE
+   `generate_cartoon_seedance.py` için geçerli.
+   **Seedance 2.5 (v25) HER BEAT'TE, HER ZAMAN kullanılır** (Osman 2026-08-09:
    "her zaman 2.5 sedance kullan") — mini/full artık varsayılan değil, sadece
    acil bütçe durumunda düşün. `--model` argparse varsayılanı "v25" yapıldı.
    Maliyet notu: tüm bölüm v25 ile ~$30-38'e çıkabilir (eski hibrit ~$24-27'ydi)
@@ -524,3 +613,35 @@ uygulanan kalıcı alanlar:
   (`youtube_publish_at` ile mümkün ama tüm zamanlama mimarisini değiştirir —
   Osman onay vermedi, uygulanmadı). "İkinci hesaptan izleme" gibi etkileşim
   manipülasyonu KESİNLİKLE uygulanmayacak/otomatikleştirilmeyecek.
+
+### ✅ ECS yayıncısı güncellendi (sorun 2026-11-21, çözüm 2026-11-26) + upload-post zamanlanmış gönderi
+- Sorun: ECS publisher imajı GitHub `main`'den derleniyor ve Ekim'den (e0830fe)
+  beri yerel commit'ler push edilmemişti → ECS'in bastığı shortlar
+  `selfDeclaredMadeForKids`, YouTube `tags[]`/dil alanları OLMADAN ve
+  `tmpXXXX.mp4` dosya adıyla gidiyordu.
+- ÇÖZÜLDÜ 2026-11-26 (Osman: "go"): origin/main merge + push → `faeca98`.
+  deploy.yml "Build & Push" ✅ → ECR `latest` = faeca98; publisher task def
+  `:latest` kullanıyor → sonraki koşu yeni kodla.
+- deploy.yml "Terraform Plan" Ekim'den beri HEP KIRMIZI. CI rolünde iki yetki eksik:
+  SNS `GetTopicAttributes` ve S3 `GetBucketLifecycleConfiguration`. Bu yüzden
+  Apply hep atlanıyor ve altyapıya dokunulmuyor. İmaj derlemesi bundan etkilenmiyor.
+  ⚠️ `production` environment'ında koruma kuralı YOK. Yetki düzeltilirse Apply
+  `-auto-approve` ile kendiliğinden koşar. O zaman önce plan çıktısını oku: plan,
+  okuyamadığı parts bucket'ını "silinmiş" sanıyor ve yeniden yaratmak istiyor.
+- Tarih hatası, ÇÖZÜLDÜ (c6a5242):
+  - Eskiden: ECS container'ı UTC'de. pm slotu 19:00 ET, UTC'de ERTESİ güne denk geliyor. Bu yüzden kuyrukta boşluktan sonraki ilk kayıt bir akşam ERKEN çıkıyordu.
+  - SİGORTA-1 de UTC damgalarını Mac yedek cron'unun YEREL tarihiyle karşılaştırıyordu.
+  - Şimdi: `publish_queue.py` tüm gün karşılaştırmalarını New York tarihiyle yapıyor (`et_date()`). Damgalar UTC kalıyor.
+  - Canlı kuyruğun kopyasıyla simüle edildi: 26 Kas–3 Ara arasında hiçbir şey basılmıyor. 2 Aralık'ta çıkması gereken pm kaydı artık 1 Aralık değil 2 Aralık'ta çıkıyor.
+- Yeni: `upload.publish(..., schedule_at="YYYY-MM-DDTHH:MM:SS",
+  timezone="America/New_York")` → upload-post işi sunucuda tutar, o saatte
+  basar (202 + job_id). Zamanlayıcı tekrarlanan `tags[]` alanını SAKLAMIYOR →
+  ardından `PATCH /api/uploadposts/schedule/<job_id>` `{"fields":{"tags":[…]}}`
+  (doğrulandı: başlık/açıklama korunuyor). Liste: `GET /api/uploadposts/schedule`,
+  iptal: `DELETE /api/uploadposts/schedule/<job_id>`. Zamanlanmış işte TikTok
+  retry mantığı (inbox/kota) çalışmaz.
+- İlk kullanım: "The Night the Whales Sang" 9 klibi (22–30 Kasım 19:00 ET,
+  4 platform) — `out/films/the_night_the_whales_sang/schedule_clips.py`.
+  Kuyruk kayıtlarına `published_at` = zamanlanan UTC anı + `scheduled_jobs`
+  yazıldı → ECS bunları atlar, günde-tek-yayın sigortası o akşamlar pm slotunu
+  kapatır (aynı akşam ikinci short çıkmaz).
