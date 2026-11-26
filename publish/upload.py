@@ -66,17 +66,26 @@ def _slug_filename(title: str, suffix: str) -> str:
     filenames with emoji can mangle on some servers/encodings)."""
     no_illegal = re.sub(r'[/\\:*?"<>|\x00-\x1f]', "", title)
     no_emoji = "".join(c for c in no_illegal if ord(c) < 0x2000 or c in "–—‘’“”")
-    clean = re.sub(r"\s+", " ", no_emoji).strip()[:120] or "video"
+    # Trailing dots/spaces dropped: "Only the baby saw them..." would become
+    # "Only the baby saw them....mp4" (and Windows rejects trailing dots).
+    clean = re.sub(r"\s+", " ", no_emoji).strip()[:120].rstrip(" .") or "video"
     return f"{clean}{suffix}"
 
 
 def _post(platforms: list[str], key: str, user: str,
-          manifest: dict, video: Path) -> dict:
+          manifest: dict, video: Path,
+          schedule_at: str | None = None, timezone: str | None = None) -> dict:
     headers = {**HEADERS, "Authorization": f"Apikey {key}"}
     title, description = build_texts(manifest)
     data = [("user", user), ("title", title), ("description", description)]
     for p in platforms:
         data.append(("platform[]", p))
+    if schedule_at:
+        # upload-post holds the job server-side and publishes at that time
+        # (202 + job_id). Read in `timezone` (IANA) when given, else UTC.
+        data.append(("scheduled_date", schedule_at))
+        if timezone:
+            data.append(("timezone", timezone))
     if "youtube" in platforms:
         # Pen Family is clearly child-directed content (kawaii cartoon
         # characters, kids hashtags) — COPPA requires this declaration on
@@ -144,11 +153,16 @@ def _tiktok_is_inbox(result: dict) -> bool:
 
 def publish(platforms: list[str], *,
             video_path: Path | None = None,
-            manifest_data: dict | None = None) -> dict:
+            manifest_data: dict | None = None,
+            schedule_at: str | None = None,
+            timezone: str | None = None) -> dict:
     """Upload a video to one or more platforms.
 
     video_path    — override the default out/video.mp4 (use for long episodes)
     manifest_data — override metadata read from out/manifest.json
+    schedule_at   — "YYYY-MM-DDTHH:MM:SS": upload now, upload-post publishes
+                    at that time (in `timezone`, IANA, else UTC). Returns the
+                    202 body with job_id; list/cancel via /api/uploadposts/schedule.
     """
     key = os.getenv("UPLOAD_POST_API_KEY", "")
     if not key:
@@ -162,7 +176,13 @@ def publish(platforms: list[str], *,
     video = Path(video_path) if video_path else config.OUT / "video.mp4"
 
     # Upload all platforms in one shot
-    body = _post(platforms, key, user, manifest, video)
+    body = _post(platforms, key, user, manifest, video,
+                 schedule_at=schedule_at, timezone=timezone)
+    if schedule_at:
+        # Nothing to poll yet: the job runs on upload-post's side at that time.
+        print(f"[publish] 🗓 scheduled {platforms} @ {schedule_at} {timezone or 'UTC'}"
+              f" → job_id={body.get('job_id')}")
+        return body
     request_id = body.get("request_id", "")
     print(f"[publish] İstek gönderildi → request_id={request_id}")
 
